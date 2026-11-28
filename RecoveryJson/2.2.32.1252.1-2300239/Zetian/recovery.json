@@ -1,0 +1,2401 @@
+{
+  "base_slots": {
+    "0": [
+      {
+        "advanced_route": {},
+        "category": "visual",
+        "coverage_notes": [],
+        "document_rows": [
+          {
+            "id": 2291,
+            "mirror_sha256": "e5fe203168ed5f0924d8bcc8cb1cc31cf65817d9fc813c1d1f385e2ab5be695b",
+            "package_sha256": "42ed8abc44e4ca4ee3b6abc68b9c8f2ded98ca0e719eae27cbb56565fa212919",
+            "table": "HeroCostume.bytes"
+          },
+          {
+            "id": 129,
+            "mirror_sha256": "3e15a6be10e1dab88dde98b8ea28abd414d85b15dad7dc1c59116b3e6ef92c4b",
+            "package_sha256": "3e15a6be10e1dab88dde98b8ea28abd414d85b15dad7dc1c59116b3e6ef92c4b",
+            "table": "Hero.bytes"
+          }
+        ],
+        "package": "Zetian-Heavenly-Splendor.zip",
+        "physical": {
+          "Art/android/h/hero_wuzetian_skin.unity3d": {
+            "mirror_sha256": "576cce5056494f13a13d3aa6db3d330fed4edeb0cc3ca53284432ec837d428e2",
+            "package_sha256": "a5525a2631d2d4b4b55b4016c29678a4d74535a474834539ab5b5c6dd7c2ff69"
+          },
+          "Art/android/h/hero_wuzetian_skin_extlow_add.unity3d": {
+            "mirror_sha256": "ce8c7f74b69b49920822fe6e706e5a5a9e31d5b8bf36c3f2b66e79282e1a7aac",
+            "package_sha256": "4aa0c6a446926bbd6ea556c29263662efa0cb599aca4c671217c4698314298b5"
+          },
+          "Art/android/h/hero_wuzetian_skin_extlow_shadow_high_add.unity3d": {
+            "package_sha256": "675c9813433fd5873c983c237c0babde78684ac2df3802dacc3451a71f0fb0e6"
+          },
+          "Art/android/h/hero_wuzetian_skin_high_add.unity3d": {
+            "mirror_sha256": "be4cd021adebe64a00a97e1804376a4eab38e41e7c4a8ac3833e8cfc85234b99",
+            "package_sha256": "34a943c2fbba43a9d79ad66215ed6ba7589d25f894788bad7eafbac0368af8bc"
+          },
+          "Art/android/h/hero_wuzetian_skin_shadow_high_add.unity3d": {
+            "mirror_sha256": "d04396ba5d715f4fd0ac74c3100bfee57f9923e440307b88818e46201271c1f4",
+            "package_sha256": "26a69400d7d24be823f35c8a55068c67e5732ccb3bfdd0435a6acd2bfbd810c1"
+          },
+          "Art/android/w/wuzetian_CityAction_body_add.unity3d": {
+            "mirror_sha256": "805f901c2134001ad8335a990c9598f00e0f3d6b9b9052a4921644511bdaa3c9",
+            "package_sha256": "805f901c2134001ad8335a990c9598f00e0f3d6b9b9052a4921644511bdaa3c9"
+          },
+          "Art/android/w/wuzetian_CityAction_cam_add.unity3d": {
+            "mirror_sha256": "5a5fc38af893b0e2ba1078b7d0c10a1a3e0d46b723e08ff3ec5a175b47009290",
+            "package_sha256": "5a5fc38af893b0e2ba1078b7d0c10a1a3e0d46b723e08ff3ec5a175b47009290"
+          },
+          "Art/android/w/wuzetian_CityAction_chibang_add.unity3d": {
+            "mirror_sha256": "d73ca509d5ef09e61fc919bd121835b4c93d3295646828c79e0e249c92ce6d44",
+            "package_sha256": "d73ca509d5ef09e61fc919bd121835b4c93d3295646828c79e0e249c92ce6d44"
+          },
+          "Art/android/w/wuzetian_CityAction_fenghuang_add.unity3d": {
+            "mirror_sha256": "c98e4e54240f43eabb5bdd0dd2cbb2f097150f95cb0932d8b5be14e405822a4e",
+            "package_sha256": "c98e4e54240f43eabb5bdd0dd2cbb2f097150f95cb0932d8b5be14e405822a4e"
+          },
+          "Art/android/w/wuzetian_CityAction_fenwei_add.unity3d": {
+            "mirror_sha256": "85c98ecbad676ae39622e3da783a1be772a3ab4834efe42470c844bda5a172f6",
+            "package_sha256": "85c98ecbad676ae39622e3da783a1be772a3ab4834efe42470c844bda5a172f6"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_L.unity3d": {
+            "package_sha256": "b94e95572bc946814446e655ef6bc20c9c859df220bc4649c0628be4dcb881ee"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_L_add.unity3d": {
+            "mirror_sha256": "0ad09311f8663b453c62343f81f3d205269c26f83bf924af2e95eb70d5e64880",
+            "package_sha256": "0ad09311f8663b453c62343f81f3d205269c26f83bf924af2e95eb70d5e64880"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_L_skin01_add.unity3d": {
+            "mirror_sha256": "ca4daf5958f934bdee0d095bf2e1e4e398fa26f6594337ea15f02f0b9ba93ba9",
+            "package_sha256": "ca4daf5958f934bdee0d095bf2e1e4e398fa26f6594337ea15f02f0b9ba93ba9"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_R.unity3d": {
+            "package_sha256": "771143dfbaf11e44a66a1a7b2df144b670dddf0b3bc8545e1b9ae567aac6761b"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_R_add.unity3d": {
+            "mirror_sha256": "d1370b2ee6b3801c0f60d08a70f39294cc9684e05a13dd4d13fc99f7d82642c8",
+            "package_sha256": "d1370b2ee6b3801c0f60d08a70f39294cc9684e05a13dd4d13fc99f7d82642c8"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_R_skin01_add.unity3d": {
+            "mirror_sha256": "09ad30e8ac666ffb1515f1f538fd15025df7f68a3844d3d423f0993b8fdd814e",
+            "package_sha256": "09ad30e8ac666ffb1515f1f538fd15025df7f68a3844d3d423f0993b8fdd814e"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_CityAction_cam_add.unity3d": {
+            "mirror_sha256": "8e4da81469a08f84971a3bccb6dd54af38e9201307ca555d9c0329a6e5500e0e",
+            "package_sha256": "8e4da81469a08f84971a3bccb6dd54af38e9201307ca555d9c0329a6e5500e0e"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_CityAction_fenghuang_add.unity3d": {
+            "mirror_sha256": "36c27d5a7ff4d268426741668718d4f7120cdf1fc05d3f6e860c400936a3b241",
+            "package_sha256": "36c27d5a7ff4d268426741668718d4f7120cdf1fc05d3f6e860c400936a3b241"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_CityAction_fenwei_add.unity3d": {
+            "mirror_sha256": "a77d5c95f92933d9586ad32f6e9b8156b8ade4a50c70ecde45d86e28cf186b58",
+            "package_sha256": "a77d5c95f92933d9586ad32f6e9b8156b8ade4a50c70ecde45d86e28cf186b58"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_body_add.unity3d": {
+            "mirror_sha256": "3542a91da083279c17f07f9479172d67fa4e561476e795c66383cd78519835e4",
+            "package_sha256": "3542a91da083279c17f07f9479172d67fa4e561476e795c66383cd78519835e4"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_cam_add.unity3d": {
+            "mirror_sha256": "ef5527364a5c17e2216a05fd08a204d760a996a10d664ac64a24b2a62b5cc53f",
+            "package_sha256": "ef5527364a5c17e2216a05fd08a204d760a996a10d664ac64a24b2a62b5cc53f"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_chibang_add.unity3d": {
+            "mirror_sha256": "775e6a1d940dbf0da2bcf6847c5cafcfcdacc978dec0b1f163d8f98fbe3e562e",
+            "package_sha256": "775e6a1d940dbf0da2bcf6847c5cafcfcdacc978dec0b1f163d8f98fbe3e562e"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_fenghuang_add.unity3d": {
+            "mirror_sha256": "2f32dfbf30344d2452be0eeffd701be9f075bd8a13d97a351c58505bc4682c6b",
+            "package_sha256": "2f32dfbf30344d2452be0eeffd701be9f075bd8a13d97a351c58505bc4682c6b"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_fenwei_add.unity3d": {
+            "mirror_sha256": "75166126570b6400d4805f45d33ddcdc43ec20b8bdcc08f523ee45379ded6cb0",
+            "package_sha256": "75166126570b6400d4805f45d33ddcdc43ec20b8bdcc08f523ee45379ded6cb0"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_jianbang_L_add.unity3d": {
+            "mirror_sha256": "7096154aef6e5b508956a0586d3502968c4f78a7e696dd4a7fc51c02e0c210e6",
+            "package_sha256": "7096154aef6e5b508956a0586d3502968c4f78a7e696dd4a7fc51c02e0c210e6"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_jianbang_L_skin01_add.unity3d": {
+            "mirror_sha256": "7fa5aac3bdb13899f6288b0e83a9d2575edcf4d1936175c3dab66fb6496077d3",
+            "package_sha256": "7fa5aac3bdb13899f6288b0e83a9d2575edcf4d1936175c3dab66fb6496077d3"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_jianbang_R_add.unity3d": {
+            "mirror_sha256": "62b5af355bb230d04704197abb6b33c3577bc6ce3fde2e9efba3b138777370fd",
+            "package_sha256": "62b5af355bb230d04704197abb6b33c3577bc6ce3fde2e9efba3b138777370fd"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_jianbang_R_skin01_add.unity3d": {
+            "mirror_sha256": "5d5f0159f685d74dbc8c50e2c3d35e5cee33abdd7a88befa79d930cd26058bfe",
+            "package_sha256": "5d5f0159f685d74dbc8c50e2c3d35e5cee33abdd7a88befa79d930cd26058bfe"
+          },
+          "AstcInPack/UI/android/Hero1291_add.unity3d": {
+            "package_sha256": "fe1128bc07381d6691543b41b32d0745003555dc1b18a6ac8d01f9432fbb56eb"
+          },
+          "Audio/android/show_vo_2291.2021.bnk": {
+            "mirror_sha256": "7572db68f2cfec740be8ef080dcef8b9b4116f010b21d26e727fa2d95e1c57cb",
+            "package_sha256": "7572db68f2cfec740be8ef080dcef8b9b4116f010b21d26e727fa2d95e1c57cb"
+          },
+          "Audio/android/vo_2291.2021.bnk": {
+            "mirror_sha256": "d9147339e7c2ae06af5eb55ddffc160bfa4a580b7d294de653b0911252d4cf0c",
+            "package_sha256": "d9147339e7c2ae06af5eb55ddffc160bfa4a580b7d294de653b0911252d4cf0c"
+          },
+          "Document/android/SkinEffectVisible2291.unity3d": {
+            "mirror_sha256": "7a4e5881e9536c4cac6ce694cead3c244cacbcdedd1192adb914fa0811bd50c4",
+            "package_sha256": "7a4e5881e9536c4cac6ce694cead3c244cacbcdedd1192adb914fa0811bd50c4"
+          },
+          "UI/android/Atlas_ShareBackground68_add.unity3d": {
+            "mirror_sha256": "e710cc2ebc77a8be77acf8a886133433fb87904b4eca81bbff63b9d7c69f0150",
+            "package_sha256": "e710cc2ebc77a8be77acf8a886133433fb87904b4eca81bbff63b9d7c69f0150"
+          },
+          "UI/android/Atlas_SkillIconAdd35_add.unity3d": {
+            "mirror_sha256": "a4c266dcdcc3bd12caec5bc440595fcf5295604a041c929f04010ef0b8cc2e3d",
+            "package_sha256": "a4c266dcdcc3bd12caec5bc440595fcf5295604a041c929f04010ef0b8cc2e3d"
+          },
+          "UI/android/Hero1291_add.unity3d": {
+            "mirror_sha256": "1d8ac4e1fe51a41679f456111d148bb6a610b35f713cbddbbcc76b0b767b6382",
+            "package_sha256": "fe1128bc07381d6691543b41b32d0745003555dc1b18a6ac8d01f9432fbb56eb"
+          }
+        },
+        "portrait": {
+          "card_assets": [],
+          "native_card": null,
+          "package_candidate": "static_fallback",
+          "route_candidates": []
+        },
+        "second_form": {
+          "activation_resources": [],
+          "battle_entries": [],
+          "declared": false
+        },
+        "target_slot": 1,
+        "zip_sha256": "3053d863931d2c6616bbb5920ed28d8f9bc23cfa0d416fe9f99fec0d356f7e10"
+      },
+      {
+        "advanced_route": {},
+        "category": "visual",
+        "coverage_notes": [],
+        "document_rows": [
+          {
+            "id": 2291,
+            "mirror_sha256": "e5fe203168ed5f0924d8bcc8cb1cc31cf65817d9fc813c1d1f385e2ab5be695b",
+            "package_sha256": "8413f2dc32d9d6ca6d36a44e4cd007479e78215fd2263829c21641f380bccc92",
+            "table": "HeroCostume.bytes"
+          },
+          {
+            "id": 129,
+            "mirror_sha256": "3e15a6be10e1dab88dde98b8ea28abd414d85b15dad7dc1c59116b3e6ef92c4b",
+            "package_sha256": "3e15a6be10e1dab88dde98b8ea28abd414d85b15dad7dc1c59116b3e6ef92c4b",
+            "table": "Hero.bytes"
+          }
+        ],
+        "package": "Zetian-Sunset-Luminance.zip",
+        "physical": {
+          "Art/android/h/hero_wuzetian_skin.unity3d": {
+            "mirror_sha256": "576cce5056494f13a13d3aa6db3d330fed4edeb0cc3ca53284432ec837d428e2",
+            "package_sha256": "c32a170f8f061e28dba2b443702d84106c7d198a1c0d61e524ea6bb77be7bee4"
+          },
+          "Art/android/h/hero_wuzetian_skin_extlow_add.unity3d": {
+            "mirror_sha256": "ce8c7f74b69b49920822fe6e706e5a5a9e31d5b8bf36c3f2b66e79282e1a7aac",
+            "package_sha256": "744399722dddc001b59e7dc5a5d83a3bd39103d8ccfb7575aae57e7fbcaf88f6"
+          },
+          "Art/android/h/hero_wuzetian_skin_extlow_shadow_high_add.unity3d": {
+            "package_sha256": "b9a9e0d958c1a2c2d95f7f5825aeedc6b518b3215e6f730061cf8544242d6d6f"
+          },
+          "Art/android/h/hero_wuzetian_skin_high_add.unity3d": {
+            "mirror_sha256": "be4cd021adebe64a00a97e1804376a4eab38e41e7c4a8ac3833e8cfc85234b99",
+            "package_sha256": "99e2d46796068e425337bd0da92efa187773b832b354b9d13b03c1c6f7528326"
+          },
+          "Art/android/h/hero_wuzetian_skin_shadow_high_add.unity3d": {
+            "mirror_sha256": "d04396ba5d715f4fd0ac74c3100bfee57f9923e440307b88818e46201271c1f4",
+            "package_sha256": "a1e3842a2f25b9972bbb70796034e7917c2b139bf2a434422ca71890250ca0ba"
+          },
+          "Art/android/r/wuzetian.unity3d": {
+            "package_sha256": "8eae209c92ba491a88ab209429e484e9f51f6686674b5631280992253e6e8f5f"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bip002_Spine.unity3d": {
+            "package_sha256": "db2545b8fe0d292a3278129d16f7f6d34067cfa75d66045a6af60d012f2537fe"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bip002_Spine_skin03_add.unity3d": {
+            "mirror_sha256": "3a4b1edbbe3a9f9cf8aa9e0b1678b98bdae2183494f2c7f6f0f70e402e8384f6",
+            "package_sha256": "3a4b1edbbe3a9f9cf8aa9e0b1678b98bdae2183494f2c7f6f0f70e402e8384f6"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bone_103.unity3d": {
+            "package_sha256": "7ce41f9ebff52a9231052fead04f311ea152e6e5e9284b1c5d42545bb231a79f"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bone_103_skin03_add.unity3d": {
+            "mirror_sha256": "f0ae6dd124e47a2ba09dd0cb4b940594be06b3e460383cb3403a4eeeeacd7d02",
+            "package_sha256": "f0ae6dd124e47a2ba09dd0cb4b940594be06b3e460383cb3403a4eeeeacd7d02"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bone_112.unity3d": {
+            "package_sha256": "a6b49c1127f02c7b24fa8f6b08325d01c3bb0c3853d4faf45175810bd0534b0e"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bone_112_skin03_add.unity3d": {
+            "mirror_sha256": "407e06d77aee28f0cf1c45eaf92bb41560773b978e13e2265d107a06f667664b",
+            "package_sha256": "407e06d77aee28f0cf1c45eaf92bb41560773b978e13e2265d107a06f667664b"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bone_141.unity3d": {
+            "package_sha256": "af66f2f6a3616a733e10d81f1c305e616ec2acb42352fe731f33d1d21055ebd9"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bone_141_skin03_add.unity3d": {
+            "mirror_sha256": "618ccfa9569e1c2e0dbc521b577a4826d35ec712766df03ace20b12f7763c33e",
+            "package_sha256": "618ccfa9569e1c2e0dbc521b577a4826d35ec712766df03ace20b12f7763c33e"
+          },
+          "Art/android/w/Wuzetian_cityaction_cam.unity3d": {
+            "package_sha256": "040c9303357f102ec8c630b8b4c63725b5b2331f0fbeba6b0d81572d1f269599"
+          },
+          "Art/android/w/Wuzetian_cityaction_cam_skin03_add.unity3d": {
+            "mirror_sha256": "53a999e2c490370f74b4b37b871fbe94e54b7db5ca0090fd75c61b51dd9f9786",
+            "package_sha256": "53a999e2c490370f74b4b37b871fbe94e54b7db5ca0090fd75c61b51dd9f9786"
+          },
+          "Art/android/w/Wuzetian_cityaction_move.unity3d": {
+            "package_sha256": "82be7ec94810c78a56b328a42184599a336d88fe6dea1f93b22ec425f1e4c09c"
+          },
+          "Art/android/w/Wuzetian_cityaction_move_skin03_add.unity3d": {
+            "mirror_sha256": "b25753293f5dcf4842d6e2850cd50f7bde6897b749e6ee08a88c06030f26c16b",
+            "package_sha256": "b25753293f5dcf4842d6e2850cd50f7bde6897b749e6ee08a88c06030f26c16b"
+          },
+          "Art/android/w/Wuzetian_cityaction_phoenix.unity3d": {
+            "package_sha256": "281976d4e3a5648ead1d53aa75df044e70029a7e816664caca20f49a275622fb"
+          },
+          "Art/android/w/Wuzetian_cityaction_phoenix_skin03_add.unity3d": {
+            "mirror_sha256": "ad43ca25dae1873b82a9aa0d2bb39d8ad5ae944d6ea93340c6b306a8a4e92bce",
+            "package_sha256": "ad43ca25dae1873b82a9aa0d2bb39d8ad5ae944d6ea93340c6b306a8a4e92bce"
+          },
+          "Art/android/w/wuzetian_CityAction_body_add.unity3d": {
+            "mirror_sha256": "805f901c2134001ad8335a990c9598f00e0f3d6b9b9052a4921644511bdaa3c9",
+            "package_sha256": "805f901c2134001ad8335a990c9598f00e0f3d6b9b9052a4921644511bdaa3c9"
+          },
+          "Art/android/w/wuzetian_CityAction_cam_add.unity3d": {
+            "mirror_sha256": "5a5fc38af893b0e2ba1078b7d0c10a1a3e0d46b723e08ff3ec5a175b47009290",
+            "package_sha256": "5a5fc38af893b0e2ba1078b7d0c10a1a3e0d46b723e08ff3ec5a175b47009290"
+          },
+          "Art/android/w/wuzetian_CityAction_chibang_add.unity3d": {
+            "mirror_sha256": "d73ca509d5ef09e61fc919bd121835b4c93d3295646828c79e0e249c92ce6d44",
+            "package_sha256": "d73ca509d5ef09e61fc919bd121835b4c93d3295646828c79e0e249c92ce6d44"
+          },
+          "Art/android/w/wuzetian_CityAction_fenghuang_add.unity3d": {
+            "mirror_sha256": "c98e4e54240f43eabb5bdd0dd2cbb2f097150f95cb0932d8b5be14e405822a4e",
+            "package_sha256": "c98e4e54240f43eabb5bdd0dd2cbb2f097150f95cb0932d8b5be14e405822a4e"
+          },
+          "Art/android/w/wuzetian_CityAction_fenwei_add.unity3d": {
+            "mirror_sha256": "85c98ecbad676ae39622e3da783a1be772a3ab4834efe42470c844bda5a172f6",
+            "package_sha256": "85c98ecbad676ae39622e3da783a1be772a3ab4834efe42470c844bda5a172f6"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_L_add.unity3d": {
+            "mirror_sha256": "0ad09311f8663b453c62343f81f3d205269c26f83bf924af2e95eb70d5e64880",
+            "package_sha256": "0ad09311f8663b453c62343f81f3d205269c26f83bf924af2e95eb70d5e64880"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_R_add.unity3d": {
+            "mirror_sha256": "d1370b2ee6b3801c0f60d08a70f39294cc9684e05a13dd4d13fc99f7d82642c8",
+            "package_sha256": "d1370b2ee6b3801c0f60d08a70f39294cc9684e05a13dd4d13fc99f7d82642c8"
+          },
+          "Art/android/w/wuzetian_Idle1_2.unity3d": {
+            "mirror_sha256": "5087332221155128ba6fdc27442d2492ff7c226b1e5707b55e0d90871584f7b6",
+            "package_sha256": "388ff61d2a519f6206b49c9995171ec5fd347c4100e1aa8c5ff75b4547135393"
+          },
+          "Art/android/w/wuzetian_Idle1_5.unity3d": {
+            "mirror_sha256": "938193c6dc4e37496642d96108c2b6989e0ffd559d1477fc47dbfb88be857547",
+            "package_sha256": "39cd0e9c3e8536e456089807fc707c2a296e3a0688eb788d67de8e8b21a72590"
+          },
+          "Art/android/w/wuzetian_Idle4_6.unity3d": {
+            "mirror_sha256": "b970c6dc9c65ec9368389557a04e95613f46ae14f5240457b6120940b3da4bd3",
+            "package_sha256": "8aea861cc160431dfbf621c5eb8266dfda69a780011f5b3f0bbefe4fbb004da2"
+          },
+          "Art/android/w/wuzetian_Touch1_Up6_2.unity3d": {
+            "mirror_sha256": "3126e5c9dfde8ec46735c20cba30c61bbddea2db7dfdcec4b013af877059ef60",
+            "package_sha256": "856d8eed69b3e25b423de2845a91050d9b145e6f55007889f6a1350fd8578401"
+          },
+          "Art/android/w/wuzetian_attack_bullet_01.unity3d": {
+            "mirror_sha256": "3124a4b778305f22ee0fe58b2e23e3e34731a484999577e204415684dd5a3232",
+            "package_sha256": "0f5710f0187d474e6325a2dcfaeeded6dbf71ba6b692386b70554ba760775d03"
+          },
+          "Art/android/w/wuzetian_attack_fire.unity3d": {
+            "mirror_sha256": "62c9379e6864930429c8c73f44bf124b9116c89ae77379c65316572ec7d077b7",
+            "package_sha256": "b0b38e51a949c3d75815ff1dcdb556b1f1547e0b8e134ec3ec35a25e445f5238"
+          },
+          "Art/android/w/wuzetian_attack_hit.unity3d": {
+            "mirror_sha256": "cb4d59b8dd76a92d719c4ea8341420c07fdc1300828b49981af21afb753b7fae",
+            "package_sha256": "0cbd42d80c4309ead11121c30603f6f0cc3eb5260728f66f6b6538174b829e34"
+          },
+          "Art/android/w/wuzetian_skill01_hit.unity3d": {
+            "mirror_sha256": "53bdb0d6243fddb106247ba8673e4af637421ce4af5b218b5f6f8567562c8579",
+            "package_sha256": "31010e09753c787d9b92c84ebf31abbb0d47db264ea1c876d6e8f2cd68c2a2fd"
+          },
+          "Art/android/w/wuzetian_skill01_hit03.unity3d": {
+            "mirror_sha256": "2c3e19f1c1534d14d268b2e9f5f5bf711310132e3b8a66112434f51e88046069",
+            "package_sha256": "f7084d883f14b04f0abcac584cf1251ee29cd58e847a593e5c7e3f2d8b880765"
+          },
+          "Art/android/w/wuzetian_skill01_obj_01.unity3d": {
+            "mirror_sha256": "036b8927f5bb8ca0667226277da6e5ea26831028e8c348c6983724c0e56cf4e0",
+            "package_sha256": "76d8c9c2f492f49e1fb56ffb66b6f754cd37cc7603c3a09823d44193aca0f366"
+          },
+          "Art/android/w/wuzetian_skill01_obj_02.unity3d": {
+            "mirror_sha256": "8cad619fe8052e7c6240840b644e50836d307dfa958251dd8d6593e817f4ad6d",
+            "package_sha256": "4112506ac75a9c668b232fc52015507c865ee83f18c5f7ab78e6862521d9bc89"
+          },
+          "Art/android/w/wuzetian_skill01_obj_03.unity3d": {
+            "mirror_sha256": "db01c16d7861a1626473bf88e6026341b47ad3785a2ebd2c346141f1e560c284",
+            "package_sha256": "36f9a032259f4e42f0476b93b4c815f62b7e6342a427d29d7227ffa472d9e3b1"
+          },
+          "Art/android/w/wuzetian_skill01_qishou03.unity3d": {
+            "mirror_sha256": "11519406862714beb68afae71c930ae52ca2815b312f4a801a604820ba73d563",
+            "package_sha256": "193718fd0e5e88e56ab3f16bd75646bd3936485a691eb77a601e5cffc3e87849"
+          },
+          "Art/android/w/wuzetian_skill01_warning_01.unity3d": {
+            "mirror_sha256": "443f6a14af695f49df7c2ec153fc897db4dd71cdeef4f6600551070328a0731f",
+            "package_sha256": "ad24a1dfc4965b1bd0181842d61be2ead5f5a26c21d44ae383f99da5f5c8fe46"
+          },
+          "Art/android/w/wuzetian_skill01_warning_03.unity3d": {
+            "mirror_sha256": "4198b4ca860a6b7125afe974728db1b1f89a07f2e9586566e815cdc76841c8dc",
+            "package_sha256": "10d3488a6430ed6c67c8e00d1b23b019c10a4e9307e4d93f529eba3ee8390537"
+          },
+          "Art/android/w/wuzetian_skill02_fenghuang_trail.unity3d": {
+            "mirror_sha256": "07c3c1f8700161acada9efee1b27b0c61b23dea61016600dad39bfb86e65fe63",
+            "package_sha256": "ee80d6af3166b8a0ba71bd72edabeb2d9e8a760eb9b1e0c461fed994d091360c"
+          },
+          "Art/android/w/wuzetian_skill02_fire.unity3d": {
+            "mirror_sha256": "90776ad3b468b52e5eb839217bef52ce290329b16bca0586521c7d8fbe21b73e",
+            "package_sha256": "b8d06d0f860a736f43e6c7ac27738f0700b44e3281146e8a6b2cc4135f7da7d6"
+          },
+          "Art/android/w/wuzetian_skill02_hit.unity3d": {
+            "mirror_sha256": "dc06203a0e3aeafdcf296e1456a353f829c4f156ee604238b56d4c3af205e9a8",
+            "package_sha256": "2f2c9bec422329e75424ad2677333bd97b94c4b8d53052bf90e847c35b031c4a"
+          },
+          "Art/android/w/wuzetian_skill02_obj_loop.unity3d": {
+            "mirror_sha256": "1dd9eb486ca3544c7f821b9715a7b24caf8a3cbf87b63406bd8fb3d3856bf347",
+            "package_sha256": "a6f04f7dd40d9fa999d4ad5b679c96c84fc535288f64cde9c65dd68334d2fe43"
+          },
+          "Art/android/w/wuzetian_skill02_warning_loop.unity3d": {
+            "mirror_sha256": "baf1ddbec55ac602b14b580932319c18b736ff5344279026f88eb2cc67546a8b",
+            "package_sha256": "00f8388cbe6df1c6fc047bbedb194aa1d635f69cda61e951ee318a8c2d144348"
+          },
+          "Art/android/w/wuzetian_skill0_keep_01.unity3d": {
+            "mirror_sha256": "48c269613e11e7e9207b6c1802ead9c34f6eb6ac6f91b4f256e9ef1e581b7e2d",
+            "package_sha256": "445adbf9eaaa4342f7c3340373cd4b4e990d39660ba3dd55e2c1bc3d4f671ad0"
+          },
+          "Art/android/w/wuzetian_skill0_keep_02.unity3d": {
+            "mirror_sha256": "8f245597fd0a4f05506827fc385bcf47f7f11db98b526592c93a7392d8af0eeb",
+            "package_sha256": "6bbf94e4d401f0610af3705d26d0ee28dabeec568c07ca0aab8c543bbeea73e4"
+          },
+          "Art/android/w/wuzetian_skill0_keep_03.unity3d": {
+            "mirror_sha256": "e9ee15dd1ed427dca2f535c6fd7068e6de309f8c1be2327e32f67b9f10a2c005",
+            "package_sha256": "2fd635f0d8945691195b1ee20cadf6d5bc44851f5eeef2beaf8b96ac0f794fb7"
+          },
+          "Art/android/w/wuzetian_skill0_ranghit_01.unity3d": {
+            "mirror_sha256": "9d9bc144c18685b763c3e80b44de8b7843034494e79a3ab918fc3829e7071342",
+            "package_sha256": "92c2fbec3b94f1e989f7d8ae41dfa6a7de9ed9ecb6b6c9d4795eddf0c3db15b0"
+          },
+          "Art/android/w/wuzetian_skill2_fenghuang.unity3d": {
+            "mirror_sha256": "8b68e5740ce28214fe827f0b07fbb024af1634fe33973dc2a57307d77bb5f870",
+            "package_sha256": "cd7af83eebf3a158908f78976449acbfd010cbd783b5b58082a4846ad4770c35"
+          },
+          "Art/android/w/wuzetian_skill3_fire_01.unity3d": {
+            "mirror_sha256": "6a1a0987c90029d781d876a2a4226323b03315ba2e91c327e201826594c09120",
+            "package_sha256": "c8f772abdbee2e62cdaddc3a1305cf7750a46622e165cbe99c16e58605c6a79a"
+          },
+          "Art/android/w/wuzetian_skill3_fire_02.unity3d": {
+            "mirror_sha256": "fb307c2fb34b505cded1596db571b4c8585c9d11fd35c99747203b5978d6ac08",
+            "package_sha256": "9d532570726943b419796e628f055ffe0adedc5711afec359dee887adc34d2f1"
+          },
+          "Art/android/w/wuzetian_skill3_keep_jiasu.unity3d": {
+            "mirror_sha256": "ceca50ed03f6b2704646dcc6bd9f4001a544e4286d4ee03788b93f705dcdb77a",
+            "package_sha256": "6acc0af2dcd8757d671e0c2d9a41340c55256b6793ac3050266422ade34c46e6"
+          },
+          "Art/android/w/wuzetian_skill3_rangehit_01.unity3d": {
+            "mirror_sha256": "efd0b64de7fefc3b738ef768cfb253839dd6b5d17eaf5d6676219d52c464f1fe",
+            "package_sha256": "bab9d25fd34084758e592844e79e44e0cfcdd1def6039772ceecd6fd3b93c1bd"
+          },
+          "Art/android/w/wuzetian_skill3_yujing_01.unity3d": {
+            "mirror_sha256": "3944a83aea434005f522e406259951548dd8219192ee21a3f3687ba82e1ff81a",
+            "package_sha256": "7858c01d476b05474cd6c96c9935bfeac7228d3dd903933c868b8111d1bd9a44"
+          },
+          "Art/android/zzp1_r/zzp1_renwu_tuowei_wuzetian_skin03_add.unity3d": {
+            "mirror_sha256": "98654e5b23997ecec4341643d4a0edcc97762eb223a6d6134bf7e24842b5a42d",
+            "package_sha256": "98654e5b23997ecec4341643d4a0edcc97762eb223a6d6134bf7e24842b5a42d"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_CityAction_cam_add.unity3d": {
+            "mirror_sha256": "8e4da81469a08f84971a3bccb6dd54af38e9201307ca555d9c0329a6e5500e0e",
+            "package_sha256": "8e4da81469a08f84971a3bccb6dd54af38e9201307ca555d9c0329a6e5500e0e"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_CityAction_fenghuang_add.unity3d": {
+            "mirror_sha256": "36c27d5a7ff4d268426741668718d4f7120cdf1fc05d3f6e860c400936a3b241",
+            "package_sha256": "36c27d5a7ff4d268426741668718d4f7120cdf1fc05d3f6e860c400936a3b241"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_CityAction_fenwei_add.unity3d": {
+            "mirror_sha256": "a77d5c95f92933d9586ad32f6e9b8156b8ade4a50c70ecde45d86e28cf186b58",
+            "package_sha256": "a77d5c95f92933d9586ad32f6e9b8156b8ade4a50c70ecde45d86e28cf186b58"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_attack_bullet_01.unity3d": {
+            "mirror_sha256": "5fd1d009d447cac3758184c58335b03f7afda763f66ecd659319cdd00835c171",
+            "package_sha256": "4e733251b6848d715c6f728ae86225d8d09e5ff95161b4236d1bc8e138f64980"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_attack_bullet_01_skin03_add.unity3d": {
+            "mirror_sha256": "0325613d5d8f005afca628252078cd9a6c3647e949c1baddc2ff0732a5b90118",
+            "package_sha256": "0325613d5d8f005afca628252078cd9a6c3647e949c1baddc2ff0732a5b90118"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_attack_fire.unity3d": {
+            "mirror_sha256": "4548237bb39bad7dd8d6f10c8112bcfacdf8d25c8e44bb422793319c5cd44247",
+            "package_sha256": "178967600972f0cdcf9ecce0cc6c62c4258244a41066e1e03dcd14522040c5c9"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_attack_fire_skin03_add.unity3d": {
+            "mirror_sha256": "62c6cc4df340e2aaf559847eb82aa113957829b8e2c3d4558d1636d7bde8d4fc",
+            "package_sha256": "62c6cc4df340e2aaf559847eb82aa113957829b8e2c3d4558d1636d7bde8d4fc"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_attack_hit.unity3d": {
+            "mirror_sha256": "e6f49b3612c073c90ef505ad2660c22ef2a7beb3ea8814b5767c5121ad96a9d9",
+            "package_sha256": "a67d474f19289e781898151330ffe441cc05389f4f3d164e2b01e09cfa8c53b4"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_attack_hit_skin03_add.unity3d": {
+            "mirror_sha256": "60aad18b49a16791e5019cf2e9db807566abd8ee28e3fb30e8acb755a9f0d0d1",
+            "package_sha256": "60aad18b49a16791e5019cf2e9db807566abd8ee28e3fb30e8acb755a9f0d0d1"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_hit.unity3d": {
+            "mirror_sha256": "674b1d9712fe1967e1f473e269e415451d065cd874f8321bb055d0c59becce9e",
+            "package_sha256": "aeebe6027eb99f7b74d410d9c08b6290625a3badbacbe936b69a5079f32d072d"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_hit03.unity3d": {
+            "mirror_sha256": "5723e2b56a064224ea35b3d7027cff59f887b1f9708ff15032c4d593bf6327f0",
+            "package_sha256": "ba278a3dc01f00958e062bb07766b136306d5e36a8a2471f32678c7ebd723476"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_hit03_skin03_add.unity3d": {
+            "mirror_sha256": "fad584d6f0309e826afd10582af67e8c0b9478569a73a6231687458a75c2fda3",
+            "package_sha256": "fad584d6f0309e826afd10582af67e8c0b9478569a73a6231687458a75c2fda3"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_hit_skin03_add.unity3d": {
+            "mirror_sha256": "6483c151c6d4d81daf999e8cd41fc28592a689ce216fa1a2c23c1fb41f398a0a",
+            "package_sha256": "6483c151c6d4d81daf999e8cd41fc28592a689ce216fa1a2c23c1fb41f398a0a"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_obj_01.unity3d": {
+            "mirror_sha256": "6a568eaf69a623f3e0805f9d6957c4e09a1e80c65863738e65e68a4e8625fb89",
+            "package_sha256": "e4907442347cd7c5b4029c8a776a7bc26f78b8788c5c066fbfdaf042dfe5371f"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_obj_01_skin03_add.unity3d": {
+            "mirror_sha256": "08587bb5657767d1863dc70629ac13eeb5d5a17c70cf9d27e9309c0e3187b427",
+            "package_sha256": "08587bb5657767d1863dc70629ac13eeb5d5a17c70cf9d27e9309c0e3187b427"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_obj_02.unity3d": {
+            "mirror_sha256": "bffc0f285b96fe8ed6c15fcc8a1867a773af3907b901a2161ee49b46546503c4",
+            "package_sha256": "6e7d1e865a644adebf1ca3951905bf54b31811efad3f51f3199072d6116837f3"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_obj_02_skin03_add.unity3d": {
+            "mirror_sha256": "e0bf184e2a4f41c57316dc549ac02b3befc6c9d45201d9ceecea286dfbfba3b6",
+            "package_sha256": "e0bf184e2a4f41c57316dc549ac02b3befc6c9d45201d9ceecea286dfbfba3b6"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_obj_03.unity3d": {
+            "mirror_sha256": "ab5bf444f83c6853cc84255fc29f570fe2cabc0f89cb5ea016c57eba76a744fb",
+            "package_sha256": "0e6817d7417cad59fc02e2333a83981d361b690227ef28135ec3834871263e60"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_obj_03_skin03_add.unity3d": {
+            "mirror_sha256": "d8bae390d38b78e5c857cb26aa536d65b0b4600819d84b7ff2c76af10bf9780f",
+            "package_sha256": "d8bae390d38b78e5c857cb26aa536d65b0b4600819d84b7ff2c76af10bf9780f"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_qishou03_skin03_add.unity3d": {
+            "mirror_sha256": "a43af9ff09651863891c90dbf1045466c0926c55b17393abe0eb825a50367a0d",
+            "package_sha256": "a43af9ff09651863891c90dbf1045466c0926c55b17393abe0eb825a50367a0d"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_warning_01.unity3d": {
+            "mirror_sha256": "d3cb00258f5a6329fbbde214fd81e87c4e6466ba8440d17aef32615eccbc1723",
+            "package_sha256": "3752e8d8ede2c50c2ecbee6760267bb361f1f38f00742820f2b7499a59e52d16"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_warning_01_skin03_add.unity3d": {
+            "mirror_sha256": "921307fb0bb6dac66ea899b4999486c428414d09ba6b54069d57c44e9e16237a",
+            "package_sha256": "921307fb0bb6dac66ea899b4999486c428414d09ba6b54069d57c44e9e16237a"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_warning_03.unity3d": {
+            "mirror_sha256": "21b018f03f7c94865605d5b9a23356c7ea51521617700db6a8db2e8ea4246986",
+            "package_sha256": "ef9773f63240e7bd2b0e4ff7a410ff8469c4bfecd85180222539772aeaf61545"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_warning_03_skin03_add.unity3d": {
+            "mirror_sha256": "88977b083188a1d09059cdd5b6985b3fe08f63bd6d330d86971773d98e502769",
+            "package_sha256": "88977b083188a1d09059cdd5b6985b3fe08f63bd6d330d86971773d98e502769"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_fenghuang_trail_skin03_add.unity3d": {
+            "mirror_sha256": "a1a0607fa94abf23dbe13f0749cfada51dabe9dc1c70220d060f7468a05d992a",
+            "package_sha256": "a1a0607fa94abf23dbe13f0749cfada51dabe9dc1c70220d060f7468a05d992a"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_fire.unity3d": {
+            "mirror_sha256": "57c7218cef0dd5c2036fc3c267898b89e87280b5d6614fe22632a71b2cf449bb",
+            "package_sha256": "cc69bd5ac3cba144419254d0c80eb432a5d245ddd5850efbceeb5375a5dfb9a1"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_fire_skin03_add.unity3d": {
+            "mirror_sha256": "6361a0583d2ba5eebda051dde3ca943ddb77f54ba21103f00fcf559d9ca31470",
+            "package_sha256": "6361a0583d2ba5eebda051dde3ca943ddb77f54ba21103f00fcf559d9ca31470"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_hit.unity3d": {
+            "mirror_sha256": "8f7b7250174bafaff876c773b682d0ecdf1e14d0934a6fb975aa394f69583d87",
+            "package_sha256": "a85dd7b3c3f0c64890fca6eeb54a7beb2fd99f54deda9a964e63e77dc1334da9"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_hit_skin03_add.unity3d": {
+            "mirror_sha256": "719f38b9eea3c0cb877795f1abd057e8756122778dcbb15e5fddc4b18def09c6",
+            "package_sha256": "719f38b9eea3c0cb877795f1abd057e8756122778dcbb15e5fddc4b18def09c6"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_obj_loop.unity3d": {
+            "mirror_sha256": "5ad2e1e8649a40d1842b57367e30d03d0b093324917c07a23ac634ebac415628",
+            "package_sha256": "370f506425ec0454ab98e907831f1b81762c9414c2cbe1628bde70cae1918ed9"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_obj_loop_skin03_add.unity3d": {
+            "mirror_sha256": "907c74f6ebcb6e21386829b33dd1724f8c0d6ef1eb25bc03c388b260a5b13677",
+            "package_sha256": "907c74f6ebcb6e21386829b33dd1724f8c0d6ef1eb25bc03c388b260a5b13677"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_warning_loop.unity3d": {
+            "mirror_sha256": "faf4bfcaacbde2623a24721a96185759864a7463ef4e62102b55c7ab6e75c126",
+            "package_sha256": "b32c3f73c47181483a89c7f9fb786dba3b6f77944f5a32923161b8be0de0463b"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_warning_loop_skin03_add.unity3d": {
+            "mirror_sha256": "6dd8ba8ce62079bcdce2db476ce4aac8bdb2dbe76a064e737cff66c433af746a",
+            "package_sha256": "6dd8ba8ce62079bcdce2db476ce4aac8bdb2dbe76a064e737cff66c433af746a"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill0_keep_01.unity3d": {
+            "mirror_sha256": "529155f6db3cd7f07bd1c8a0205633719fbeb5c55eb3aac119ab3c5c737ee666",
+            "package_sha256": "c4149ff20e5a04e4a5939feb5ea3b58d0c15fbbfce31be7d910bd6848e774ba6"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill0_keep_01_skin03_add.unity3d": {
+            "mirror_sha256": "a26549819ff3c26f173c83cda4d77deb04b3da968b2b4d59d75f993329b63254",
+            "package_sha256": "a26549819ff3c26f173c83cda4d77deb04b3da968b2b4d59d75f993329b63254"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill0_keep_02.unity3d": {
+            "mirror_sha256": "11d40ac5d3b46850ef1b377d45ca25e136c377ea84cf08b70d3804c482d50006",
+            "package_sha256": "76aa40e3ebeaeb16860023eb379b7d3e70a0861b812588238bd0ac6fd5d74e7b"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill0_keep_02_skin03_add.unity3d": {
+            "mirror_sha256": "804f2f6f8d5041a315d680e33d5cb05bf2230abe3e7e05430e6b69919b5c8c53",
+            "package_sha256": "804f2f6f8d5041a315d680e33d5cb05bf2230abe3e7e05430e6b69919b5c8c53"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill0_ranghit_01.unity3d": {
+            "mirror_sha256": "efee27206018637bfa53c5034132212df194df8c328627eeee1f9c5c6e0b8bd6",
+            "package_sha256": "68549d94d163488c7fc0254c67ec74fb22744da324aad6a7b876364616c87c1f"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill0_ranghit_01_skin03_add.unity3d": {
+            "mirror_sha256": "ae9678ace2d70b0359d255e9e48da4957629e5e2af8acadc555bb81f24f7fc2b",
+            "package_sha256": "ae9678ace2d70b0359d255e9e48da4957629e5e2af8acadc555bb81f24f7fc2b"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_fire_01.unity3d": {
+            "mirror_sha256": "9d7143d0eb4cdbc534a85b198ffe7232a67c519aaa8aa1dd04814de60a35dd52",
+            "package_sha256": "388362208b5daa754e752ade61d3760b7b6f922a237b34921404b8b3614cb17c"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_fire_01_skin03_add.unity3d": {
+            "mirror_sha256": "6f45dadd21fd60955b91b39357b2c4c53b7cac9bf189e06d2c5608a1196fc7ec",
+            "package_sha256": "6f45dadd21fd60955b91b39357b2c4c53b7cac9bf189e06d2c5608a1196fc7ec"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_keep_jiasu.unity3d": {
+            "mirror_sha256": "e8556c885d89da2d38c385bb41edf8070a88b31f6dca80b37a6faee91a358cb1",
+            "package_sha256": "75dc99978924c008a4ccd7cf273c564f44fb77aa09416157c78a84877f78a080"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_keep_jiasu_skin03_add.unity3d": {
+            "mirror_sha256": "0b535eede6a851658317f891ccdf31efaed6250b188f586d236aa98a968801ce",
+            "package_sha256": "0b535eede6a851658317f891ccdf31efaed6250b188f586d236aa98a968801ce"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_rangehit_01.unity3d": {
+            "mirror_sha256": "f242b26a636c1f684152d28fe99cf224d916b625e027111ac3ea2be8b82b4207",
+            "package_sha256": "45f4729503d86476774635a84eccc8a3fe43574156b8b70af9d009415f38a88c"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_rangehit_01_skin03_add.unity3d": {
+            "mirror_sha256": "9e3a8a1981512435149dbc8b264b16580ce32aa06c9bfd42c0544650896a7fad",
+            "package_sha256": "9e3a8a1981512435149dbc8b264b16580ce32aa06c9bfd42c0544650896a7fad"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_yujing_01.unity3d": {
+            "mirror_sha256": "b3c09ceabecbc15e2dcd8950f7590a9de0dfc5cfe8ccaf6fb6e9cf1660426832",
+            "package_sha256": "b6180bc4a2ba571cd22c2a0e79a456d2ddd91e76c93b28efab4874257009aab2"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_yujing_01_skin03_add.unity3d": {
+            "mirror_sha256": "c1cecf1bda362f3b516b66a1388e882aa20fa2a5b8076f269f9a288edbe3b106",
+            "package_sha256": "c1cecf1bda362f3b516b66a1388e882aa20fa2a5b8076f269f9a288edbe3b106"
+          },
+          "Art/android/zzp2_r/zzp2_renwu_tuowei_wuzetian_skin03_add.unity3d": {
+            "mirror_sha256": "2534256d40dc8a23ccdc88ab8d5ad2461292fe77346f6384301945504db29a7f",
+            "package_sha256": "2534256d40dc8a23ccdc88ab8d5ad2461292fe77346f6384301945504db29a7f"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_Bip002_Spine_skin03_add.unity3d": {
+            "mirror_sha256": "a1f08232194bcb0f1d9fdf13b46788aca8205d41c731c73e6c6468de8e9b1081",
+            "package_sha256": "a1f08232194bcb0f1d9fdf13b46788aca8205d41c731c73e6c6468de8e9b1081"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_Bone_103_skin03_add.unity3d": {
+            "mirror_sha256": "e60725376cc066e1f8c9b87808e6f81fb2963f355abde674e2cc6f8b642ccb6b",
+            "package_sha256": "e60725376cc066e1f8c9b87808e6f81fb2963f355abde674e2cc6f8b642ccb6b"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_Bone_112_skin03_add.unity3d": {
+            "mirror_sha256": "a94539aa4b88135e83ce02f4acff8f6cb7707fda3d74a4672864629d196b4a55",
+            "package_sha256": "a94539aa4b88135e83ce02f4acff8f6cb7707fda3d74a4672864629d196b4a55"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_Bone_141_skin03_add.unity3d": {
+            "mirror_sha256": "cbc1a89583d51fd5f5f775086ab0b3c7e885f2aae34a8ad440bf16b58cdef797",
+            "package_sha256": "cbc1a89583d51fd5f5f775086ab0b3c7e885f2aae34a8ad440bf16b58cdef797"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_cam_skin03_add.unity3d": {
+            "mirror_sha256": "6ddffd1824b5a0b5e8c2285f66d1595a5f65b688d86127663c3552692c2d5f5d",
+            "package_sha256": "6ddffd1824b5a0b5e8c2285f66d1595a5f65b688d86127663c3552692c2d5f5d"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_move_skin03_add.unity3d": {
+            "mirror_sha256": "2e459b91f47f733d7996bbaf7cc7bdfc04fceccf91d319ef6c876bf608251717",
+            "package_sha256": "2e459b91f47f733d7996bbaf7cc7bdfc04fceccf91d319ef6c876bf608251717"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_phoenix_skin03_add.unity3d": {
+            "mirror_sha256": "f709b98179881d6aaa3a3f783af2029bb41124f73a26794435a397dab1339775",
+            "package_sha256": "f709b98179881d6aaa3a3f783af2029bb41124f73a26794435a397dab1339775"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_body_add.unity3d": {
+            "mirror_sha256": "3542a91da083279c17f07f9479172d67fa4e561476e795c66383cd78519835e4",
+            "package_sha256": "3542a91da083279c17f07f9479172d67fa4e561476e795c66383cd78519835e4"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_cam_add.unity3d": {
+            "mirror_sha256": "ef5527364a5c17e2216a05fd08a204d760a996a10d664ac64a24b2a62b5cc53f",
+            "package_sha256": "ef5527364a5c17e2216a05fd08a204d760a996a10d664ac64a24b2a62b5cc53f"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_chibang_add.unity3d": {
+            "mirror_sha256": "775e6a1d940dbf0da2bcf6847c5cafcfcdacc978dec0b1f163d8f98fbe3e562e",
+            "package_sha256": "775e6a1d940dbf0da2bcf6847c5cafcfcdacc978dec0b1f163d8f98fbe3e562e"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_fenghuang_add.unity3d": {
+            "mirror_sha256": "2f32dfbf30344d2452be0eeffd701be9f075bd8a13d97a351c58505bc4682c6b",
+            "package_sha256": "2f32dfbf30344d2452be0eeffd701be9f075bd8a13d97a351c58505bc4682c6b"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_fenwei_add.unity3d": {
+            "mirror_sha256": "75166126570b6400d4805f45d33ddcdc43ec20b8bdcc08f523ee45379ded6cb0",
+            "package_sha256": "75166126570b6400d4805f45d33ddcdc43ec20b8bdcc08f523ee45379ded6cb0"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_jianbang_L_add.unity3d": {
+            "mirror_sha256": "7096154aef6e5b508956a0586d3502968c4f78a7e696dd4a7fc51c02e0c210e6",
+            "package_sha256": "7096154aef6e5b508956a0586d3502968c4f78a7e696dd4a7fc51c02e0c210e6"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_jianbang_R_add.unity3d": {
+            "mirror_sha256": "62b5af355bb230d04704197abb6b33c3577bc6ce3fde2e9efba3b138777370fd",
+            "package_sha256": "62b5af355bb230d04704197abb6b33c3577bc6ce3fde2e9efba3b138777370fd"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_attack_bullet_01.unity3d": {
+            "mirror_sha256": "3619ff35d0a527bd0e7daef8984ae7ea3e71389d6f926236a2941be3084b5085",
+            "package_sha256": "e3ab6a9dce286ef6daf42337e824b6310086a75c465bba25f0dd6be5e71055b1"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_attack_bullet_01_skin03_add.unity3d": {
+            "mirror_sha256": "38ecf761c48b5a5df7b3c1dd71a47ddd1734619ac708d9a03b4ca307b427c012",
+            "package_sha256": "38ecf761c48b5a5df7b3c1dd71a47ddd1734619ac708d9a03b4ca307b427c012"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_attack_fire.unity3d": {
+            "mirror_sha256": "c808ed48e677104103b81f40e64a79821052e5d021ce1b0263484fcd82e3beb7",
+            "package_sha256": "5f72c75258fae2722eda2135aca7374e697639edfdcdbb1aa26077a562a122ae"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_attack_fire_skin03_add.unity3d": {
+            "mirror_sha256": "73dc430b49741abf61d72134338f74a36549acd2273cfdb814244cb731a1dcef",
+            "package_sha256": "73dc430b49741abf61d72134338f74a36549acd2273cfdb814244cb731a1dcef"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_attack_hit.unity3d": {
+            "mirror_sha256": "4f0437cd30f1feb6bc58f6b5f68420d4fd1f74f00636039cd8eb2aa7aac2a030",
+            "package_sha256": "4e0303ad9992697c8a81f49c0ba4c3249368bac7787ec728a11f71f3928f2612"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_attack_hit_skin03_add.unity3d": {
+            "mirror_sha256": "779b2cc379fe4d8552ec91189b645a4c34a0d9f574b11dc92159cd3020ac6452",
+            "package_sha256": "779b2cc379fe4d8552ec91189b645a4c34a0d9f574b11dc92159cd3020ac6452"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_hit.unity3d": {
+            "mirror_sha256": "67be598f0679d6c4bc12b4e8d6f62ac7314512c3db6899642f601f780e30fe85",
+            "package_sha256": "ba1885de360b39a268b7fc196aa86765e26699a56da5f2045087bc6194d103c9"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_hit03.unity3d": {
+            "mirror_sha256": "3f3340b55051dab1b471d3c7f0b787a1c6c8dff83c2d5a93abe8d47b8ec587bb",
+            "package_sha256": "fb2f02d061a7cf53954e3a883b2905b6ef720dc0ddf7a6a17c65b98b903108c7"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_hit03_skin03_add.unity3d": {
+            "mirror_sha256": "4a30983d9c7c4563f1369b027f7b7849748528e79d82b119b1fa53de1e6fa29c",
+            "package_sha256": "4a30983d9c7c4563f1369b027f7b7849748528e79d82b119b1fa53de1e6fa29c"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_hit_skin03_add.unity3d": {
+            "mirror_sha256": "ca2452f611a354d47248bff165e6062e066723cf58c101b38cb7c5e6fa1451b8",
+            "package_sha256": "ca2452f611a354d47248bff165e6062e066723cf58c101b38cb7c5e6fa1451b8"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_obj_01.unity3d": {
+            "mirror_sha256": "05380ff426833ccc43d561f76e2eaac47a564ecbd28aa9a75c217520c916d18e",
+            "package_sha256": "b60de71c755a4fd3d23d592b8c1a2ae4d18da32e7c9efabd786663f41465d8a0"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_obj_01_skin03_add.unity3d": {
+            "mirror_sha256": "cc2bd973db3a47d733f5977edd313763d9fee0a86d016befa582bdea9f4a9382",
+            "package_sha256": "cc2bd973db3a47d733f5977edd313763d9fee0a86d016befa582bdea9f4a9382"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_obj_02.unity3d": {
+            "mirror_sha256": "572440dd4ebb72a5bb36cec115d03546b7177c6c5b327c2d5b92d52cb35479b3",
+            "package_sha256": "896177b99b4d5759b784a05c81f235df3731584a380cda7ddca4cf18bfab11dd"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_obj_02_skin03_add.unity3d": {
+            "mirror_sha256": "8e21227463510a260ed4bff770398cfe49e4f1f0897fdc0aadcb6e958d659e8e",
+            "package_sha256": "8e21227463510a260ed4bff770398cfe49e4f1f0897fdc0aadcb6e958d659e8e"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_obj_03.unity3d": {
+            "mirror_sha256": "4c6f9202c8b379f5cda49ace6c16d33c246de82dd604a8f04522997038320fc4",
+            "package_sha256": "18d70e0164ac45dadc6aceb5673e0bfbe6b64f1fdf70558c5b6083fbe953e1e1"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_obj_03_skin03_add.unity3d": {
+            "mirror_sha256": "538e1acb39134339534eae653c1fe8b17f8d9c620cd4a25d949a6e86f8e58295",
+            "package_sha256": "538e1acb39134339534eae653c1fe8b17f8d9c620cd4a25d949a6e86f8e58295"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_qishou03_skin03_add.unity3d": {
+            "mirror_sha256": "0e9ac428a9a36b03b05bc305aa8745d6c2ee13cd4bc9e04b805e5867ba2093c0",
+            "package_sha256": "0e9ac428a9a36b03b05bc305aa8745d6c2ee13cd4bc9e04b805e5867ba2093c0"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_warning_01.unity3d": {
+            "mirror_sha256": "b7a947830704acd3ea6f6ee0c37aa02591ec6349fec10633ca75f8e60e9d7ad2",
+            "package_sha256": "12a4c6a0a5f64e0ae337a75635bd131ddc0b9f97f168303f40b166fa2ce838f3"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_warning_01_skin03_add.unity3d": {
+            "mirror_sha256": "f0abb9475ef19f2ae9d55a1a08f3d853ce8d29185da4b3a42055ccf03b9de0a4",
+            "package_sha256": "f0abb9475ef19f2ae9d55a1a08f3d853ce8d29185da4b3a42055ccf03b9de0a4"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_warning_03.unity3d": {
+            "mirror_sha256": "6d1fc0a996f55c74b571f6dab7e05f74e91147c6542aacf3df640ce3193233db",
+            "package_sha256": "80c01970aa32c2447fc692283fc41b1bcaaa950794c608f9e6ddeed9de6aac7e"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_warning_03_skin03_add.unity3d": {
+            "mirror_sha256": "15630bc1717863c8c74368c68a105a2309461b8e1c84c74725d5ed1ba31190ab",
+            "package_sha256": "15630bc1717863c8c74368c68a105a2309461b8e1c84c74725d5ed1ba31190ab"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_fenghuang_trail_skin03_add.unity3d": {
+            "mirror_sha256": "8ab0e2eb5757528fdce4d5bdd16226d340401ae7a8d089df85a3bd473b4217f8",
+            "package_sha256": "8ab0e2eb5757528fdce4d5bdd16226d340401ae7a8d089df85a3bd473b4217f8"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_fire.unity3d": {
+            "mirror_sha256": "1d80049dc03dbc8eba0ea7825ac0b00d00218d6c332852c42ec716892531aa0f",
+            "package_sha256": "69b30a6f8dd00498838aea2f3b46c6983df8300e7fc932002cc8549d20d83a61"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_fire_skin03_add.unity3d": {
+            "mirror_sha256": "2439f822c2af984bf6631d87c74923f70e646514bd8eb4a2e5203ee373da6c62",
+            "package_sha256": "2439f822c2af984bf6631d87c74923f70e646514bd8eb4a2e5203ee373da6c62"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_hit.unity3d": {
+            "mirror_sha256": "ffcf3687e32fc85f0ad4ae4c2f5e8f1f5fd98d34f94ec9037a710f5864c53c70",
+            "package_sha256": "b7c5bd297b6ff676cc98009b509b78a03d59d8a04a4796902adfcb003e74ba7a"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_hit_skin03_add.unity3d": {
+            "mirror_sha256": "9a32d8707b31310081cc274c25e7dc2d11c197950e6595f09eef0d599f5a4855",
+            "package_sha256": "9a32d8707b31310081cc274c25e7dc2d11c197950e6595f09eef0d599f5a4855"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_obj_loop.unity3d": {
+            "mirror_sha256": "c89519c84de82e42daeedde90efe156957e9b1d03d593a84e5fbea6f3b3a5618",
+            "package_sha256": "1be21a1c1b07bf4c577675f9b937d62317e8cdf37e96a1f4015ad9b8232a2680"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_obj_loop_skin03_add.unity3d": {
+            "mirror_sha256": "0bc0af40560cd1b39a5c6e145b3f7f2f62be82c66b622d21fbaf286b0c55a06e",
+            "package_sha256": "0bc0af40560cd1b39a5c6e145b3f7f2f62be82c66b622d21fbaf286b0c55a06e"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_warning_loop.unity3d": {
+            "mirror_sha256": "9cd48c5b814bbef2d84ecf71e7cea3934bb4de0596b50699d63858add903f453",
+            "package_sha256": "e7ec2420ba9da6ab6dacbf870a7f518d143db28621ac6b04edf44b3298057a73"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_warning_loop_skin03_add.unity3d": {
+            "mirror_sha256": "3c1d813ec1f07971a9ff68102b2a8877b090c10b8c7ee195bab45f4fe4b23c63",
+            "package_sha256": "3c1d813ec1f07971a9ff68102b2a8877b090c10b8c7ee195bab45f4fe4b23c63"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill0_keep_01.unity3d": {
+            "mirror_sha256": "13d51d88186342e54d86dba6096555a927ed386ef929bfacbd13fc3b592042ea",
+            "package_sha256": "2ce55d60c66e678c9e022af1b2b01e45c169cd1d7048ac7979da0a99d39a6022"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill0_keep_01_skin03_add.unity3d": {
+            "mirror_sha256": "b5f7acd762a57dce76d70ecaf6ac61717909906fc13aa827ac70f72aac379f48",
+            "package_sha256": "b5f7acd762a57dce76d70ecaf6ac61717909906fc13aa827ac70f72aac379f48"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill0_keep_02_skin03_add.unity3d": {
+            "mirror_sha256": "9f7f69aaefd04babf85fcd757be731ea11ca6351e9eb65d7284c5063c00a2860",
+            "package_sha256": "9f7f69aaefd04babf85fcd757be731ea11ca6351e9eb65d7284c5063c00a2860"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill0_ranghit_01.unity3d": {
+            "mirror_sha256": "d3c0706b958a45045e9f91ac8eb48c8c443c8349203ac42878b17ebcd4b3ec90",
+            "package_sha256": "b0efbcc0b8594654bca4335160a9edcde4af1d7e409adf899230be76daa829b3"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill0_ranghit_01_skin03_add.unity3d": {
+            "mirror_sha256": "dbfce82c699bd60002e583fc4fb79801e2cc025d82f089506531f8f53c350603",
+            "package_sha256": "dbfce82c699bd60002e583fc4fb79801e2cc025d82f089506531f8f53c350603"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_fire_01.unity3d": {
+            "mirror_sha256": "530d48707f4aae703264dbfeb6451ed61963e32b5a5ff175b48fa1befe1c0753",
+            "package_sha256": "bc8684f15946f2344dde77403f94ab0b5ba35f001843c0cd1cf5764bc861b424"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_fire_01_skin03_add.unity3d": {
+            "mirror_sha256": "9102075a36efc879f6322bd7ba4fd48e035fc4d07f4be3970af6f4e71e09e01f",
+            "package_sha256": "9102075a36efc879f6322bd7ba4fd48e035fc4d07f4be3970af6f4e71e09e01f"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_fire_02.unity3d": {
+            "mirror_sha256": "22944cf09e5954b79197d48ccce4cf42bdd48d690ca057ca9f97206b3424702d",
+            "package_sha256": "5835e59b2438fe0ea5ade5439a7f51ce1f8cf2ac91b950e599d75a31eda27a4d"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_fire_02_skin03_add.unity3d": {
+            "mirror_sha256": "c29f6d403247ff83909155ced8b7db1e76705fe5f6bf34bf4621084eb5b80ec1",
+            "package_sha256": "c29f6d403247ff83909155ced8b7db1e76705fe5f6bf34bf4621084eb5b80ec1"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_keep_jiasu.unity3d": {
+            "mirror_sha256": "a45d85ca3c8e87e1c35de3e922ada30a91d7c0214927caf39fea7ed592013a25",
+            "package_sha256": "22cb314ce25877707f946dbf4a5a8bf800f7ac43bee4a814d58c0d4e523c7a5d"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_keep_jiasu_skin03_add.unity3d": {
+            "mirror_sha256": "20657e5ffbb1d052eb5a7beec5c5946ac38765235d42477159922477ac2f7191",
+            "package_sha256": "20657e5ffbb1d052eb5a7beec5c5946ac38765235d42477159922477ac2f7191"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_rangehit_01.unity3d": {
+            "mirror_sha256": "12568deae2ae1251de3042ad1524e085bc8a86402f8de53b17ca8a2b34b3d1b3",
+            "package_sha256": "4acf1092dc65cdf55dc8578620400eac524daa13d7871386a3172a94d7b9cb39"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_rangehit_01_skin03_add.unity3d": {
+            "mirror_sha256": "1a2024669ce714539af1e6be88948c744d1181a7d0e07685b6d1152cedb96797",
+            "package_sha256": "1a2024669ce714539af1e6be88948c744d1181a7d0e07685b6d1152cedb96797"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_yujing_01.unity3d": {
+            "mirror_sha256": "290440812288d409287f9b0f93d8551c67983722cb224701eb57823110113361",
+            "package_sha256": "022de2371eceb05bb2b8346102fd1c11eb105030fe0de694b151c36383917513"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_yujing_01_skin03_add.unity3d": {
+            "mirror_sha256": "fd224e355136217c37ffeddb98d6ca70f725f6527b1649f925c8dd2d2725b554",
+            "package_sha256": "fd224e355136217c37ffeddb98d6ca70f725f6527b1649f925c8dd2d2725b554"
+          },
+          "AstcInPack/UI/android/Hero1291_add.unity3d": {
+            "package_sha256": "c83ec484135eeba94e85bfcdd68f647b4eb4d4e96e353b21056744b4c7de5785"
+          },
+          "Audio/android/show_2291.2021.bnk": {
+            "mirror_sha256": "9b2bf9aadddf2efaa7cbf3eba59398c51b6c6d06e69ab60082ff470b7e74b09c",
+            "package_sha256": "7abe6aca34b85e24dbeee8a77c1554dda0d7d79d54449cdb06188573391128b2"
+          },
+          "Audio/android/show_vo_2291.2021.bnk": {
+            "mirror_sha256": "7572db68f2cfec740be8ef080dcef8b9b4116f010b21d26e727fa2d95e1c57cb",
+            "package_sha256": "7572db68f2cfec740be8ef080dcef8b9b4116f010b21d26e727fa2d95e1c57cb"
+          },
+          "Audio/android/vo_2291.2021.bnk": {
+            "mirror_sha256": "d9147339e7c2ae06af5eb55ddffc160bfa4a580b7d294de653b0911252d4cf0c",
+            "package_sha256": "d9147339e7c2ae06af5eb55ddffc160bfa4a580b7d294de653b0911252d4cf0c"
+          },
+          "Document/android/SkinEffectVisible2291.unity3d": {
+            "mirror_sha256": "7a4e5881e9536c4cac6ce694cead3c244cacbcdedd1192adb914fa0811bd50c4",
+            "package_sha256": "7a4e5881e9536c4cac6ce694cead3c244cacbcdedd1192adb914fa0811bd50c4"
+          },
+          "UI/android/Atlas_ShareBackground68_add.unity3d": {
+            "mirror_sha256": "e710cc2ebc77a8be77acf8a886133433fb87904b4eca81bbff63b9d7c69f0150",
+            "package_sha256": "e710cc2ebc77a8be77acf8a886133433fb87904b4eca81bbff63b9d7c69f0150"
+          },
+          "UI/android/Atlas_SkillIconAdd35_add.unity3d": {
+            "mirror_sha256": "a4c266dcdcc3bd12caec5bc440595fcf5295604a041c929f04010ef0b8cc2e3d",
+            "package_sha256": "a4c266dcdcc3bd12caec5bc440595fcf5295604a041c929f04010ef0b8cc2e3d"
+          },
+          "UI/android/Hero1291_add.unity3d": {
+            "mirror_sha256": "1d8ac4e1fe51a41679f456111d148bb6a610b35f713cbddbbcc76b0b767b6382",
+            "package_sha256": "c83ec484135eeba94e85bfcdd68f647b4eb4d4e96e353b21056744b4c7de5785"
+          },
+          "UI/android/Hero1291_color01_add.unity3d": {
+            "package_sha256": "c6317709fece955f1e2ffa8206815b96903f035dc9412bf7eca10dbf23185150"
+          },
+          "UI/android/Hero1291_color02_add.unity3d": {
+            "package_sha256": "04b8eae9d1fd207adce6c03d6c9caaf568244810b45b77a5adbc619fa579888d"
+          }
+        },
+        "portrait": {
+          "card_assets": [],
+          "native_card": null,
+          "package_candidate": "static_fallback",
+          "route_candidates": []
+        },
+        "second_form": {
+          "activation_resources": [],
+          "battle_entries": [],
+          "declared": false
+        },
+        "target_slot": 3,
+        "zip_sha256": "53a88597632483266b324ede1c4c0d00e74136757a1932f46d9f2ea2d45ce2d2"
+      }
+    ],
+    "1": [
+      {
+        "advanced_route": {
+          "upgrade_audio": {
+            "base_capability": {
+              "base_show": "Play_show_2291",
+              "default_show": "Play_show_2291",
+              "native_dispatcher": false,
+              "own_show_event": false,
+              "shared_default_show": true,
+              "source_show": "Play_show_2294",
+              "strategy": "direct_source_show",
+              "target_has_custom_audio": false
+            },
+            "base_id": 2292,
+            "format": "nix-upgrade-audio-v1",
+            "resource_rows": [
+              [
+                "zzp1_wuzetian_attack_bullet_01",
+                2292,
+                "zzp1_wuzetian_attack_bullet_01_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_attack_fire",
+                2292,
+                "zzp1_wuzetian_attack_fire_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_attack_hit",
+                2292,
+                "zzp1_wuzetian_attack_hit_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill01_hit",
+                2292,
+                "zzp1_wuzetian_skill01_hit_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill01_hit03",
+                2292,
+                "zzp1_wuzetian_skill01_hit03_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill01_obj_01",
+                2292,
+                "zzp1_wuzetian_skill01_obj_01_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill01_obj_02",
+                2292,
+                "zzp1_wuzetian_skill01_obj_02_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill01_obj_03",
+                2292,
+                "zzp1_wuzetian_skill01_obj_03_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill01_qishou03",
+                2292,
+                "zzp1_wuzetian_skill01_qishou03_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill01_warning_01",
+                2292,
+                "zzp1_wuzetian_skill01_warning_01_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill01_warning_03",
+                2292,
+                "zzp1_wuzetian_skill01_warning_03_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill02_fenghuang_trail",
+                2292,
+                "zzp1_wuzetian_skill02_fenghuang_trail_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill02_fire",
+                2292,
+                "zzp1_wuzetian_skill02_fire_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill02_hit",
+                2292,
+                "zzp1_wuzetian_skill02_hit_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill02_obj_loop",
+                2292,
+                "zzp1_wuzetian_skill02_obj_loop_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill02_warning_loop",
+                2292,
+                "zzp1_wuzetian_skill02_warning_loop_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill0_keep_01",
+                2292,
+                "zzp1_wuzetian_skill0_keep_01_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill0_keep_02",
+                2292,
+                "zzp1_wuzetian_skill0_keep_02_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill0_ranghit_01",
+                2292,
+                "zzp1_wuzetian_skill0_ranghit_01_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill3_fire_01",
+                2292,
+                "zzp1_wuzetian_skill3_fire_01_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill3_keep_jiasu",
+                2292,
+                "zzp1_wuzetian_skill3_keep_jiasu_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill3_rangehit_01",
+                2292,
+                "zzp1_wuzetian_skill3_rangehit_01_skin01_add"
+              ],
+              [
+                "zzp1_wuzetian_skill3_yujing_01",
+                2292,
+                "zzp1_wuzetian_skill3_yujing_01_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_attack_bullet_01",
+                2292,
+                "zzp2_wuzetian_attack_bullet_01_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_attack_fire",
+                2292,
+                "zzp2_wuzetian_attack_fire_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_attack_hit",
+                2292,
+                "zzp2_wuzetian_attack_hit_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill01_hit",
+                2292,
+                "zzp2_wuzetian_skill01_hit_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill01_hit03",
+                2292,
+                "zzp2_wuzetian_skill01_hit03_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill01_obj_01",
+                2292,
+                "zzp2_wuzetian_skill01_obj_01_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill01_obj_02",
+                2292,
+                "zzp2_wuzetian_skill01_obj_02_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill01_obj_03",
+                2292,
+                "zzp2_wuzetian_skill01_obj_03_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill01_qishou03",
+                2292,
+                "zzp2_wuzetian_skill01_qishou03_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill01_warning_01",
+                2292,
+                "zzp2_wuzetian_skill01_warning_01_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill01_warning_03",
+                2292,
+                "zzp2_wuzetian_skill01_warning_03_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill02_fenghuang_trail",
+                2292,
+                "zzp2_wuzetian_skill02_fenghuang_trail_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill02_fire",
+                2292,
+                "zzp2_wuzetian_skill02_fire_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill02_hit",
+                2292,
+                "zzp2_wuzetian_skill02_hit_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill02_obj_loop",
+                2292,
+                "zzp2_wuzetian_skill02_obj_loop_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill02_warning_loop",
+                2292,
+                "zzp2_wuzetian_skill02_warning_loop_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill0_keep_01",
+                2292,
+                "zzp2_wuzetian_skill0_keep_01_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill0_keep_02",
+                2292,
+                "zzp2_wuzetian_skill0_keep_02_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill0_ranghit_01",
+                2292,
+                "zzp2_wuzetian_skill0_ranghit_01_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill3_fire_01",
+                2292,
+                "zzp2_wuzetian_skill3_fire_01_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill3_fire_02",
+                2292,
+                "zzp2_wuzetian_skill3_fire_02_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill3_keep_jiasu",
+                2292,
+                "zzp2_wuzetian_skill3_keep_jiasu_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill3_rangehit_01",
+                2292,
+                "zzp2_wuzetian_skill3_rangehit_01_skin01_add"
+              ],
+              [
+                "zzp2_wuzetian_skill3_yujing_01",
+                2292,
+                "zzp2_wuzetian_skill3_yujing_01_skin01_add"
+              ]
+            ],
+            "rows": [
+              [
+                "Play_show_2291",
+                2292,
+                "Play_show_2292"
+              ],
+              [
+                "Play_show_2294",
+                2292,
+                "Play_show_2292"
+              ],
+              [
+                "show_2291",
+                2292,
+                "show_2292"
+              ],
+              [
+                "show_2294",
+                2292,
+                "show_2292"
+              ]
+            ],
+            "source_id": 2294
+          }
+        },
+        "category": "upgrade",
+        "coverage_notes": [],
+        "document_rows": [
+          {
+            "id": 2292,
+            "mirror_sha256": "42ed8abc44e4ca4ee3b6abc68b9c8f2ded98ca0e719eae27cbb56565fa212919",
+            "package_sha256": "61bb4d57f380833fb40f42f97238fc76e004b20f24ea7e7f522598fceccb7b98",
+            "table": "HeroCostume.bytes"
+          }
+        ],
+        "package": "Zetian-Heavenly-Splendor-Sunset-Luminance.zip",
+        "physical": {
+          "Art/android/h/hero_wuzetian_skin01_add.unity3d": {
+            "mirror_sha256": "13c83571754fa007bbe52643ea948903acdb7a4886d210656c1924222574a37e",
+            "package_sha256": "c66bf7fb2b0cf81d3ce3c64e8e61f8b9f15d052ba1d52a5e805a037223e61036"
+          },
+          "Art/android/h/hero_wuzetian_skin01_high_add.unity3d": {
+            "mirror_sha256": "49d15098d201c8210127d9ccdf40bb05047044d626c77405fcd465bf9a0caea0",
+            "package_sha256": "76be441abf86c6741fcc905842be98cf00e9ef115030523a9df71ec989ae325a"
+          },
+          "Art/android/h/hero_wuzetian_skin01_shadow_high_add.unity3d": {
+            "mirror_sha256": "fa250f0e1396cb752d404c95fdf3de3bd0aba09b549d7bd3d01dc2cdf9d5585d",
+            "package_sha256": "52c7583244101e7d0e49549d7ff437768275a271f7abbb6bcc53de16c8d3dc90"
+          },
+          "Art/android/r/renwu_tuowei_wuzetian_skin01_add.unity3d": {
+            "package_sha256": "ee143ab92cc271fdf8edadf2aa895ff405590e03357556c56845f2e4a77899c5"
+          },
+          "Art/android/r/wuzetian.unity3d": {
+            "package_sha256": "8eae209c92ba491a88ab209429e484e9f51f6686674b5631280992253e6e8f5f"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bip002_Spine.unity3d": {
+            "package_sha256": "db2545b8fe0d292a3278129d16f7f6d34067cfa75d66045a6af60d012f2537fe"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bip002_Spine_skin01_add.unity3d": {
+            "package_sha256": "62397639eef473c8e7bbd1cdd2bad119b78acdfb92ec5f8ebc7226c9a0f1c09a"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bip002_Spine_skin03_add.unity3d": {
+            "mirror_sha256": "3a4b1edbbe3a9f9cf8aa9e0b1678b98bdae2183494f2c7f6f0f70e402e8384f6",
+            "package_sha256": "3a4b1edbbe3a9f9cf8aa9e0b1678b98bdae2183494f2c7f6f0f70e402e8384f6"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bone_103.unity3d": {
+            "package_sha256": "7ce41f9ebff52a9231052fead04f311ea152e6e5e9284b1c5d42545bb231a79f"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bone_103_skin01_add.unity3d": {
+            "package_sha256": "ff72690fa3d70d923e82df4ee4ab0c690d809c9efafd82640af5a1d123b9a7f0"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bone_103_skin03_add.unity3d": {
+            "mirror_sha256": "f0ae6dd124e47a2ba09dd0cb4b940594be06b3e460383cb3403a4eeeeacd7d02",
+            "package_sha256": "f0ae6dd124e47a2ba09dd0cb4b940594be06b3e460383cb3403a4eeeeacd7d02"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bone_112.unity3d": {
+            "package_sha256": "a6b49c1127f02c7b24fa8f6b08325d01c3bb0c3853d4faf45175810bd0534b0e"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bone_112_skin01_add.unity3d": {
+            "package_sha256": "713b361c257f2d5f66be2f9068aa5ebd76bc3a4dac7d90dc8b5a999a03def24a"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bone_112_skin03_add.unity3d": {
+            "mirror_sha256": "407e06d77aee28f0cf1c45eaf92bb41560773b978e13e2265d107a06f667664b",
+            "package_sha256": "407e06d77aee28f0cf1c45eaf92bb41560773b978e13e2265d107a06f667664b"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bone_141.unity3d": {
+            "package_sha256": "af66f2f6a3616a733e10d81f1c305e616ec2acb42352fe731f33d1d21055ebd9"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bone_141_skin01_add.unity3d": {
+            "package_sha256": "f8b921bfd8d8deca89cd6a255ac7ea87f4048ac6cdf48d4fe9c0b535b3f77379"
+          },
+          "Art/android/w/Wuzetian_cityaction_Bone_141_skin03_add.unity3d": {
+            "mirror_sha256": "618ccfa9569e1c2e0dbc521b577a4826d35ec712766df03ace20b12f7763c33e",
+            "package_sha256": "618ccfa9569e1c2e0dbc521b577a4826d35ec712766df03ace20b12f7763c33e"
+          },
+          "Art/android/w/Wuzetian_cityaction_cam.unity3d": {
+            "package_sha256": "040c9303357f102ec8c630b8b4c63725b5b2331f0fbeba6b0d81572d1f269599"
+          },
+          "Art/android/w/Wuzetian_cityaction_cam_skin01_add.unity3d": {
+            "package_sha256": "c27fab6b3f85b57f3831466131f2c7d14f528478e06d9c4991050940012fc1cc"
+          },
+          "Art/android/w/Wuzetian_cityaction_cam_skin03_add.unity3d": {
+            "mirror_sha256": "53a999e2c490370f74b4b37b871fbe94e54b7db5ca0090fd75c61b51dd9f9786",
+            "package_sha256": "53a999e2c490370f74b4b37b871fbe94e54b7db5ca0090fd75c61b51dd9f9786"
+          },
+          "Art/android/w/Wuzetian_cityaction_move.unity3d": {
+            "package_sha256": "82be7ec94810c78a56b328a42184599a336d88fe6dea1f93b22ec425f1e4c09c"
+          },
+          "Art/android/w/Wuzetian_cityaction_move_skin01_add.unity3d": {
+            "package_sha256": "37c36f11396359b1298180c7b47aaf25a776593f37752edb8fff5a8b2d72aa8e"
+          },
+          "Art/android/w/Wuzetian_cityaction_move_skin03_add.unity3d": {
+            "mirror_sha256": "b25753293f5dcf4842d6e2850cd50f7bde6897b749e6ee08a88c06030f26c16b",
+            "package_sha256": "b25753293f5dcf4842d6e2850cd50f7bde6897b749e6ee08a88c06030f26c16b"
+          },
+          "Art/android/w/Wuzetian_cityaction_phoenix.unity3d": {
+            "package_sha256": "281976d4e3a5648ead1d53aa75df044e70029a7e816664caca20f49a275622fb"
+          },
+          "Art/android/w/Wuzetian_cityaction_phoenix_skin01_add.unity3d": {
+            "package_sha256": "1da4fffd71175ef069287288d07d02310a24b9214f7e8cbe0b319dbd2b0c0340"
+          },
+          "Art/android/w/Wuzetian_cityaction_phoenix_skin03_add.unity3d": {
+            "mirror_sha256": "ad43ca25dae1873b82a9aa0d2bb39d8ad5ae944d6ea93340c6b306a8a4e92bce",
+            "package_sha256": "ad43ca25dae1873b82a9aa0d2bb39d8ad5ae944d6ea93340c6b306a8a4e92bce"
+          },
+          "Art/android/w/wuzetian_CityAction_body_add.unity3d": {
+            "mirror_sha256": "805f901c2134001ad8335a990c9598f00e0f3d6b9b9052a4921644511bdaa3c9",
+            "package_sha256": "805f901c2134001ad8335a990c9598f00e0f3d6b9b9052a4921644511bdaa3c9"
+          },
+          "Art/android/w/wuzetian_CityAction_cam_add.unity3d": {
+            "mirror_sha256": "5a5fc38af893b0e2ba1078b7d0c10a1a3e0d46b723e08ff3ec5a175b47009290",
+            "package_sha256": "5a5fc38af893b0e2ba1078b7d0c10a1a3e0d46b723e08ff3ec5a175b47009290"
+          },
+          "Art/android/w/wuzetian_CityAction_chibang_add.unity3d": {
+            "mirror_sha256": "d73ca509d5ef09e61fc919bd121835b4c93d3295646828c79e0e249c92ce6d44",
+            "package_sha256": "d73ca509d5ef09e61fc919bd121835b4c93d3295646828c79e0e249c92ce6d44"
+          },
+          "Art/android/w/wuzetian_CityAction_fenghuang_add.unity3d": {
+            "mirror_sha256": "c98e4e54240f43eabb5bdd0dd2cbb2f097150f95cb0932d8b5be14e405822a4e",
+            "package_sha256": "c98e4e54240f43eabb5bdd0dd2cbb2f097150f95cb0932d8b5be14e405822a4e"
+          },
+          "Art/android/w/wuzetian_CityAction_fenwei_add.unity3d": {
+            "mirror_sha256": "85c98ecbad676ae39622e3da783a1be772a3ab4834efe42470c844bda5a172f6",
+            "package_sha256": "85c98ecbad676ae39622e3da783a1be772a3ab4834efe42470c844bda5a172f6"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_L_add.unity3d": {
+            "mirror_sha256": "0ad09311f8663b453c62343f81f3d205269c26f83bf924af2e95eb70d5e64880",
+            "package_sha256": "0ad09311f8663b453c62343f81f3d205269c26f83bf924af2e95eb70d5e64880"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_R_add.unity3d": {
+            "mirror_sha256": "d1370b2ee6b3801c0f60d08a70f39294cc9684e05a13dd4d13fc99f7d82642c8",
+            "package_sha256": "d1370b2ee6b3801c0f60d08a70f39294cc9684e05a13dd4d13fc99f7d82642c8"
+          },
+          "Art/android/w/wuzetian_Idle1_2.unity3d": {
+            "mirror_sha256": "5087332221155128ba6fdc27442d2492ff7c226b1e5707b55e0d90871584f7b6",
+            "package_sha256": "388ff61d2a519f6206b49c9995171ec5fd347c4100e1aa8c5ff75b4547135393"
+          },
+          "Art/android/w/wuzetian_Idle1_5.unity3d": {
+            "mirror_sha256": "938193c6dc4e37496642d96108c2b6989e0ffd559d1477fc47dbfb88be857547",
+            "package_sha256": "39cd0e9c3e8536e456089807fc707c2a296e3a0688eb788d67de8e8b21a72590"
+          },
+          "Art/android/w/wuzetian_Idle4_6.unity3d": {
+            "mirror_sha256": "b970c6dc9c65ec9368389557a04e95613f46ae14f5240457b6120940b3da4bd3",
+            "package_sha256": "8aea861cc160431dfbf621c5eb8266dfda69a780011f5b3f0bbefe4fbb004da2"
+          },
+          "Art/android/w/wuzetian_Touch1_Up6_2.unity3d": {
+            "mirror_sha256": "3126e5c9dfde8ec46735c20cba30c61bbddea2db7dfdcec4b013af877059ef60",
+            "package_sha256": "856d8eed69b3e25b423de2845a91050d9b145e6f55007889f6a1350fd8578401"
+          },
+          "Art/android/w/wuzetian_attack_bullet_01.unity3d": {
+            "mirror_sha256": "3124a4b778305f22ee0fe58b2e23e3e34731a484999577e204415684dd5a3232",
+            "package_sha256": "0f5710f0187d474e6325a2dcfaeeded6dbf71ba6b692386b70554ba760775d03"
+          },
+          "Art/android/w/wuzetian_attack_fire.unity3d": {
+            "mirror_sha256": "62c9379e6864930429c8c73f44bf124b9116c89ae77379c65316572ec7d077b7",
+            "package_sha256": "b0b38e51a949c3d75815ff1dcdb556b1f1547e0b8e134ec3ec35a25e445f5238"
+          },
+          "Art/android/w/wuzetian_attack_hit.unity3d": {
+            "mirror_sha256": "cb4d59b8dd76a92d719c4ea8341420c07fdc1300828b49981af21afb753b7fae",
+            "package_sha256": "0cbd42d80c4309ead11121c30603f6f0cc3eb5260728f66f6b6538174b829e34"
+          },
+          "Art/android/w/wuzetian_skill01_hit.unity3d": {
+            "mirror_sha256": "53bdb0d6243fddb106247ba8673e4af637421ce4af5b218b5f6f8567562c8579",
+            "package_sha256": "31010e09753c787d9b92c84ebf31abbb0d47db264ea1c876d6e8f2cd68c2a2fd"
+          },
+          "Art/android/w/wuzetian_skill01_hit03.unity3d": {
+            "mirror_sha256": "2c3e19f1c1534d14d268b2e9f5f5bf711310132e3b8a66112434f51e88046069",
+            "package_sha256": "f7084d883f14b04f0abcac584cf1251ee29cd58e847a593e5c7e3f2d8b880765"
+          },
+          "Art/android/w/wuzetian_skill01_obj_01.unity3d": {
+            "mirror_sha256": "036b8927f5bb8ca0667226277da6e5ea26831028e8c348c6983724c0e56cf4e0",
+            "package_sha256": "76d8c9c2f492f49e1fb56ffb66b6f754cd37cc7603c3a09823d44193aca0f366"
+          },
+          "Art/android/w/wuzetian_skill01_obj_02.unity3d": {
+            "mirror_sha256": "8cad619fe8052e7c6240840b644e50836d307dfa958251dd8d6593e817f4ad6d",
+            "package_sha256": "4112506ac75a9c668b232fc52015507c865ee83f18c5f7ab78e6862521d9bc89"
+          },
+          "Art/android/w/wuzetian_skill01_obj_03.unity3d": {
+            "mirror_sha256": "db01c16d7861a1626473bf88e6026341b47ad3785a2ebd2c346141f1e560c284",
+            "package_sha256": "36f9a032259f4e42f0476b93b4c815f62b7e6342a427d29d7227ffa472d9e3b1"
+          },
+          "Art/android/w/wuzetian_skill01_qishou03.unity3d": {
+            "mirror_sha256": "11519406862714beb68afae71c930ae52ca2815b312f4a801a604820ba73d563",
+            "package_sha256": "193718fd0e5e88e56ab3f16bd75646bd3936485a691eb77a601e5cffc3e87849"
+          },
+          "Art/android/w/wuzetian_skill01_warning_01.unity3d": {
+            "mirror_sha256": "443f6a14af695f49df7c2ec153fc897db4dd71cdeef4f6600551070328a0731f",
+            "package_sha256": "ad24a1dfc4965b1bd0181842d61be2ead5f5a26c21d44ae383f99da5f5c8fe46"
+          },
+          "Art/android/w/wuzetian_skill01_warning_03.unity3d": {
+            "mirror_sha256": "4198b4ca860a6b7125afe974728db1b1f89a07f2e9586566e815cdc76841c8dc",
+            "package_sha256": "10d3488a6430ed6c67c8e00d1b23b019c10a4e9307e4d93f529eba3ee8390537"
+          },
+          "Art/android/w/wuzetian_skill02_fenghuang_trail.unity3d": {
+            "mirror_sha256": "07c3c1f8700161acada9efee1b27b0c61b23dea61016600dad39bfb86e65fe63",
+            "package_sha256": "ee80d6af3166b8a0ba71bd72edabeb2d9e8a760eb9b1e0c461fed994d091360c"
+          },
+          "Art/android/w/wuzetian_skill02_fire.unity3d": {
+            "mirror_sha256": "90776ad3b468b52e5eb839217bef52ce290329b16bca0586521c7d8fbe21b73e",
+            "package_sha256": "b8d06d0f860a736f43e6c7ac27738f0700b44e3281146e8a6b2cc4135f7da7d6"
+          },
+          "Art/android/w/wuzetian_skill02_hit.unity3d": {
+            "mirror_sha256": "dc06203a0e3aeafdcf296e1456a353f829c4f156ee604238b56d4c3af205e9a8",
+            "package_sha256": "2f2c9bec422329e75424ad2677333bd97b94c4b8d53052bf90e847c35b031c4a"
+          },
+          "Art/android/w/wuzetian_skill02_obj_loop.unity3d": {
+            "mirror_sha256": "1dd9eb486ca3544c7f821b9715a7b24caf8a3cbf87b63406bd8fb3d3856bf347",
+            "package_sha256": "a6f04f7dd40d9fa999d4ad5b679c96c84fc535288f64cde9c65dd68334d2fe43"
+          },
+          "Art/android/w/wuzetian_skill02_warning_loop.unity3d": {
+            "mirror_sha256": "baf1ddbec55ac602b14b580932319c18b736ff5344279026f88eb2cc67546a8b",
+            "package_sha256": "00f8388cbe6df1c6fc047bbedb194aa1d635f69cda61e951ee318a8c2d144348"
+          },
+          "Art/android/w/wuzetian_skill0_keep_01.unity3d": {
+            "mirror_sha256": "48c269613e11e7e9207b6c1802ead9c34f6eb6ac6f91b4f256e9ef1e581b7e2d",
+            "package_sha256": "445adbf9eaaa4342f7c3340373cd4b4e990d39660ba3dd55e2c1bc3d4f671ad0"
+          },
+          "Art/android/w/wuzetian_skill0_keep_02.unity3d": {
+            "mirror_sha256": "8f245597fd0a4f05506827fc385bcf47f7f11db98b526592c93a7392d8af0eeb",
+            "package_sha256": "6bbf94e4d401f0610af3705d26d0ee28dabeec568c07ca0aab8c543bbeea73e4"
+          },
+          "Art/android/w/wuzetian_skill0_keep_03.unity3d": {
+            "mirror_sha256": "e9ee15dd1ed427dca2f535c6fd7068e6de309f8c1be2327e32f67b9f10a2c005",
+            "package_sha256": "2fd635f0d8945691195b1ee20cadf6d5bc44851f5eeef2beaf8b96ac0f794fb7"
+          },
+          "Art/android/w/wuzetian_skill0_ranghit_01.unity3d": {
+            "mirror_sha256": "9d9bc144c18685b763c3e80b44de8b7843034494e79a3ab918fc3829e7071342",
+            "package_sha256": "92c2fbec3b94f1e989f7d8ae41dfa6a7de9ed9ecb6b6c9d4795eddf0c3db15b0"
+          },
+          "Art/android/w/wuzetian_skill2_fenghuang.unity3d": {
+            "mirror_sha256": "8b68e5740ce28214fe827f0b07fbb024af1634fe33973dc2a57307d77bb5f870",
+            "package_sha256": "cd7af83eebf3a158908f78976449acbfd010cbd783b5b58082a4846ad4770c35"
+          },
+          "Art/android/w/wuzetian_skill3_fire_01.unity3d": {
+            "mirror_sha256": "6a1a0987c90029d781d876a2a4226323b03315ba2e91c327e201826594c09120",
+            "package_sha256": "c8f772abdbee2e62cdaddc3a1305cf7750a46622e165cbe99c16e58605c6a79a"
+          },
+          "Art/android/w/wuzetian_skill3_fire_02.unity3d": {
+            "mirror_sha256": "fb307c2fb34b505cded1596db571b4c8585c9d11fd35c99747203b5978d6ac08",
+            "package_sha256": "9d532570726943b419796e628f055ffe0adedc5711afec359dee887adc34d2f1"
+          },
+          "Art/android/w/wuzetian_skill3_keep_jiasu.unity3d": {
+            "mirror_sha256": "ceca50ed03f6b2704646dcc6bd9f4001a544e4286d4ee03788b93f705dcdb77a",
+            "package_sha256": "6acc0af2dcd8757d671e0c2d9a41340c55256b6793ac3050266422ade34c46e6"
+          },
+          "Art/android/w/wuzetian_skill3_rangehit_01.unity3d": {
+            "mirror_sha256": "efd0b64de7fefc3b738ef768cfb253839dd6b5d17eaf5d6676219d52c464f1fe",
+            "package_sha256": "bab9d25fd34084758e592844e79e44e0cfcdd1def6039772ceecd6fd3b93c1bd"
+          },
+          "Art/android/w/wuzetian_skill3_yujing_01.unity3d": {
+            "mirror_sha256": "3944a83aea434005f522e406259951548dd8219192ee21a3f3687ba82e1ff81a",
+            "package_sha256": "7858c01d476b05474cd6c96c9935bfeac7228d3dd903933c868b8111d1bd9a44"
+          },
+          "Art/android/zzp1_r/zzp1_renwu_tuowei_wuzetian_skin01_add.unity3d": {
+            "package_sha256": "9d4eb99ff3ca6927f34e8f740184d27700b7d220c49058d7ed22fcb51579dc99"
+          },
+          "Art/android/zzp1_r/zzp1_renwu_tuowei_wuzetian_skin03_add.unity3d": {
+            "mirror_sha256": "98654e5b23997ecec4341643d4a0edcc97762eb223a6d6134bf7e24842b5a42d",
+            "package_sha256": "98654e5b23997ecec4341643d4a0edcc97762eb223a6d6134bf7e24842b5a42d"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_CityAction_cam_add.unity3d": {
+            "mirror_sha256": "8e4da81469a08f84971a3bccb6dd54af38e9201307ca555d9c0329a6e5500e0e",
+            "package_sha256": "8e4da81469a08f84971a3bccb6dd54af38e9201307ca555d9c0329a6e5500e0e"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_CityAction_fenghuang_add.unity3d": {
+            "mirror_sha256": "36c27d5a7ff4d268426741668718d4f7120cdf1fc05d3f6e860c400936a3b241",
+            "package_sha256": "36c27d5a7ff4d268426741668718d4f7120cdf1fc05d3f6e860c400936a3b241"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_CityAction_fenwei_add.unity3d": {
+            "mirror_sha256": "a77d5c95f92933d9586ad32f6e9b8156b8ade4a50c70ecde45d86e28cf186b58",
+            "package_sha256": "a77d5c95f92933d9586ad32f6e9b8156b8ade4a50c70ecde45d86e28cf186b58"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_attack_bullet_01.unity3d": {
+            "mirror_sha256": "5fd1d009d447cac3758184c58335b03f7afda763f66ecd659319cdd00835c171",
+            "package_sha256": "956c95671392e87af323ed4963eae4352e0f7c5e318d871ae77b4d130013d2a6"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_attack_bullet_01_skin01_add.unity3d": {
+            "package_sha256": "f818acec3493dec851a0eb03cb352f0077f2343daac5af5e4dcf08be18cf8827"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_attack_bullet_01_skin03_add.unity3d": {
+            "mirror_sha256": "0325613d5d8f005afca628252078cd9a6c3647e949c1baddc2ff0732a5b90118",
+            "package_sha256": "0325613d5d8f005afca628252078cd9a6c3647e949c1baddc2ff0732a5b90118"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_attack_fire.unity3d": {
+            "mirror_sha256": "4548237bb39bad7dd8d6f10c8112bcfacdf8d25c8e44bb422793319c5cd44247",
+            "package_sha256": "711636692787df073f8ac63100a929f81a6fc61aa3355e363f5bc1233d7c7e91"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_attack_fire_skin01_add.unity3d": {
+            "package_sha256": "78c37e9a92a1b33afa0d55de5934399e1d43dd7054c3c3cc887c2d4df784d0f8"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_attack_fire_skin03_add.unity3d": {
+            "mirror_sha256": "62c6cc4df340e2aaf559847eb82aa113957829b8e2c3d4558d1636d7bde8d4fc",
+            "package_sha256": "62c6cc4df340e2aaf559847eb82aa113957829b8e2c3d4558d1636d7bde8d4fc"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_attack_hit.unity3d": {
+            "mirror_sha256": "e6f49b3612c073c90ef505ad2660c22ef2a7beb3ea8814b5767c5121ad96a9d9",
+            "package_sha256": "b2cd4fa09f531f9cec7e433d667fea40e4cd7056f8df63bca9aeaa321c11f101"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_attack_hit_skin01_add.unity3d": {
+            "package_sha256": "bfa92e0225a7afe9f23b883cbc0963d1ce80c4b91645a161972900e77e014330"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_attack_hit_skin03_add.unity3d": {
+            "mirror_sha256": "60aad18b49a16791e5019cf2e9db807566abd8ee28e3fb30e8acb755a9f0d0d1",
+            "package_sha256": "60aad18b49a16791e5019cf2e9db807566abd8ee28e3fb30e8acb755a9f0d0d1"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_hit.unity3d": {
+            "mirror_sha256": "674b1d9712fe1967e1f473e269e415451d065cd874f8321bb055d0c59becce9e",
+            "package_sha256": "898920bbab8e447da892c866fe1c1a8688ab66615d43515d45e07044abb3af96"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_hit03.unity3d": {
+            "mirror_sha256": "5723e2b56a064224ea35b3d7027cff59f887b1f9708ff15032c4d593bf6327f0",
+            "package_sha256": "acf18c4468ec50066e73c1ff7196a3830b6031c3d72d4ddfb86eaeb7e8e5e57f"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_hit03_skin01_add.unity3d": {
+            "package_sha256": "70a7c453087f4ba61fcf7fdacf197ec5ba7964481109a893d4bd45a0747efafd"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_hit03_skin03_add.unity3d": {
+            "mirror_sha256": "fad584d6f0309e826afd10582af67e8c0b9478569a73a6231687458a75c2fda3",
+            "package_sha256": "fad584d6f0309e826afd10582af67e8c0b9478569a73a6231687458a75c2fda3"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_hit_skin01_add.unity3d": {
+            "package_sha256": "32a69bddd6091a29324dfa17ed36668b05ff11a72d7e997577a6751ea12103f3"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_hit_skin03_add.unity3d": {
+            "mirror_sha256": "6483c151c6d4d81daf999e8cd41fc28592a689ce216fa1a2c23c1fb41f398a0a",
+            "package_sha256": "6483c151c6d4d81daf999e8cd41fc28592a689ce216fa1a2c23c1fb41f398a0a"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_obj_01.unity3d": {
+            "mirror_sha256": "6a568eaf69a623f3e0805f9d6957c4e09a1e80c65863738e65e68a4e8625fb89",
+            "package_sha256": "21da33648f02709543337aec6dc073a3068174f9aa9a485f0a5fbc168bc00a98"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_obj_01_skin01_add.unity3d": {
+            "package_sha256": "d142282421f020252f14cb275246239fed84e57b72b8d56bd4bd0d7dd935f958"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_obj_01_skin03_add.unity3d": {
+            "mirror_sha256": "08587bb5657767d1863dc70629ac13eeb5d5a17c70cf9d27e9309c0e3187b427",
+            "package_sha256": "08587bb5657767d1863dc70629ac13eeb5d5a17c70cf9d27e9309c0e3187b427"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_obj_02.unity3d": {
+            "mirror_sha256": "bffc0f285b96fe8ed6c15fcc8a1867a773af3907b901a2161ee49b46546503c4",
+            "package_sha256": "e20164bb92e5d9cf4cb1344183dd11cdd3aa9397f2ca64d5132f111696f13154"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_obj_02_skin01_add.unity3d": {
+            "package_sha256": "ec0bf35f6db37076711c490fe90679de22f9ccb2416c3cda2e1b2e845cbd857f"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_obj_02_skin03_add.unity3d": {
+            "mirror_sha256": "e0bf184e2a4f41c57316dc549ac02b3befc6c9d45201d9ceecea286dfbfba3b6",
+            "package_sha256": "e0bf184e2a4f41c57316dc549ac02b3befc6c9d45201d9ceecea286dfbfba3b6"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_obj_03.unity3d": {
+            "mirror_sha256": "ab5bf444f83c6853cc84255fc29f570fe2cabc0f89cb5ea016c57eba76a744fb",
+            "package_sha256": "b13eb9b8374a57aacb61a3894f811fa4f0a1ba1681af0d504793ffc79c42a461"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_obj_03_skin01_add.unity3d": {
+            "package_sha256": "92c338e34870647812e1bb4ef743f23c98904942f7e074ec70cc195a58bec371"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_obj_03_skin03_add.unity3d": {
+            "mirror_sha256": "d8bae390d38b78e5c857cb26aa536d65b0b4600819d84b7ff2c76af10bf9780f",
+            "package_sha256": "d8bae390d38b78e5c857cb26aa536d65b0b4600819d84b7ff2c76af10bf9780f"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_qishou03.unity3d": {
+            "package_sha256": "32e629c7c348157a04d5ecbce202599a6d13b6601f95c2a7588ab2c48798a131"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_qishou03_skin01_add.unity3d": {
+            "package_sha256": "c05c5f0501d6fc6a9204a2763515bccccef6f866f5495edb34ef6c0a13d43092"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_qishou03_skin03_add.unity3d": {
+            "mirror_sha256": "a43af9ff09651863891c90dbf1045466c0926c55b17393abe0eb825a50367a0d",
+            "package_sha256": "a43af9ff09651863891c90dbf1045466c0926c55b17393abe0eb825a50367a0d"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_warning_01.unity3d": {
+            "mirror_sha256": "d3cb00258f5a6329fbbde214fd81e87c4e6466ba8440d17aef32615eccbc1723",
+            "package_sha256": "8a7b120c5982fb190ac842647cab9b689587de5d599c80e17ca0a470aaa6cb42"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_warning_01_skin01_add.unity3d": {
+            "package_sha256": "77690c3e7598e72f36f68ab09b70f72e48836d3c5161b74cf21348a535d8b8d3"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_warning_01_skin03_add.unity3d": {
+            "mirror_sha256": "921307fb0bb6dac66ea899b4999486c428414d09ba6b54069d57c44e9e16237a",
+            "package_sha256": "921307fb0bb6dac66ea899b4999486c428414d09ba6b54069d57c44e9e16237a"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_warning_03.unity3d": {
+            "mirror_sha256": "21b018f03f7c94865605d5b9a23356c7ea51521617700db6a8db2e8ea4246986",
+            "package_sha256": "4a00d92b4fcb723e0b9df4aed209dde001720df45a2247fb0b3e28e3b1c5c1e2"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_warning_03_skin01_add.unity3d": {
+            "package_sha256": "7a5698f4cef538626f0166a51c38365128587b73d3c52cb053cfae8a26872334"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill01_warning_03_skin03_add.unity3d": {
+            "mirror_sha256": "88977b083188a1d09059cdd5b6985b3fe08f63bd6d330d86971773d98e502769",
+            "package_sha256": "88977b083188a1d09059cdd5b6985b3fe08f63bd6d330d86971773d98e502769"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_fenghuang_trail.unity3d": {
+            "package_sha256": "36b51da658e6d766a64d669cc5bae4898b25c6b0c6b8c3157734de2edf83e95e"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_fenghuang_trail_skin01_add.unity3d": {
+            "package_sha256": "54ad47181cf0e5ba41bf6da15a9bd5de3702011ba58d330f63f55fed8ac8b1e9"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_fenghuang_trail_skin03_add.unity3d": {
+            "mirror_sha256": "a1a0607fa94abf23dbe13f0749cfada51dabe9dc1c70220d060f7468a05d992a",
+            "package_sha256": "a1a0607fa94abf23dbe13f0749cfada51dabe9dc1c70220d060f7468a05d992a"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_fire.unity3d": {
+            "mirror_sha256": "57c7218cef0dd5c2036fc3c267898b89e87280b5d6614fe22632a71b2cf449bb",
+            "package_sha256": "12281bc13db5a2e9ae4ac43db964318d442dec45862ec2e08f44cacf73cd196c"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_fire_skin01_add.unity3d": {
+            "package_sha256": "40d6296e2cffd111e18575575d4921d38b3d9e81bb11e1cd1eea0044dac26b84"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_fire_skin03_add.unity3d": {
+            "mirror_sha256": "6361a0583d2ba5eebda051dde3ca943ddb77f54ba21103f00fcf559d9ca31470",
+            "package_sha256": "6361a0583d2ba5eebda051dde3ca943ddb77f54ba21103f00fcf559d9ca31470"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_hit.unity3d": {
+            "mirror_sha256": "8f7b7250174bafaff876c773b682d0ecdf1e14d0934a6fb975aa394f69583d87",
+            "package_sha256": "f11676d62b2480f609fc5fe6e0ef286d1aaf171596f8890b834feebf74e8cf9f"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_hit_skin01_add.unity3d": {
+            "package_sha256": "59367526bf373455d1344837ee193bcb92b39f0073dc76856b1a5de3c9b5e0f9"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_hit_skin03_add.unity3d": {
+            "mirror_sha256": "719f38b9eea3c0cb877795f1abd057e8756122778dcbb15e5fddc4b18def09c6",
+            "package_sha256": "719f38b9eea3c0cb877795f1abd057e8756122778dcbb15e5fddc4b18def09c6"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_obj_loop.unity3d": {
+            "mirror_sha256": "5ad2e1e8649a40d1842b57367e30d03d0b093324917c07a23ac634ebac415628",
+            "package_sha256": "7d7bdb42837f08cc70f8603902e23478d545cc0f12b6ac6bb3c705ddedc727fd"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_obj_loop_skin01_add.unity3d": {
+            "package_sha256": "89f45e23644f26ca4d701e76e4231a8b77c223b322b3caf0d883891f3dff46d5"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_obj_loop_skin03_add.unity3d": {
+            "mirror_sha256": "907c74f6ebcb6e21386829b33dd1724f8c0d6ef1eb25bc03c388b260a5b13677",
+            "package_sha256": "907c74f6ebcb6e21386829b33dd1724f8c0d6ef1eb25bc03c388b260a5b13677"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_warning_loop.unity3d": {
+            "mirror_sha256": "faf4bfcaacbde2623a24721a96185759864a7463ef4e62102b55c7ab6e75c126",
+            "package_sha256": "5aade2b0d78e3439ad0c170ff43719f0f9f999728eca792559d6066eb6f3dbb9"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_warning_loop_skin01_add.unity3d": {
+            "package_sha256": "a81cee5d3c63cc6a55a9e1c20f6254c30d24afe48910f1c4ce40ab95f3adbbf7"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill02_warning_loop_skin03_add.unity3d": {
+            "mirror_sha256": "6dd8ba8ce62079bcdce2db476ce4aac8bdb2dbe76a064e737cff66c433af746a",
+            "package_sha256": "6dd8ba8ce62079bcdce2db476ce4aac8bdb2dbe76a064e737cff66c433af746a"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill0_keep_01.unity3d": {
+            "mirror_sha256": "529155f6db3cd7f07bd1c8a0205633719fbeb5c55eb3aac119ab3c5c737ee666",
+            "package_sha256": "6dc213839d5d512fc5f5f7cae1433341dcdd316da7dcba2fb660499c99101765"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill0_keep_01_skin01_add.unity3d": {
+            "package_sha256": "bb130989cca07219cd6dc9d39ee1c4251d8dc410eb5ab0d8f66c887b506657ec"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill0_keep_01_skin03_add.unity3d": {
+            "mirror_sha256": "a26549819ff3c26f173c83cda4d77deb04b3da968b2b4d59d75f993329b63254",
+            "package_sha256": "a26549819ff3c26f173c83cda4d77deb04b3da968b2b4d59d75f993329b63254"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill0_keep_02.unity3d": {
+            "mirror_sha256": "11d40ac5d3b46850ef1b377d45ca25e136c377ea84cf08b70d3804c482d50006",
+            "package_sha256": "464aab04a25857a9f5c9ee64c9e9b89ce9644f7fdc0bc87a7d89e3b59b0c19c3"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill0_keep_02_skin01_add.unity3d": {
+            "package_sha256": "8d5fc24314ece16ae5340eaf32c0fdcb634be0d149246a01206901cd19d695b1"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill0_keep_02_skin03_add.unity3d": {
+            "mirror_sha256": "804f2f6f8d5041a315d680e33d5cb05bf2230abe3e7e05430e6b69919b5c8c53",
+            "package_sha256": "804f2f6f8d5041a315d680e33d5cb05bf2230abe3e7e05430e6b69919b5c8c53"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill0_ranghit_01.unity3d": {
+            "mirror_sha256": "efee27206018637bfa53c5034132212df194df8c328627eeee1f9c5c6e0b8bd6",
+            "package_sha256": "9a3cde9a962541ae319ebad5864026efd816c1491646ff7ae02e7c34b0addf19"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill0_ranghit_01_skin01_add.unity3d": {
+            "package_sha256": "742ecab80922a2e9c28051f0ecfea427f3565e078d65867719ed6c1a80a4b904"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill0_ranghit_01_skin03_add.unity3d": {
+            "mirror_sha256": "ae9678ace2d70b0359d255e9e48da4957629e5e2af8acadc555bb81f24f7fc2b",
+            "package_sha256": "ae9678ace2d70b0359d255e9e48da4957629e5e2af8acadc555bb81f24f7fc2b"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_fire_01.unity3d": {
+            "mirror_sha256": "9d7143d0eb4cdbc534a85b198ffe7232a67c519aaa8aa1dd04814de60a35dd52",
+            "package_sha256": "19b40018d6ed5fcc6ed9bca735a46d613ddd308cea8c1e39f7eae7f7e1f25c4f"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_fire_01_skin01_add.unity3d": {
+            "package_sha256": "cffaa5d9742dc9b787c727c810ba06d040f01be0b640b19c88a0c5e9c851e155"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_fire_01_skin03_add.unity3d": {
+            "mirror_sha256": "6f45dadd21fd60955b91b39357b2c4c53b7cac9bf189e06d2c5608a1196fc7ec",
+            "package_sha256": "6f45dadd21fd60955b91b39357b2c4c53b7cac9bf189e06d2c5608a1196fc7ec"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_keep_jiasu.unity3d": {
+            "mirror_sha256": "e8556c885d89da2d38c385bb41edf8070a88b31f6dca80b37a6faee91a358cb1",
+            "package_sha256": "965a72b94f64295e4ed63ff86f6afb459f662815bbafda5cd43a1c48a9b10a6d"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_keep_jiasu_skin01_add.unity3d": {
+            "package_sha256": "d8dbe2a95c1b1126a6eb2cea017e6945afa5f2126dd91ac8b7371aeca4aa0850"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_keep_jiasu_skin03_add.unity3d": {
+            "mirror_sha256": "0b535eede6a851658317f891ccdf31efaed6250b188f586d236aa98a968801ce",
+            "package_sha256": "0b535eede6a851658317f891ccdf31efaed6250b188f586d236aa98a968801ce"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_rangehit_01.unity3d": {
+            "mirror_sha256": "f242b26a636c1f684152d28fe99cf224d916b625e027111ac3ea2be8b82b4207",
+            "package_sha256": "942fdb64ad2a9f415814211e93769efbc2cc496d88b988aa1520b7abf4f11c1f"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_rangehit_01_skin01_add.unity3d": {
+            "package_sha256": "516bb4423b839dd8ca11d9815efc1601fb5bf864e30c2c9003aaffa90df1b1a3"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_rangehit_01_skin03_add.unity3d": {
+            "mirror_sha256": "9e3a8a1981512435149dbc8b264b16580ce32aa06c9bfd42c0544650896a7fad",
+            "package_sha256": "9e3a8a1981512435149dbc8b264b16580ce32aa06c9bfd42c0544650896a7fad"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_yujing_01.unity3d": {
+            "mirror_sha256": "b3c09ceabecbc15e2dcd8950f7590a9de0dfc5cfe8ccaf6fb6e9cf1660426832",
+            "package_sha256": "11a164934fc6bf5e9ad151f027672365877f0e6e84148235146b6790fb205dff"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_yujing_01_skin01_add.unity3d": {
+            "package_sha256": "b28df685697880f9013269847ca6c04c2a725a03518d5ab36052f90a70cb6bfa"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_skill3_yujing_01_skin03_add.unity3d": {
+            "mirror_sha256": "c1cecf1bda362f3b516b66a1388e882aa20fa2a5b8076f269f9a288edbe3b106",
+            "package_sha256": "c1cecf1bda362f3b516b66a1388e882aa20fa2a5b8076f269f9a288edbe3b106"
+          },
+          "Art/android/zzp2_r/zzp2_renwu_tuowei_wuzetian_skin01_add.unity3d": {
+            "package_sha256": "bbae80a4c53db3f17245c0b7153ba1fdbdc20f27aeef3e8eb725e03802103722"
+          },
+          "Art/android/zzp2_r/zzp2_renwu_tuowei_wuzetian_skin03_add.unity3d": {
+            "mirror_sha256": "2534256d40dc8a23ccdc88ab8d5ad2461292fe77346f6384301945504db29a7f",
+            "package_sha256": "2534256d40dc8a23ccdc88ab8d5ad2461292fe77346f6384301945504db29a7f"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_Bip002_Spine_skin01_add.unity3d": {
+            "package_sha256": "e4cb7e5d4d15c28f35089bb692fc88e8e9b54e6bc57c72e55dea4bd075cfe3d0"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_Bip002_Spine_skin03_add.unity3d": {
+            "mirror_sha256": "a1f08232194bcb0f1d9fdf13b46788aca8205d41c731c73e6c6468de8e9b1081",
+            "package_sha256": "a1f08232194bcb0f1d9fdf13b46788aca8205d41c731c73e6c6468de8e9b1081"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_Bone_103_skin01_add.unity3d": {
+            "package_sha256": "2d4b329d5e91f19a5217ae19f86e904d3eec6b078510daf5f513ed01a9e0966a"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_Bone_103_skin03_add.unity3d": {
+            "mirror_sha256": "e60725376cc066e1f8c9b87808e6f81fb2963f355abde674e2cc6f8b642ccb6b",
+            "package_sha256": "e60725376cc066e1f8c9b87808e6f81fb2963f355abde674e2cc6f8b642ccb6b"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_Bone_112_skin01_add.unity3d": {
+            "package_sha256": "368003bf73c9b360f243ebc8e3b73ca8c14a0e70f8f56da28f82fe90a62086a8"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_Bone_112_skin03_add.unity3d": {
+            "mirror_sha256": "a94539aa4b88135e83ce02f4acff8f6cb7707fda3d74a4672864629d196b4a55",
+            "package_sha256": "a94539aa4b88135e83ce02f4acff8f6cb7707fda3d74a4672864629d196b4a55"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_Bone_141_skin01_add.unity3d": {
+            "package_sha256": "ae395790be655c94ca1d050226d7439ace8ebaba229477bbe9464ddc0a2d2a1a"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_Bone_141_skin03_add.unity3d": {
+            "mirror_sha256": "cbc1a89583d51fd5f5f775086ab0b3c7e885f2aae34a8ad440bf16b58cdef797",
+            "package_sha256": "cbc1a89583d51fd5f5f775086ab0b3c7e885f2aae34a8ad440bf16b58cdef797"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_cam_skin01_add.unity3d": {
+            "package_sha256": "d6b08f60ee2bcfbbbb5159bdb6c9a2b6c87a4a6b04f2c48a573722f767baed6f"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_cam_skin03_add.unity3d": {
+            "mirror_sha256": "6ddffd1824b5a0b5e8c2285f66d1595a5f65b688d86127663c3552692c2d5f5d",
+            "package_sha256": "6ddffd1824b5a0b5e8c2285f66d1595a5f65b688d86127663c3552692c2d5f5d"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_move_skin01_add.unity3d": {
+            "package_sha256": "830b4119cb066bf80bde3c6dabcd8852272d8aa67530d886d87ee4435749ec4d"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_move_skin03_add.unity3d": {
+            "mirror_sha256": "2e459b91f47f733d7996bbaf7cc7bdfc04fceccf91d319ef6c876bf608251717",
+            "package_sha256": "2e459b91f47f733d7996bbaf7cc7bdfc04fceccf91d319ef6c876bf608251717"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_phoenix_skin01_add.unity3d": {
+            "package_sha256": "88b448dbd254beccbc572e9d97aa22031fe9048a75fd58d63098e41c3e0b7a3f"
+          },
+          "Art/android/zzp2_w/zzp2_Wuzetian_cityaction_phoenix_skin03_add.unity3d": {
+            "mirror_sha256": "f709b98179881d6aaa3a3f783af2029bb41124f73a26794435a397dab1339775",
+            "package_sha256": "f709b98179881d6aaa3a3f783af2029bb41124f73a26794435a397dab1339775"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_body_add.unity3d": {
+            "mirror_sha256": "3542a91da083279c17f07f9479172d67fa4e561476e795c66383cd78519835e4",
+            "package_sha256": "3542a91da083279c17f07f9479172d67fa4e561476e795c66383cd78519835e4"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_cam_add.unity3d": {
+            "mirror_sha256": "ef5527364a5c17e2216a05fd08a204d760a996a10d664ac64a24b2a62b5cc53f",
+            "package_sha256": "ef5527364a5c17e2216a05fd08a204d760a996a10d664ac64a24b2a62b5cc53f"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_chibang_add.unity3d": {
+            "mirror_sha256": "775e6a1d940dbf0da2bcf6847c5cafcfcdacc978dec0b1f163d8f98fbe3e562e",
+            "package_sha256": "775e6a1d940dbf0da2bcf6847c5cafcfcdacc978dec0b1f163d8f98fbe3e562e"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_fenghuang_add.unity3d": {
+            "mirror_sha256": "2f32dfbf30344d2452be0eeffd701be9f075bd8a13d97a351c58505bc4682c6b",
+            "package_sha256": "2f32dfbf30344d2452be0eeffd701be9f075bd8a13d97a351c58505bc4682c6b"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_fenwei_add.unity3d": {
+            "mirror_sha256": "75166126570b6400d4805f45d33ddcdc43ec20b8bdcc08f523ee45379ded6cb0",
+            "package_sha256": "75166126570b6400d4805f45d33ddcdc43ec20b8bdcc08f523ee45379ded6cb0"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_jianbang_L_add.unity3d": {
+            "mirror_sha256": "7096154aef6e5b508956a0586d3502968c4f78a7e696dd4a7fc51c02e0c210e6",
+            "package_sha256": "7096154aef6e5b508956a0586d3502968c4f78a7e696dd4a7fc51c02e0c210e6"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_jianbang_R_add.unity3d": {
+            "mirror_sha256": "62b5af355bb230d04704197abb6b33c3577bc6ce3fde2e9efba3b138777370fd",
+            "package_sha256": "62b5af355bb230d04704197abb6b33c3577bc6ce3fde2e9efba3b138777370fd"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_attack_bullet_01.unity3d": {
+            "mirror_sha256": "3619ff35d0a527bd0e7daef8984ae7ea3e71389d6f926236a2941be3084b5085",
+            "package_sha256": "fc567d7bcee3cb70c3215fad9e6f62d71fdbffd774f94351aef3c848aba4a539"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_attack_bullet_01_skin01_add.unity3d": {
+            "package_sha256": "e33b4a6ec677d0f4ee8f3aa1663c114d0deaf6e626796ba69d11f5602552f820"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_attack_bullet_01_skin03_add.unity3d": {
+            "mirror_sha256": "38ecf761c48b5a5df7b3c1dd71a47ddd1734619ac708d9a03b4ca307b427c012",
+            "package_sha256": "38ecf761c48b5a5df7b3c1dd71a47ddd1734619ac708d9a03b4ca307b427c012"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_attack_fire.unity3d": {
+            "mirror_sha256": "c808ed48e677104103b81f40e64a79821052e5d021ce1b0263484fcd82e3beb7",
+            "package_sha256": "e191126d5d388197bf3bea5f17ace476925906c162449d9f004cf3c4af34c364"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_attack_fire_skin01_add.unity3d": {
+            "package_sha256": "73467bc68e3e65524a06c1b8a74c65ab16bc60673c7b2eb062ac15a6bcfd1bc1"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_attack_fire_skin03_add.unity3d": {
+            "mirror_sha256": "73dc430b49741abf61d72134338f74a36549acd2273cfdb814244cb731a1dcef",
+            "package_sha256": "73dc430b49741abf61d72134338f74a36549acd2273cfdb814244cb731a1dcef"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_attack_hit.unity3d": {
+            "mirror_sha256": "4f0437cd30f1feb6bc58f6b5f68420d4fd1f74f00636039cd8eb2aa7aac2a030",
+            "package_sha256": "bcc17530feb166e31db8963e475e869ba3b3d0903c6fb53a9742c47cb4f945ff"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_attack_hit_skin01_add.unity3d": {
+            "package_sha256": "41d773d86d6a428cdac072f4edb6c9c3a65998717f11b094b59343cc6428abf5"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_attack_hit_skin03_add.unity3d": {
+            "mirror_sha256": "779b2cc379fe4d8552ec91189b645a4c34a0d9f574b11dc92159cd3020ac6452",
+            "package_sha256": "779b2cc379fe4d8552ec91189b645a4c34a0d9f574b11dc92159cd3020ac6452"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_hit.unity3d": {
+            "mirror_sha256": "67be598f0679d6c4bc12b4e8d6f62ac7314512c3db6899642f601f780e30fe85",
+            "package_sha256": "6f617e98a7b21589631809bd2a7205b647d475b3e355ed9099669160324bfd6c"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_hit03.unity3d": {
+            "mirror_sha256": "3f3340b55051dab1b471d3c7f0b787a1c6c8dff83c2d5a93abe8d47b8ec587bb",
+            "package_sha256": "535c165fb1d83a5e6ecfe8e360a56001a5f423050a68236c085950eaedfe4dce"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_hit03_skin01_add.unity3d": {
+            "package_sha256": "120844fcad96ec8ac77d84f102f259e74e63e7a3c64362ff0015ad25f54a1df2"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_hit03_skin03_add.unity3d": {
+            "mirror_sha256": "4a30983d9c7c4563f1369b027f7b7849748528e79d82b119b1fa53de1e6fa29c",
+            "package_sha256": "4a30983d9c7c4563f1369b027f7b7849748528e79d82b119b1fa53de1e6fa29c"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_hit_skin01_add.unity3d": {
+            "package_sha256": "a93316015e70c36160bec964e0d99975c1e3ba445b14e85b94321eaa215c38fc"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_hit_skin03_add.unity3d": {
+            "mirror_sha256": "ca2452f611a354d47248bff165e6062e066723cf58c101b38cb7c5e6fa1451b8",
+            "package_sha256": "ca2452f611a354d47248bff165e6062e066723cf58c101b38cb7c5e6fa1451b8"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_obj_01.unity3d": {
+            "mirror_sha256": "05380ff426833ccc43d561f76e2eaac47a564ecbd28aa9a75c217520c916d18e",
+            "package_sha256": "e0638f4296a288a5b3a41ffb4f160abd47336eb30ffa6da475ad5f01b8e5c57c"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_obj_01_skin01_add.unity3d": {
+            "package_sha256": "5c150dd9ca1230d32da012f1bb1729edf8592366bbf9cb0bdcceb5f9ae662488"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_obj_01_skin03_add.unity3d": {
+            "mirror_sha256": "cc2bd973db3a47d733f5977edd313763d9fee0a86d016befa582bdea9f4a9382",
+            "package_sha256": "cc2bd973db3a47d733f5977edd313763d9fee0a86d016befa582bdea9f4a9382"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_obj_02.unity3d": {
+            "mirror_sha256": "572440dd4ebb72a5bb36cec115d03546b7177c6c5b327c2d5b92d52cb35479b3",
+            "package_sha256": "8293bda1bd9eadf306baf80886cdb9ffe190ee3829a1694e23d199a071d35912"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_obj_02_skin01_add.unity3d": {
+            "package_sha256": "91a5ddf00608917b1563136c5e07d22988969647974defdef791276d3b71e43a"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_obj_02_skin03_add.unity3d": {
+            "mirror_sha256": "8e21227463510a260ed4bff770398cfe49e4f1f0897fdc0aadcb6e958d659e8e",
+            "package_sha256": "8e21227463510a260ed4bff770398cfe49e4f1f0897fdc0aadcb6e958d659e8e"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_obj_03.unity3d": {
+            "mirror_sha256": "4c6f9202c8b379f5cda49ace6c16d33c246de82dd604a8f04522997038320fc4",
+            "package_sha256": "39423a634cd6c7aa9ce1a3b2ea16d75e43fb40ea9187028b8d913af34d6ed6f2"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_obj_03_skin01_add.unity3d": {
+            "package_sha256": "4801f86be015476e4888f015612855771da8b07df4f325c6a597c4e69b2e326e"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_obj_03_skin03_add.unity3d": {
+            "mirror_sha256": "538e1acb39134339534eae653c1fe8b17f8d9c620cd4a25d949a6e86f8e58295",
+            "package_sha256": "538e1acb39134339534eae653c1fe8b17f8d9c620cd4a25d949a6e86f8e58295"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_qishou03.unity3d": {
+            "package_sha256": "8aaf194d206cc65850338fb699c78cde655346e3c0bdc5176b06d417d2333eb9"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_qishou03_skin01_add.unity3d": {
+            "package_sha256": "a64458d4396e871fe74e787c96f95890ceff929eaa44c9b97cdab4ab1e143706"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_qishou03_skin03_add.unity3d": {
+            "mirror_sha256": "0e9ac428a9a36b03b05bc305aa8745d6c2ee13cd4bc9e04b805e5867ba2093c0",
+            "package_sha256": "0e9ac428a9a36b03b05bc305aa8745d6c2ee13cd4bc9e04b805e5867ba2093c0"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_warning_01.unity3d": {
+            "mirror_sha256": "b7a947830704acd3ea6f6ee0c37aa02591ec6349fec10633ca75f8e60e9d7ad2",
+            "package_sha256": "b250e6526654ebe67f84610dcf056d1faa7a8bbb6f758c3cf0399e38c2dce213"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_warning_01_skin01_add.unity3d": {
+            "package_sha256": "1743a3158b9180b00b2cd78c3c1635c168515435d05a8ee3b3a6697b96f3cbb7"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_warning_01_skin03_add.unity3d": {
+            "mirror_sha256": "f0abb9475ef19f2ae9d55a1a08f3d853ce8d29185da4b3a42055ccf03b9de0a4",
+            "package_sha256": "f0abb9475ef19f2ae9d55a1a08f3d853ce8d29185da4b3a42055ccf03b9de0a4"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_warning_03.unity3d": {
+            "mirror_sha256": "6d1fc0a996f55c74b571f6dab7e05f74e91147c6542aacf3df640ce3193233db",
+            "package_sha256": "edae1ac03337483cd5795c6588616bf76fb20fa266fc042a17dfde217e6d9ce7"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_warning_03_skin01_add.unity3d": {
+            "package_sha256": "d4769d707f53a7167445c90cc3b911ef7270f3391f85476c1c8df056860492ac"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill01_warning_03_skin03_add.unity3d": {
+            "mirror_sha256": "15630bc1717863c8c74368c68a105a2309461b8e1c84c74725d5ed1ba31190ab",
+            "package_sha256": "15630bc1717863c8c74368c68a105a2309461b8e1c84c74725d5ed1ba31190ab"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_fenghuang_trail.unity3d": {
+            "package_sha256": "da7d0804659b1f9aa762d305cc0877d70891aaa6e1183103439aba0dac8acb88"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_fenghuang_trail_skin01_add.unity3d": {
+            "package_sha256": "f536ee065709715856c4d62f57e333120b705e709efb265424aa23f93751b908"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_fenghuang_trail_skin03_add.unity3d": {
+            "mirror_sha256": "8ab0e2eb5757528fdce4d5bdd16226d340401ae7a8d089df85a3bd473b4217f8",
+            "package_sha256": "8ab0e2eb5757528fdce4d5bdd16226d340401ae7a8d089df85a3bd473b4217f8"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_fire.unity3d": {
+            "mirror_sha256": "1d80049dc03dbc8eba0ea7825ac0b00d00218d6c332852c42ec716892531aa0f",
+            "package_sha256": "500fb5587a95158bb24c761060a067208367fd05437b2436364fd8d62d82f7c8"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_fire_skin01_add.unity3d": {
+            "package_sha256": "1f9c7493d547f54b307cfce9199ba1153e7d220f71fa7d2b0d13462ac65277f0"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_fire_skin03_add.unity3d": {
+            "mirror_sha256": "2439f822c2af984bf6631d87c74923f70e646514bd8eb4a2e5203ee373da6c62",
+            "package_sha256": "2439f822c2af984bf6631d87c74923f70e646514bd8eb4a2e5203ee373da6c62"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_hit.unity3d": {
+            "mirror_sha256": "ffcf3687e32fc85f0ad4ae4c2f5e8f1f5fd98d34f94ec9037a710f5864c53c70",
+            "package_sha256": "fe5acb349d7a4835a15fcd6a7d2731a20fb0fef256ca00425421d8758dd4ac16"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_hit_skin01_add.unity3d": {
+            "package_sha256": "7a356a49f66a9713977930bb46032919091f3290042df8e4b932e853fd10bf19"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_hit_skin03_add.unity3d": {
+            "mirror_sha256": "9a32d8707b31310081cc274c25e7dc2d11c197950e6595f09eef0d599f5a4855",
+            "package_sha256": "9a32d8707b31310081cc274c25e7dc2d11c197950e6595f09eef0d599f5a4855"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_obj_loop.unity3d": {
+            "mirror_sha256": "c89519c84de82e42daeedde90efe156957e9b1d03d593a84e5fbea6f3b3a5618",
+            "package_sha256": "2b62c0c1f8e50746b2c85f03b45a79abd1fd17b861778c4f84c048548f98287c"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_obj_loop_skin01_add.unity3d": {
+            "package_sha256": "2d385e9a753a4b26ea3e5d34fb4e4553099760140f16a6dda1b906fd9f8c7ee7"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_obj_loop_skin03_add.unity3d": {
+            "mirror_sha256": "0bc0af40560cd1b39a5c6e145b3f7f2f62be82c66b622d21fbaf286b0c55a06e",
+            "package_sha256": "0bc0af40560cd1b39a5c6e145b3f7f2f62be82c66b622d21fbaf286b0c55a06e"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_warning_loop.unity3d": {
+            "mirror_sha256": "9cd48c5b814bbef2d84ecf71e7cea3934bb4de0596b50699d63858add903f453",
+            "package_sha256": "acf5fe7e711591bb5f8fab902625396fdc8d7456d39b2d2d8ba0449896fb1edf"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_warning_loop_skin01_add.unity3d": {
+            "package_sha256": "17825191de36b9de322b39b5ab63953e9c3e424b1f136d3ff412544775ed28ec"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill02_warning_loop_skin03_add.unity3d": {
+            "mirror_sha256": "3c1d813ec1f07971a9ff68102b2a8877b090c10b8c7ee195bab45f4fe4b23c63",
+            "package_sha256": "3c1d813ec1f07971a9ff68102b2a8877b090c10b8c7ee195bab45f4fe4b23c63"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill0_keep_01.unity3d": {
+            "mirror_sha256": "13d51d88186342e54d86dba6096555a927ed386ef929bfacbd13fc3b592042ea",
+            "package_sha256": "68f8dfd14908c685d8cda4534ed76e3248429016a909902530af95b3f45fbcea"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill0_keep_01_skin01_add.unity3d": {
+            "package_sha256": "3c8627b87079f91b498ae36dbba95ee352f8397fab76dcace525c35a48b828a5"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill0_keep_01_skin03_add.unity3d": {
+            "mirror_sha256": "b5f7acd762a57dce76d70ecaf6ac61717909906fc13aa827ac70f72aac379f48",
+            "package_sha256": "b5f7acd762a57dce76d70ecaf6ac61717909906fc13aa827ac70f72aac379f48"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill0_keep_02.unity3d": {
+            "package_sha256": "c5c8d6f7050b6184aa4f4ee91eb48b2f553426ef3dfe2ee71f0c9d27d93b43b3"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill0_keep_02_skin01_add.unity3d": {
+            "package_sha256": "f3638d3a00fbf28c8d1cf87d7058bc04ef30f120183a64f303ba52fa8ed000f5"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill0_keep_02_skin03_add.unity3d": {
+            "mirror_sha256": "9f7f69aaefd04babf85fcd757be731ea11ca6351e9eb65d7284c5063c00a2860",
+            "package_sha256": "9f7f69aaefd04babf85fcd757be731ea11ca6351e9eb65d7284c5063c00a2860"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill0_ranghit_01.unity3d": {
+            "mirror_sha256": "d3c0706b958a45045e9f91ac8eb48c8c443c8349203ac42878b17ebcd4b3ec90",
+            "package_sha256": "f6ce995c7458890cc7e7dcea6325720089b16d9e03005380b6196fc43f41e067"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill0_ranghit_01_skin01_add.unity3d": {
+            "package_sha256": "4fcd1d0955a4cc9855aedd6b1f345a4e2eb90632395635f53570a6f0ef1cc3d8"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill0_ranghit_01_skin03_add.unity3d": {
+            "mirror_sha256": "dbfce82c699bd60002e583fc4fb79801e2cc025d82f089506531f8f53c350603",
+            "package_sha256": "dbfce82c699bd60002e583fc4fb79801e2cc025d82f089506531f8f53c350603"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_fire_01.unity3d": {
+            "mirror_sha256": "530d48707f4aae703264dbfeb6451ed61963e32b5a5ff175b48fa1befe1c0753",
+            "package_sha256": "27f02c22ba6edd6c7535cd6916ede0af30307bf1327467bfe3d0f590f4eb5553"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_fire_01_skin01_add.unity3d": {
+            "package_sha256": "c9a43494e84df7c58c310f64e03304c47b22ab7846b14725ba3114987e8c74a7"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_fire_01_skin03_add.unity3d": {
+            "mirror_sha256": "9102075a36efc879f6322bd7ba4fd48e035fc4d07f4be3970af6f4e71e09e01f",
+            "package_sha256": "9102075a36efc879f6322bd7ba4fd48e035fc4d07f4be3970af6f4e71e09e01f"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_fire_02.unity3d": {
+            "mirror_sha256": "22944cf09e5954b79197d48ccce4cf42bdd48d690ca057ca9f97206b3424702d",
+            "package_sha256": "ce014bcea8177d73e5ed18ad1952b3cc14a74d534a4dd5c68c4a1cacf6c46240"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_fire_02_skin01_add.unity3d": {
+            "package_sha256": "fefbd67ff1aa58c25bb540e28314371012a7b3719e261219d52575a272028856"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_fire_02_skin03_add.unity3d": {
+            "mirror_sha256": "c29f6d403247ff83909155ced8b7db1e76705fe5f6bf34bf4621084eb5b80ec1",
+            "package_sha256": "c29f6d403247ff83909155ced8b7db1e76705fe5f6bf34bf4621084eb5b80ec1"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_keep_jiasu.unity3d": {
+            "mirror_sha256": "a45d85ca3c8e87e1c35de3e922ada30a91d7c0214927caf39fea7ed592013a25",
+            "package_sha256": "01a003508330c624c83ce90e0f448258ab3b2ce05175ca4cbdc65ef0933d9085"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_keep_jiasu_skin01_add.unity3d": {
+            "package_sha256": "ba57f691cce995566c6f44fd719c61a88d951622c7e07f770a4e91b9d0b514bf"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_keep_jiasu_skin03_add.unity3d": {
+            "mirror_sha256": "20657e5ffbb1d052eb5a7beec5c5946ac38765235d42477159922477ac2f7191",
+            "package_sha256": "20657e5ffbb1d052eb5a7beec5c5946ac38765235d42477159922477ac2f7191"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_rangehit_01.unity3d": {
+            "mirror_sha256": "12568deae2ae1251de3042ad1524e085bc8a86402f8de53b17ca8a2b34b3d1b3",
+            "package_sha256": "7ad0c91db1f7075a8af8aac4c225f76fec563803947be3737220531cb491ebcf"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_rangehit_01_skin01_add.unity3d": {
+            "package_sha256": "34fde3925e07e3d96a4a7d5252aa85a6beceb6e926f22db1ded22b1188f0b0ce"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_rangehit_01_skin03_add.unity3d": {
+            "mirror_sha256": "1a2024669ce714539af1e6be88948c744d1181a7d0e07685b6d1152cedb96797",
+            "package_sha256": "1a2024669ce714539af1e6be88948c744d1181a7d0e07685b6d1152cedb96797"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_yujing_01.unity3d": {
+            "mirror_sha256": "290440812288d409287f9b0f93d8551c67983722cb224701eb57823110113361",
+            "package_sha256": "e8f510388f2cc0fd3390201c8522c70503ab8e64af0ab1ae5b1eba10c854e006"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_yujing_01_skin01_add.unity3d": {
+            "package_sha256": "9a76472e25f643d654059f7f8313c7b2126cfd7733272b39517fa62db5a76dfa"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_skill3_yujing_01_skin03_add.unity3d": {
+            "mirror_sha256": "fd224e355136217c37ffeddb98d6ca70f725f6527b1649f925c8dd2d2725b554",
+            "package_sha256": "fd224e355136217c37ffeddb98d6ca70f725f6527b1649f925c8dd2d2725b554"
+          },
+          "AstcInPack/UI/android/Hero1291_add.unity3d": {
+            "package_sha256": "c83ec484135eeba94e85bfcdd68f647b4eb4d4e96e353b21056744b4c7de5785"
+          },
+          "AstcInPack/UI/android/Hero1292_add.unity3d": {
+            "package_sha256": "3f21e7789a1f3263f853c0af25d046abe10382be8a62d6fd4895754c752fb5c3"
+          },
+          "Audio/android/show_2292.2021.bnk": {
+            "package_sha256": "cb2600be0023ac722483ccc44ac9cc58779027d7f49a34e1f438f5654e162414"
+          },
+          "Audio/android/show_2294.2021.bnk": {
+            "mirror_sha256": "db91bd72972094026c48b9997d4f06311dbb3a4bb3652572fdbd128af10be13d",
+            "package_sha256": "db91bd72972094026c48b9997d4f06311dbb3a4bb3652572fdbd128af10be13d"
+          },
+          "Document/android/SkinEffectVisible2291.unity3d": {
+            "mirror_sha256": "7a4e5881e9536c4cac6ce694cead3c244cacbcdedd1192adb914fa0811bd50c4",
+            "package_sha256": "7a4e5881e9536c4cac6ce694cead3c244cacbcdedd1192adb914fa0811bd50c4"
+          },
+          "Document/android/SkinEffectVisible2292.unity3d": {
+            "package_sha256": "3cf9a502cb7f77b7405319ae18a9067784d9f56ecbc5b47929ae051a0b08625c"
+          },
+          "UI/android/Atlas_ShareBackground68_add.unity3d": {
+            "mirror_sha256": "e710cc2ebc77a8be77acf8a886133433fb87904b4eca81bbff63b9d7c69f0150",
+            "package_sha256": "e710cc2ebc77a8be77acf8a886133433fb87904b4eca81bbff63b9d7c69f0150"
+          },
+          "UI/android/Atlas_SkillIconAdd35_add.unity3d": {
+            "mirror_sha256": "a4c266dcdcc3bd12caec5bc440595fcf5295604a041c929f04010ef0b8cc2e3d",
+            "package_sha256": "17d1b7316f95f1a6ad80bf81bd19b25ccb30cdbd1b57a7561a253ebc717e26db"
+          },
+          "UI/android/Atlas_SkinHeadIcon11_add.unity3d": {
+            "mirror_sha256": "61679307b004309a5abd48b919d832199727aa4e769312841be6ed6955faeea3",
+            "package_sha256": "cb2fb11a28ab26e8e494feb83d7d302c79121efc50cd36ff0e76c5355cd6b092"
+          },
+          "UI/android/Hero1291_add.unity3d": {
+            "mirror_sha256": "1d8ac4e1fe51a41679f456111d148bb6a610b35f713cbddbbcc76b0b767b6382",
+            "package_sha256": "c83ec484135eeba94e85bfcdd68f647b4eb4d4e96e353b21056744b4c7de5785"
+          },
+          "UI/android/Hero1291_color01_add.unity3d": {
+            "package_sha256": "c6317709fece955f1e2ffa8206815b96903f035dc9412bf7eca10dbf23185150"
+          },
+          "UI/android/Hero1291_color02_add.unity3d": {
+            "package_sha256": "04b8eae9d1fd207adce6c03d6c9caaf568244810b45b77a5adbc619fa579888d"
+          },
+          "UI/android/Hero1292_add.unity3d": {
+            "mirror_sha256": "3cb36b035f2338e03cb4efcb9d885ec8f833f7c7a91b8ffdbe28c778803979ed",
+            "package_sha256": "3ec19f96034a24673315d76e4e63f239cf27098a613bc706f8a07817760e8d6b"
+          },
+          "UI/android/Hero1292_color01_add.unity3d": {
+            "package_sha256": "8fb083044fd9788b1bc3e6e9b3aabe3105267595888efa9e5b3ea8ab81e252c8"
+          },
+          "UI/android/Hero1292_color02_add.unity3d": {
+            "package_sha256": "6d208f6848347eece660215601a5f977c068bc2932dc0b72fb8cab1e49911830"
+          }
+        },
+        "portrait": {
+          "card_assets": [],
+          "native_card": null,
+          "package_candidate": "static_fallback",
+          "route_candidates": []
+        },
+        "second_form": {
+          "activation_resources": [],
+          "battle_entries": [],
+          "declared": false
+        },
+        "target_slot": 3,
+        "zip_sha256": "d2d3c6a888c73b83c4dd1f57010d9cd4092eeff456f4499eedbf68352054b4f4"
+      }
+    ],
+    "3": [
+      {
+        "advanced_route": {
+          "upgrade_audio": {
+            "base_capability": {
+              "base_show": "Play_show_2294",
+              "default_show": "Play_show_2291",
+              "native_dispatcher": true,
+              "own_show_event": true,
+              "shared_default_show": false,
+              "source_show": "Play_show_2291",
+              "strategy": "scoped_native_own_show",
+              "target_has_custom_audio": false
+            },
+            "base_id": 2294,
+            "format": "nix-upgrade-audio-v1",
+            "resource_rows": [],
+            "rows": [
+              [
+                "Play_show_2291",
+                2294,
+                "Play_show_2294"
+              ],
+              [
+                "Play_show_vo_2291",
+                2294,
+                "Play_show_vo_2294"
+              ],
+              [
+                "sfx_2291",
+                2294,
+                "sfx_2294"
+              ],
+              [
+                "sfx_2292",
+                2294,
+                "sfx_2294"
+              ],
+              [
+                "show_2291",
+                2294,
+                "show_2294"
+              ],
+              [
+                "show_2292",
+                2294,
+                "show_2294"
+              ],
+              [
+                "show_vo_2291",
+                2294,
+                "show_vo_2294"
+              ],
+              [
+                "show_vo_2292",
+                2294,
+                "show_vo_2294"
+              ],
+              [
+                "vo_2291",
+                2294,
+                "vo_2294"
+              ],
+              [
+                "vo_2292",
+                2294,
+                "vo_2294"
+              ]
+            ],
+            "source_id": 2292
+          }
+        },
+        "category": "upgrade",
+        "coverage_notes": [],
+        "document_rows": [
+          {
+            "id": 2294,
+            "mirror_sha256": "eddc309421a89ce4a51be4e8a11eb8e057f00316680e6dc494b334f8af9d106d",
+            "package_sha256": "3fcf79dc6d422e3cf3889c321ad26db521c6a4738c91ed1d9166171609d8cd90",
+            "table": "HeroCostume.bytes"
+          }
+        ],
+        "package": "Zetian-Sunset-Luminance-Heavenly-Splendor.zip",
+        "physical": {
+          "Art/android/h/hero_wuzetian_skin03_add.unity3d": {
+            "mirror_sha256": "bf72055ab7b34c9c70b42802bd63963fd8f7755222eaf7579da126f3ee70983c",
+            "package_sha256": "1e21c2af9c442ac91d4728cdb40f886eae9a56649b19191c239067f3ebc565a9"
+          },
+          "Art/android/h/hero_wuzetian_skin03_high_add.unity3d": {
+            "mirror_sha256": "f098d219f5d7c53c4a7c90d316d68673c30c10ffdbb27f582dc7442f1be5ba59",
+            "package_sha256": "4319439e16f76dbb2913471d2778ffa0a26e98bc72e5c547e436438a6cdb33b3"
+          },
+          "Art/android/h/hero_wuzetian_skin03_shadow_high_add.unity3d": {
+            "mirror_sha256": "e9b86c375b31305a31e013feaa5d29b964d57704e80ec40b3b5230e7d338fd09",
+            "package_sha256": "45992edd787b8f15c34e066fd40d1ac1a950ba41eff708196611903eef1fb470"
+          },
+          "Art/android/w/wuzetian_CityAction_body_add.unity3d": {
+            "mirror_sha256": "805f901c2134001ad8335a990c9598f00e0f3d6b9b9052a4921644511bdaa3c9",
+            "package_sha256": "805f901c2134001ad8335a990c9598f00e0f3d6b9b9052a4921644511bdaa3c9"
+          },
+          "Art/android/w/wuzetian_CityAction_cam_add.unity3d": {
+            "mirror_sha256": "5a5fc38af893b0e2ba1078b7d0c10a1a3e0d46b723e08ff3ec5a175b47009290",
+            "package_sha256": "5a5fc38af893b0e2ba1078b7d0c10a1a3e0d46b723e08ff3ec5a175b47009290"
+          },
+          "Art/android/w/wuzetian_CityAction_chibang_add.unity3d": {
+            "mirror_sha256": "d73ca509d5ef09e61fc919bd121835b4c93d3295646828c79e0e249c92ce6d44",
+            "package_sha256": "d73ca509d5ef09e61fc919bd121835b4c93d3295646828c79e0e249c92ce6d44"
+          },
+          "Art/android/w/wuzetian_CityAction_fenghuang_add.unity3d": {
+            "mirror_sha256": "c98e4e54240f43eabb5bdd0dd2cbb2f097150f95cb0932d8b5be14e405822a4e",
+            "package_sha256": "c98e4e54240f43eabb5bdd0dd2cbb2f097150f95cb0932d8b5be14e405822a4e"
+          },
+          "Art/android/w/wuzetian_CityAction_fenwei_add.unity3d": {
+            "mirror_sha256": "85c98ecbad676ae39622e3da783a1be772a3ab4834efe42470c844bda5a172f6",
+            "package_sha256": "85c98ecbad676ae39622e3da783a1be772a3ab4834efe42470c844bda5a172f6"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_L.unity3d": {
+            "package_sha256": "b94e95572bc946814446e655ef6bc20c9c859df220bc4649c0628be4dcb881ee"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_L_add.unity3d": {
+            "mirror_sha256": "0ad09311f8663b453c62343f81f3d205269c26f83bf924af2e95eb70d5e64880",
+            "package_sha256": "0ad09311f8663b453c62343f81f3d205269c26f83bf924af2e95eb70d5e64880"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_L_skin01_add.unity3d": {
+            "mirror_sha256": "ca4daf5958f934bdee0d095bf2e1e4e398fa26f6594337ea15f02f0b9ba93ba9",
+            "package_sha256": "ca4daf5958f934bdee0d095bf2e1e4e398fa26f6594337ea15f02f0b9ba93ba9"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_L_skin03_add.unity3d": {
+            "package_sha256": "a4dba8978b9993f5a2fbcf06fa5d6a462afbc6d06d862fd70192d5289b6d8575"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_R.unity3d": {
+            "package_sha256": "771143dfbaf11e44a66a1a7b2df144b670dddf0b3bc8545e1b9ae567aac6761b"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_R_add.unity3d": {
+            "mirror_sha256": "d1370b2ee6b3801c0f60d08a70f39294cc9684e05a13dd4d13fc99f7d82642c8",
+            "package_sha256": "d1370b2ee6b3801c0f60d08a70f39294cc9684e05a13dd4d13fc99f7d82642c8"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_R_skin01_add.unity3d": {
+            "mirror_sha256": "09ad30e8ac666ffb1515f1f538fd15025df7f68a3844d3d423f0993b8fdd814e",
+            "package_sha256": "09ad30e8ac666ffb1515f1f538fd15025df7f68a3844d3d423f0993b8fdd814e"
+          },
+          "Art/android/w/wuzetian_CityAction_jianbang_R_skin03_add.unity3d": {
+            "package_sha256": "38b3c9bfc0de7da1817aca90e5804a53959695e397e41cbf24cc8482401a35aa"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_CityAction_cam_add.unity3d": {
+            "mirror_sha256": "8e4da81469a08f84971a3bccb6dd54af38e9201307ca555d9c0329a6e5500e0e",
+            "package_sha256": "8e4da81469a08f84971a3bccb6dd54af38e9201307ca555d9c0329a6e5500e0e"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_CityAction_fenghuang_add.unity3d": {
+            "mirror_sha256": "36c27d5a7ff4d268426741668718d4f7120cdf1fc05d3f6e860c400936a3b241",
+            "package_sha256": "36c27d5a7ff4d268426741668718d4f7120cdf1fc05d3f6e860c400936a3b241"
+          },
+          "Art/android/zzp1_w/zzp1_wuzetian_CityAction_fenwei_add.unity3d": {
+            "mirror_sha256": "a77d5c95f92933d9586ad32f6e9b8156b8ade4a50c70ecde45d86e28cf186b58",
+            "package_sha256": "a77d5c95f92933d9586ad32f6e9b8156b8ade4a50c70ecde45d86e28cf186b58"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_body_add.unity3d": {
+            "mirror_sha256": "3542a91da083279c17f07f9479172d67fa4e561476e795c66383cd78519835e4",
+            "package_sha256": "3542a91da083279c17f07f9479172d67fa4e561476e795c66383cd78519835e4"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_cam_add.unity3d": {
+            "mirror_sha256": "ef5527364a5c17e2216a05fd08a204d760a996a10d664ac64a24b2a62b5cc53f",
+            "package_sha256": "ef5527364a5c17e2216a05fd08a204d760a996a10d664ac64a24b2a62b5cc53f"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_chibang_add.unity3d": {
+            "mirror_sha256": "775e6a1d940dbf0da2bcf6847c5cafcfcdacc978dec0b1f163d8f98fbe3e562e",
+            "package_sha256": "775e6a1d940dbf0da2bcf6847c5cafcfcdacc978dec0b1f163d8f98fbe3e562e"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_fenghuang_add.unity3d": {
+            "mirror_sha256": "2f32dfbf30344d2452be0eeffd701be9f075bd8a13d97a351c58505bc4682c6b",
+            "package_sha256": "2f32dfbf30344d2452be0eeffd701be9f075bd8a13d97a351c58505bc4682c6b"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_fenwei_add.unity3d": {
+            "mirror_sha256": "75166126570b6400d4805f45d33ddcdc43ec20b8bdcc08f523ee45379ded6cb0",
+            "package_sha256": "75166126570b6400d4805f45d33ddcdc43ec20b8bdcc08f523ee45379ded6cb0"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_jianbang_L_add.unity3d": {
+            "mirror_sha256": "7096154aef6e5b508956a0586d3502968c4f78a7e696dd4a7fc51c02e0c210e6",
+            "package_sha256": "7096154aef6e5b508956a0586d3502968c4f78a7e696dd4a7fc51c02e0c210e6"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_jianbang_L_skin01_add.unity3d": {
+            "mirror_sha256": "7fa5aac3bdb13899f6288b0e83a9d2575edcf4d1936175c3dab66fb6496077d3",
+            "package_sha256": "7fa5aac3bdb13899f6288b0e83a9d2575edcf4d1936175c3dab66fb6496077d3"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_jianbang_L_skin03_add.unity3d": {
+            "package_sha256": "7bbc3e58bd7f59447fa755e683fe8ca314c9651fabb426b62cb4dc399a8aceab"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_jianbang_R_add.unity3d": {
+            "mirror_sha256": "62b5af355bb230d04704197abb6b33c3577bc6ce3fde2e9efba3b138777370fd",
+            "package_sha256": "62b5af355bb230d04704197abb6b33c3577bc6ce3fde2e9efba3b138777370fd"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_jianbang_R_skin01_add.unity3d": {
+            "mirror_sha256": "5d5f0159f685d74dbc8c50e2c3d35e5cee33abdd7a88befa79d930cd26058bfe",
+            "package_sha256": "5d5f0159f685d74dbc8c50e2c3d35e5cee33abdd7a88befa79d930cd26058bfe"
+          },
+          "Art/android/zzp2_w/zzp2_wuzetian_CityAction_jianbang_R_skin03_add.unity3d": {
+            "package_sha256": "869cf986cfa231584ab18c2724d7ae317e4a311ac1fce921d1875848dc62742e"
+          },
+          "AstcInPack/UI/android/Hero1291_add.unity3d": {
+            "package_sha256": "fe1128bc07381d6691543b41b32d0745003555dc1b18a6ac8d01f9432fbb56eb"
+          },
+          "AstcInPack/UI/android/Hero1294_add.unity3d": {
+            "package_sha256": "ec51a92c0060cad2ec5e7398aa593f5c0cefc7b75b62fccdb1477b0264bdcf16"
+          },
+          "Audio/android/sfx_2291.2021.bnk": {
+            "mirror_sha256": "f7607ac22bebe2f3d910e4e0a5855544384bef804b6d1f783787da8a0977854d",
+            "package_sha256": "59b2a53807f1b060c472f718128e130b54148d31f824f9709d7423bf9c1af64a"
+          },
+          "Audio/android/sfx_2294.2021.bnk": {
+            "package_sha256": "c438de4d9e5ad9d9246bbe1aa3ad4eef412debe5bafe16ef5217ba223ccca127"
+          },
+          "Audio/android/show_2291.2021.bnk": {
+            "mirror_sha256": "9b2bf9aadddf2efaa7cbf3eba59398c51b6c6d06e69ab60082ff470b7e74b09c",
+            "package_sha256": "9b2bf9aadddf2efaa7cbf3eba59398c51b6c6d06e69ab60082ff470b7e74b09c"
+          },
+          "Audio/android/show_2294.2021.bnk": {
+            "mirror_sha256": "db91bd72972094026c48b9997d4f06311dbb3a4bb3652572fdbd128af10be13d",
+            "package_sha256": "aa7ab681c86e9758483ab6a5b04a83179d51b256f5b75cc019feb8795fdfa6e4"
+          },
+          "Audio/android/show_vo_2291.2021.bnk": {
+            "mirror_sha256": "7572db68f2cfec740be8ef080dcef8b9b4116f010b21d26e727fa2d95e1c57cb",
+            "package_sha256": "7572db68f2cfec740be8ef080dcef8b9b4116f010b21d26e727fa2d95e1c57cb"
+          },
+          "Audio/android/show_vo_2294.2021.bnk": {
+            "package_sha256": "5821c1976815e5296df438c99c3a5095a9aef9cb6f559b5bbff2d01fe166c9f0"
+          },
+          "Audio/android/vo_2291.2021.bnk": {
+            "mirror_sha256": "d9147339e7c2ae06af5eb55ddffc160bfa4a580b7d294de653b0911252d4cf0c",
+            "package_sha256": "d9147339e7c2ae06af5eb55ddffc160bfa4a580b7d294de653b0911252d4cf0c"
+          },
+          "Audio/android/vo_2294.2021.bnk": {
+            "package_sha256": "b1c40c89b9f06b19475ab4e36c4d4fe6aff609177abef41004d818833dd47032"
+          },
+          "Document/android/SkinEffectVisible2291.unity3d": {
+            "mirror_sha256": "7a4e5881e9536c4cac6ce694cead3c244cacbcdedd1192adb914fa0811bd50c4",
+            "package_sha256": "7a4e5881e9536c4cac6ce694cead3c244cacbcdedd1192adb914fa0811bd50c4"
+          },
+          "Document/android/SkinEffectVisible2294.unity3d": {
+            "package_sha256": "d06896c944e67e5c428bb4545ea5663de83b976c588c58ce131903831343e19f"
+          },
+          "UI/android/Atlas_ShareBackground68_add.unity3d": {
+            "mirror_sha256": "e710cc2ebc77a8be77acf8a886133433fb87904b4eca81bbff63b9d7c69f0150",
+            "package_sha256": "e710cc2ebc77a8be77acf8a886133433fb87904b4eca81bbff63b9d7c69f0150"
+          },
+          "UI/android/Atlas_SkillIconAdd35_add.unity3d": {
+            "mirror_sha256": "a4c266dcdcc3bd12caec5bc440595fcf5295604a041c929f04010ef0b8cc2e3d",
+            "package_sha256": "23ff5213f7c264d1d36c0acbe4fa734b7612b65b7b67ada7ee900090d57423b1"
+          },
+          "UI/android/Hero1291_add.unity3d": {
+            "mirror_sha256": "1d8ac4e1fe51a41679f456111d148bb6a610b35f713cbddbbcc76b0b767b6382",
+            "package_sha256": "fe1128bc07381d6691543b41b32d0745003555dc1b18a6ac8d01f9432fbb56eb"
+          },
+          "UI/android/Hero1294_add.unity3d": {
+            "mirror_sha256": "2f5faf6b3beb0f69def0e056640bf632e9fcffd031f936b5d84f394cb8e1986a",
+            "package_sha256": "7f1f6df35b7eb49209315d6f77036129fb353660ac4a01fe14726dfb9eeef470"
+          }
+        },
+        "portrait": {
+          "card_assets": [],
+          "native_card": null,
+          "package_candidate": "static_fallback",
+          "route_candidates": []
+        },
+        "second_form": {
+          "activation_resources": [],
+          "battle_entries": [],
+          "declared": false
+        },
+        "target_slot": 1,
+        "zip_sha256": "b4ccb9a2e08a1ef9b1194fcddd0e2210e891718bf08ba5ca2c6935d118071221"
+      }
+    ]
+  },
+  "catalog_slots": {
+    "0": [
+      "Celestial Empress"
+    ],
+    "1": [
+      "Heavenly Splendor"
+    ],
+    "3": [
+      "Sunset Luminance"
+    ]
+  },
+  "format": "nix-hero-recovery-inventory-v1",
+  "hero_id": 129,
+  "mirror_build": {
+    "client_code": "251609",
+    "engineBuildVer": "2c04f5dce7b99f1ce4275fd7c1a2c9488b0b400f",
+    "main_assets": "2300239",
+    "realversion": "2.2.32.1252.1"
+  },
+  "packages_to_review": []
+}

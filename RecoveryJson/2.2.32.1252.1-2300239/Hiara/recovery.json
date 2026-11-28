@@ -1,0 +1,20 @@
+{
+  "base_slots": {},
+  "catalog_slots": {
+    "0": [
+      "Fallen Scarlet"
+    ],
+    "1": [
+      "Gilded Embers"
+    ]
+  },
+  "format": "nix-hero-recovery-inventory-v1",
+  "hero_id": 133,
+  "mirror_build": {
+    "client_code": "251609",
+    "engineBuildVer": "2c04f5dce7b99f1ce4275fd7c1a2c9488b0b400f",
+    "main_assets": "2300239",
+    "realversion": "2.2.32.1252.1"
+  },
+  "packages_to_review": []
+}

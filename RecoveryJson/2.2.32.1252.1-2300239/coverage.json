@@ -1,0 +1,1074 @@
+{
+  "heroes": [
+    {
+      "base_slots": 6,
+      "cached": 31,
+      "hero": "Aamon",
+      "packages": 31,
+      "review": 6,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 82,
+      "hero": "Akai",
+      "packages": 82,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 117,
+      "hero": "Aldous",
+      "packages": 117,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 8,
+      "cached": 37,
+      "hero": "Alice",
+      "packages": 37,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 90,
+      "hero": "Alpha",
+      "packages": 90,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 11,
+      "cached": 82,
+      "hero": "Alucard",
+      "packages": 82,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 12,
+      "cached": 122,
+      "hero": "Angela",
+      "packages": 122,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 6,
+      "cached": 25,
+      "hero": "Argus",
+      "packages": 25,
+      "review": 17,
+      "verified": 0
+    },
+    {
+      "base_slots": 4,
+      "cached": 11,
+      "hero": "Arlott",
+      "packages": 11,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 8,
+      "cached": 46,
+      "hero": "Atlas",
+      "packages": 46,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 5,
+      "cached": 22,
+      "hero": "Aulus",
+      "packages": 22,
+      "review": 4,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 51,
+      "hero": "Aurora",
+      "packages": 51,
+      "review": 14,
+      "verified": 0
+    },
+    {
+      "base_slots": 8,
+      "cached": 39,
+      "hero": "Badang",
+      "packages": 39,
+      "review": 27,
+      "verified": 0
+    },
+    {
+      "base_slots": 11,
+      "cached": 99,
+      "hero": "Balmond",
+      "packages": 99,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 50,
+      "hero": "Bane",
+      "packages": 50,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 6,
+      "cached": 29,
+      "hero": "Barats",
+      "packages": 29,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 37,
+      "hero": "Baxia",
+      "packages": 37,
+      "review": 5,
+      "verified": 0
+    },
+    {
+      "base_slots": 8,
+      "cached": 59,
+      "hero": "Beatrix",
+      "packages": 59,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 39,
+      "hero": "Belerick",
+      "packages": 39,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 9,
+      "cached": 62,
+      "hero": "Benedetta",
+      "packages": 62,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 8,
+      "cached": 48,
+      "hero": "Brody",
+      "packages": 48,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 96,
+      "hero": "Bruno",
+      "packages": 96,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 5,
+      "cached": 15,
+      "hero": "Carmilla",
+      "packages": 15,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 8,
+      "cached": 49,
+      "hero": "Cecilion",
+      "packages": 49,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 11,
+      "cached": 21,
+      "hero": "Chang'e",
+      "packages": 21,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 4,
+      "cached": 9,
+      "hero": "Chip",
+      "packages": 9,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 13,
+      "cached": 194,
+      "hero": "Chou",
+      "packages": 194,
+      "review": 15,
+      "verified": 0
+    },
+    {
+      "base_slots": 4,
+      "cached": 15,
+      "hero": "Cici",
+      "packages": 15,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 12,
+      "cached": 150,
+      "hero": "Claude",
+      "packages": 150,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 13,
+      "cached": 152,
+      "hero": "Clint",
+      "packages": 152,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 97,
+      "hero": "Cyclops",
+      "packages": 97,
+      "review": 9,
+      "verified": 0
+    },
+    {
+      "base_slots": 6,
+      "cached": 30,
+      "hero": "Diggie",
+      "packages": 30,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 6,
+      "cached": 25,
+      "hero": "Dyrroth",
+      "packages": 25,
+      "review": 31,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 35,
+      "hero": "Edith",
+      "packages": 35,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 82,
+      "hero": "Esmeralda",
+      "packages": 82,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 9,
+      "cached": 77,
+      "hero": "Estes",
+      "packages": 77,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 9,
+      "cached": 72,
+      "hero": "Eudora",
+      "packages": 72,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 14,
+      "cached": 154,
+      "hero": "Fanny",
+      "packages": 154,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 6,
+      "cached": 26,
+      "hero": "Faramis",
+      "packages": 26,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 32,
+      "hero": "Floryn",
+      "packages": 32,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 11,
+      "cached": 106,
+      "hero": "Franco",
+      "packages": 106,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 6,
+      "cached": 30,
+      "hero": "Fredrinn",
+      "packages": 30,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 11,
+      "cached": 120,
+      "hero": "Freya",
+      "packages": 120,
+      "review": 9,
+      "verified": 0
+    },
+    {
+      "base_slots": 9,
+      "cached": 47,
+      "hero": "Gatotkaca",
+      "packages": 47,
+      "review": 12,
+      "verified": 0
+    },
+    {
+      "base_slots": 4,
+      "cached": 14,
+      "hero": "Gloo",
+      "packages": 14,
+      "review": 3,
+      "verified": 0
+    },
+    {
+      "base_slots": 9,
+      "cached": 79,
+      "hero": "Gord",
+      "packages": 79,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 13,
+      "cached": 148,
+      "hero": "Granger",
+      "packages": 148,
+      "review": 9,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 75,
+      "hero": "Grock",
+      "packages": 75,
+      "review": 1,
+      "verified": 0
+    },
+    {
+      "base_slots": 12,
+      "cached": 144,
+      "hero": "Guinevere",
+      "packages": 144,
+      "review": 1,
+      "verified": 0
+    },
+    {
+      "base_slots": 13,
+      "cached": 161,
+      "hero": "Gusion",
+      "packages": 161,
+      "review": 34,
+      "verified": 0
+    },
+    {
+      "base_slots": 13,
+      "cached": 160,
+      "hero": "Hanabi",
+      "packages": 160,
+      "review": 9,
+      "verified": 0
+    },
+    {
+      "base_slots": 6,
+      "cached": 30,
+      "hero": "Hanzo",
+      "packages": 30,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 90,
+      "hero": "Harith",
+      "packages": 90,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 9,
+      "cached": 77,
+      "hero": "Harley",
+      "packages": 77,
+      "review": 16,
+      "verified": 0
+    },
+    {
+      "base_slots": 12,
+      "cached": 161,
+      "hero": "Hayabusa",
+      "packages": 161,
+      "review": 2,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 42,
+      "hero": "Helcurt",
+      "packages": 42,
+      "review": 1,
+      "verified": 0
+    },
+    {
+      "base_slots": 0,
+      "cached": 0,
+      "hero": "Hiara",
+      "packages": 0,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 42,
+      "hero": "Hilda",
+      "packages": 42,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 34,
+      "hero": "Hylos",
+      "packages": 34,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 8,
+      "cached": 66,
+      "hero": "Irithel",
+      "packages": 66,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 4,
+      "cached": 15,
+      "hero": "Ixia",
+      "packages": 15,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 99,
+      "hero": "Jawhead",
+      "packages": 99,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 77,
+      "hero": "Johnson",
+      "packages": 77,
+      "review": 8,
+      "verified": 0
+    },
+    {
+      "base_slots": 5,
+      "cached": 14,
+      "hero": "Joy",
+      "packages": 14,
+      "review": 17,
+      "verified": 0
+    },
+    {
+      "base_slots": 5,
+      "cached": 12,
+      "hero": "Julian",
+      "packages": 12,
+      "review": 13,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 35,
+      "hero": "Kadita",
+      "packages": 35,
+      "review": 14,
+      "verified": 0
+    },
+    {
+      "base_slots": 12,
+      "cached": 142,
+      "hero": "Kagura",
+      "packages": 142,
+      "review": 31,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 37,
+      "hero": "Kaja",
+      "packages": 37,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 3,
+      "cached": 8,
+      "hero": "Kalea",
+      "packages": 8,
+      "review": 2,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 96,
+      "hero": "Karina",
+      "packages": 96,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 12,
+      "cached": 128,
+      "hero": "Karrie",
+      "packages": 128,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 5,
+      "cached": 16,
+      "hero": "Khaleed",
+      "packages": 16,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 39,
+      "hero": "Khufra",
+      "packages": 39,
+      "review": 12,
+      "verified": 0
+    },
+    {
+      "base_slots": 8,
+      "cached": 51,
+      "hero": "Kimmy",
+      "packages": 51,
+      "review": 7,
+      "verified": 0
+    },
+    {
+      "base_slots": 13,
+      "cached": 136,
+      "hero": "Lancelot",
+      "packages": 136,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 48,
+      "hero": "Lapu-Lapu",
+      "packages": 48,
+      "review": 1,
+      "verified": 0
+    },
+    {
+      "base_slots": 13,
+      "cached": 142,
+      "hero": "Layla",
+      "packages": 142,
+      "review": 32,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 82,
+      "hero": "Leomord",
+      "packages": 82,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 13,
+      "cached": 137,
+      "hero": "Lesley",
+      "packages": 137,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 63,
+      "hero": "Ling",
+      "packages": 63,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 9,
+      "cached": 58,
+      "hero": "Lolita",
+      "packages": 58,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 3,
+      "cached": 4,
+      "hero": "Lukas",
+      "packages": 4,
+      "review": 2,
+      "verified": 0
+    },
+    {
+      "base_slots": 11,
+      "cached": 120,
+      "hero": "Lunox",
+      "packages": 120,
+      "review": 9,
+      "verified": 0
+    },
+    {
+      "base_slots": 8,
+      "cached": 17,
+      "hero": "Luo Yi",
+      "packages": 17,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 8,
+      "cached": 75,
+      "hero": "Lylia",
+      "packages": 75,
+      "review": 9,
+      "verified": 0
+    },
+    {
+      "base_slots": 1,
+      "cached": 1,
+      "hero": "Marcel",
+      "packages": 1,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 95,
+      "hero": "Martis",
+      "packages": 95,
+      "review": 2,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 36,
+      "hero": "Masha",
+      "packages": 36,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 6,
+      "cached": 24,
+      "hero": "Mathilda",
+      "packages": 24,
+      "review": 1,
+      "verified": 0
+    },
+    {
+      "base_slots": 6,
+      "cached": 35,
+      "hero": "Melissa",
+      "packages": 35,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 44,
+      "hero": "Minotaur",
+      "packages": 44,
+      "review": 5,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 27,
+      "hero": "Minsitthar",
+      "packages": 27,
+      "review": 25,
+      "verified": 0
+    },
+    {
+      "base_slots": 14,
+      "cached": 178,
+      "hero": "Miya",
+      "packages": 178,
+      "review": 21,
+      "verified": 0
+    },
+    {
+      "base_slots": 12,
+      "cached": 137,
+      "hero": "Moskov",
+      "packages": 137,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 91,
+      "hero": "Nana",
+      "packages": 91,
+      "review": 9,
+      "verified": 0
+    },
+    {
+      "base_slots": 8,
+      "cached": 59,
+      "hero": "Natalia",
+      "packages": 59,
+      "review": 15,
+      "verified": 0
+    },
+    {
+      "base_slots": 8,
+      "cached": 53,
+      "hero": "Natan",
+      "packages": 53,
+      "review": 7,
+      "verified": 0
+    },
+    {
+      "base_slots": 5,
+      "cached": 28,
+      "hero": "Nolan",
+      "packages": 28,
+      "review": 4,
+      "verified": 0
+    },
+    {
+      "base_slots": 5,
+      "cached": 22,
+      "hero": "Novaria",
+      "packages": 22,
+      "review": 9,
+      "verified": 0
+    },
+    {
+      "base_slots": 4,
+      "cached": 9,
+      "hero": "Obsidia",
+      "packages": 9,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 104,
+      "hero": "Odette",
+      "packages": 104,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 11,
+      "cached": 106,
+      "hero": "Paquito",
+      "packages": 106,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 12,
+      "cached": 108,
+      "hero": "Pharsa",
+      "packages": 108,
+      "review": 8,
+      "verified": 0
+    },
+    {
+      "base_slots": 2,
+      "cached": 4,
+      "hero": "Phoveus",
+      "packages": 4,
+      "review": 3,
+      "verified": 0
+    },
+    {
+      "base_slots": 6,
+      "cached": 14,
+      "hero": "Popol and Kupa",
+      "packages": 14,
+      "review": 1,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 69,
+      "hero": "Rafaela",
+      "packages": 69,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 11,
+      "cached": 93,
+      "hero": "Roger",
+      "packages": 93,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 11,
+      "cached": 110,
+      "hero": "Ruby",
+      "packages": 110,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 9,
+      "cached": 71,
+      "hero": "Saber",
+      "packages": 71,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 11,
+      "cached": 92,
+      "hero": "Selena",
+      "packages": 92,
+      "review": 1,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 90,
+      "hero": "Silvanna",
+      "packages": 90,
+      "review": 1,
+      "verified": 0
+    },
+    {
+      "base_slots": 1,
+      "cached": 1,
+      "hero": "Sora",
+      "packages": 1,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 98,
+      "hero": "Sun",
+      "packages": 98,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 3,
+      "cached": 7,
+      "hero": "Suyou",
+      "packages": 7,
+      "review": 2,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 37,
+      "hero": "Terizla",
+      "packages": 37,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 48,
+      "hero": "Thamuz",
+      "packages": 48,
+      "review": 12,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 63,
+      "hero": "Tigreal",
+      "packages": 63,
+      "review": 36,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 39,
+      "hero": "Uranus",
+      "packages": 39,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 9,
+      "cached": 71,
+      "hero": "Vale",
+      "packages": 71,
+      "review": 8,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 36,
+      "hero": "Valentina",
+      "packages": 36,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 12,
+      "cached": 116,
+      "hero": "Valir",
+      "packages": 116,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 8,
+      "cached": 54,
+      "hero": "Vexana",
+      "packages": 54,
+      "review": 7,
+      "verified": 0
+    },
+    {
+      "base_slots": 10,
+      "cached": 68,
+      "hero": "Wanwan",
+      "packages": 68,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 1,
+      "cached": 8,
+      "hero": "X.Borg",
+      "packages": 8,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 6,
+      "cached": 27,
+      "hero": "Xavier",
+      "packages": 27,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 9,
+      "cached": 58,
+      "hero": "Yi Sun-shin",
+      "packages": 58,
+      "review": 6,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 26,
+      "hero": "Yin",
+      "packages": 26,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 40,
+      "hero": "Yu Zhong",
+      "packages": 40,
+      "review": 1,
+      "verified": 0
+    },
+    {
+      "base_slots": 4,
+      "cached": 12,
+      "hero": "Yve",
+      "packages": 12,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 3,
+      "cached": 4,
+      "hero": "Zetian",
+      "packages": 4,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 7,
+      "cached": 52,
+      "hero": "Zhask",
+      "packages": 52,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 4,
+      "cached": 13,
+      "hero": "Zhuxin",
+      "packages": 13,
+      "review": 0,
+      "verified": 0
+    },
+    {
+      "base_slots": 13,
+      "cached": 136,
+      "hero": "Zilong",
+      "packages": 136,
+      "review": 9,
+      "verified": 0
+    }
+  ],
+  "mirror_build": {
+    "client_code": "251609",
+    "engineBuildVer": "2c04f5dce7b99f1ce4275fd7c1a2c9488b0b400f",
+    "main_assets": "2300239",
+    "realversion": "2.2.32.1252.1"
+  }
+}
