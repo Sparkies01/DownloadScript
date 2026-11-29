@@ -1,0 +1,671 @@
+{
+  "format": "nix-recovery-manifest-v1",
+  "revision": "088f484eee8998d7710d12f53f9b97ae297f5bf0",
+  "heroes": {
+    "Aamon": {
+      "id": 109,
+      "size": 2491120,
+      "sha256": "4535e8aaf7213337f2bb7f2dbd2ef0c824738b021e47eaf0965396035c09c555"
+    },
+    "Akai": {
+      "id": 9,
+      "size": 3090461,
+      "sha256": "8deec7675fb779726511a772799cae2e329331661fc7137ec7320a2c156c9f79"
+    },
+    "Aldous": {
+      "id": 64,
+      "size": 5438658,
+      "sha256": "c5e37ab646d12bc8786e1e553fb4e0500959ae1e7e50231f991b4182c080f715"
+    },
+    "Alice": {
+      "id": 4,
+      "size": 1898404,
+      "sha256": "4b8aab4b298ffa00ac5363de9197acfb07cbc7b993000a80e04b78db25abd74a"
+    },
+    "Alpha": {
+      "id": 28,
+      "size": 11238486,
+      "sha256": "f7445cdb85e96f9aee1f59d163843ab8f8891d3160af8ca47374e1439237cea3"
+    },
+    "Alucard": {
+      "id": 7,
+      "size": 4212899,
+      "sha256": "8c79a2ef3e6ab8ead8dec43e616ffb8888e25fd0e73ab583fb61eeda86b665d7"
+    },
+    "Angela": {
+      "id": 55,
+      "size": 7278788,
+      "sha256": "56e2f894733e47ab444b652f67936d804f313b259c9af0259c4c521ef58ea7ea"
+    },
+    "Argus": {
+      "id": 45,
+      "size": 2746613,
+      "sha256": "712c62da277dd2db166e137a2b697f183b6ec078c78306b90e8e4c8c176dc7b8"
+    },
+    "Arlott": {
+      "id": 120,
+      "size": 468819,
+      "sha256": "75821b297eedf9c467eecaff20d307ef5685b23fd5480072491c16c650a66e21"
+    },
+    "Atlas": {
+      "id": 93,
+      "size": 2562405,
+      "sha256": "1d288a3484624e1d3eaf5edc31a17d11871da67cd2fc6dc3027f434c1002398e"
+    },
+    "Aulus": {
+      "id": 108,
+      "size": 953560,
+      "sha256": "8485d104f5f942e725ce5fbf09e22b18024a039695159f9f49d4dac1424d6655"
+    },
+    "Aurora": {
+      "id": 36,
+      "size": 2515272,
+      "sha256": "96b22777ec1179ccb0e62281b0569bd83451a53e35250fa6b0037b2e346599f0"
+    },
+    "Badang": {
+      "id": 77,
+      "size": 3000916,
+      "sha256": "307b4a70036ba81a646a6a5094107b8448b1599dfa4adec03a949c6dec76f775"
+    },
+    "Balmond": {
+      "id": 2,
+      "size": 1384914,
+      "sha256": "75d07796688450af1bb765456dce8a4eb5ce57aa9c4575d0c4e5d6b78ede199d"
+    },
+    "Bane": {
+      "id": 11,
+      "size": 2369798,
+      "sha256": "27c23ad5478dce439238f0cc6ab9eb91d016f77826f0049decf03bfc5b51fe3d"
+    },
+    "Barats": {
+      "id": 99,
+      "size": 2085000,
+      "sha256": "c366fb75d87571d627ccbdbe4e74412dc1f8c61d7b07ce2c179e246b0834a876"
+    },
+    "Baxia": {
+      "id": 87,
+      "size": 5934125,
+      "sha256": "e66547125b73174437e311e960cc2c1203a22ff7b21f23d5728d0d326d620483"
+    },
+    "Beatrix": {
+      "id": 105,
+      "size": 5120426,
+      "sha256": "1b03fbf357ff1654cf583259fec2cfd266611ee37c0e5d848bba3fd88d018a1e"
+    },
+    "Belerick": {
+      "id": 70,
+      "size": 1344841,
+      "sha256": "e14c07410d8bc1d739e00a6dcde77c2fac6bd4d680052d11ed908bb5d4f2b119"
+    },
+    "Benedetta": {
+      "id": 97,
+      "size": 3519220,
+      "sha256": "bf3d8604f978ff81eff404d1ad33aecbb2ad746cfd760888d8c9fc27d330f09e"
+    },
+    "Brody": {
+      "id": 100,
+      "size": 2002692,
+      "sha256": "c3783bf5d53254bd7f26a1070cb0aff260b536c8ab1f42b34e31a541798295cc"
+    },
+    "Bruno": {
+      "id": 12,
+      "size": 4997587,
+      "sha256": "24d4370bf68be43ea98656a762c17ca630405019a2436856405e29d57f65af73"
+    },
+    "Carmilla": {
+      "id": 92,
+      "size": 766772,
+      "sha256": "0cc71bdc32bbe56a3171fef9a5553a0f9413793ffd9990ec9f86c0436ad71a31"
+    },
+    "Cecilion": {
+      "id": 91,
+      "size": 2061422,
+      "sha256": "e5885330d1a3a77d8328f65b580b65e1e03d8844976f24cf10866168e0dab9a7"
+    },
+    "Chang-e": {
+      "id": 61,
+      "size": 2829298,
+      "sha256": "ad856a680105a486414122f6cbeedb04ea2f8f1051d21180aa45eab99ce401e4"
+    },
+    "Chip": {
+      "id": 124,
+      "size": 762400,
+      "sha256": "41f886cf9a68529a69dd898cd3a57908d2a7c5ebf098a81323dbac0e58882363"
+    },
+    "Chou": {
+      "id": 26,
+      "size": 8184485,
+      "sha256": "36c6389f105cdc54e01d107474122563576f473d157e7abff7b154823dd84d2f"
+    },
+    "Cici": {
+      "id": 123,
+      "size": 681398,
+      "sha256": "0825c075c28dfcfd23fb40ece83f4a0054b5ee06e81eafb2ccf3e60a78e4943a"
+    },
+    "Claude": {
+      "id": 65,
+      "size": 7079959,
+      "sha256": "87f97fba592e75b86c480813f059a3703c1a411eb387a48707f2c7dbbd6a8a39"
+    },
+    "Clint": {
+      "id": 13,
+      "size": 6071555,
+      "sha256": "ece18ae47200f519a6aa2a8112efc191a604fca36b9e8b870c7ac883d4e213b4"
+    },
+    "Cyclops": {
+      "id": 33,
+      "size": 4646654,
+      "sha256": "68baca9b35db05a2ede9d5a645a7aada16d0b7d322bb8360e10d859422a0ec7c"
+    },
+    "Diggie": {
+      "id": 48,
+      "size": 1134483,
+      "sha256": "50f2fc60cf48b30ee25152bbed354dbb1c9ca651c0495e95d00cb58a76071074"
+    },
+    "Dyrroth": {
+      "id": 85,
+      "size": 3184639,
+      "sha256": "34b420117588aff0022c0793f9ea8d5b58f93d0956f520a1cf23587069aceb2b"
+    },
+    "Edith": {
+      "id": 111,
+      "size": 1878932,
+      "sha256": "b7512618246e1d1a5917b1487d64a397b000ade9ec04a5e56f89dc1bd4cc58fc"
+    },
+    "Esmeralda": {
+      "id": 81,
+      "size": 3493163,
+      "sha256": "ba40f5b995fe151b06b6c8a7a27de8661fa0ea1f10f5d755bc158aa86c712244"
+    },
+    "Estes": {
+      "id": 34,
+      "size": 4020064,
+      "sha256": "a38d20348093fd29d303169a5ff41b0c296fb856bc28028507921a04009a94d8"
+    },
+    "Eudora": {
+      "id": 15,
+      "size": 3442528,
+      "sha256": "e82d5cf3d49927813b1a050fe45d6f686944eb0c5bbd59ef9d6b42e8dabe8b6d"
+    },
+    "Fanny": {
+      "id": 17,
+      "size": 6406808,
+      "sha256": "0d28dd4f2057924f138ec8cd2b45a5a955197d4ed68913b3eedc19d82469ba21"
+    },
+    "Faramis": {
+      "id": 76,
+      "size": 1810518,
+      "sha256": "ff876e929a3adf9601a06afafa0992422af89c166a65016232c0ac36deab4b11"
+    },
+    "Floryn": {
+      "id": 112,
+      "size": 2127642,
+      "sha256": "dde2d6e61f7e8972586a20e89340ade6259b77d56889e049f341ee7f276b4ce3"
+    },
+    "Franco": {
+      "id": 10,
+      "size": 3878867,
+      "sha256": "430d63ad59d05a58f2c27b4e68e35039f8783fe398b80ba6bae52fb2f8cb059a"
+    },
+    "Fredrinn": {
+      "id": 117,
+      "size": 2160420,
+      "sha256": "a20ba99637fc08cc9b6eedbac6f1ec9bcb95e5046042fe1b4864c005d4736e5f"
+    },
+    "Freya": {
+      "id": 22,
+      "size": 9019419,
+      "sha256": "e6e5668cf2048ea475a6879431609ff0db6d4a55746ec9756e404b4e5c1e3562"
+    },
+    "Gatotkaca": {
+      "id": 41,
+      "size": 1812317,
+      "sha256": "6e2e0936da5ae7e6806bd12d45ebf604eeb87c08a317415f0e367b79d8125153"
+    },
+    "Gloo": {
+      "id": 104,
+      "size": 1118747,
+      "sha256": "e792e46e6c6de0f4fdef1a63dcc70be82c17312eb94349ee46e286b78dc16732"
+    },
+    "Gord": {
+      "id": 23,
+      "size": 9926852,
+      "sha256": "825df70c9b32fd7503db474ee24d5b8c022351c83bd13d716835e6bd6576b3e6"
+    },
+    "Granger": {
+      "id": 79,
+      "size": 7316672,
+      "sha256": "c78d28db638d2b81c227a36007c8d41412817ab15988594987e1df7ae2933839"
+    },
+    "Grock": {
+      "id": 44,
+      "size": 3294306,
+      "sha256": "2fa35ee9188f5fe9407ec1800a355e598f9b102f76210b017a78c13511d560cf"
+    },
+    "Guinevere": {
+      "id": 80,
+      "size": 9039589,
+      "sha256": "3052a6cb8d761b5437f6817773b3e126478fbfae8f397d3d17a15829961276c0"
+    },
+    "Gusion": {
+      "id": 56,
+      "size": 8409070,
+      "sha256": "90444bd8c7965831d50ed9462a8cabbb328ad2bbf36ff67bc2a1257010f564ec"
+    },
+    "Hanabi": {
+      "id": 60,
+      "size": 11579538,
+      "sha256": "0cd908d2066bdd57fb38a681a97ae267e71c455e6960d0c2cfd0438d21035c26"
+    },
+    "Hanzo": {
+      "id": 69,
+      "size": 2277685,
+      "sha256": "2bc57ca87e904e31ed06e57ba2f428f7c0d87c6402f5f74fbd060fb4ccfd51e4"
+    },
+    "Harith": {
+      "id": 73,
+      "size": 3553184,
+      "sha256": "579130d1456309eb9c9b91b64733790f40a9b0926e45d3c389544a4d12243011"
+    },
+    "Harley": {
+      "id": 42,
+      "size": 4431102,
+      "sha256": "425c1717365dcdb6d9f97e6ee2d0adc3d234d0dba19e885133fb12930c714cab"
+    },
+    "Hayabusa": {
+      "id": 21,
+      "size": 19429861,
+      "sha256": "d61d52024bf0d3d147f1164484e523e0108bbc6a20fce3a8de1936574a89cb86"
+    },
+    "Helcurt": {
+      "id": 51,
+      "size": 2373825,
+      "sha256": "7bb89a7460e6a03fecacf1580fe2bcd2927fe60138310d1edaf674c9060f89e2"
+    },
+    "Hiara": {
+      "id": 133,
+      "size": 922,
+      "sha256": "62bf86084ce00752a76e9466c4e6ab030c30b4fede4926fd1fbbaa7f32fbf536"
+    },
+    "Hilda": {
+      "id": 35,
+      "size": 1808982,
+      "sha256": "ddb12c75eac93c590cd9f5087529c7d5981fa199934b5eee4b538b585a735b57"
+    },
+    "Hylos": {
+      "id": 49,
+      "size": 904294,
+      "sha256": "92395ba7296aee5d913e41b3de7547bdb202369c94e384b0e565b67a75c9e3f8"
+    },
+    "Irithel": {
+      "id": 43,
+      "size": 3745601,
+      "sha256": "d8978f8f9eb8360dbb7271812cf1d5254c7132df46cf4611e731caaaaae00d56"
+    },
+    "Ixia": {
+      "id": 121,
+      "size": 1362684,
+      "sha256": "4fe1635823c46d03811dec81b47c752d2853deb96c8a5a57e19457103112c2d6"
+    },
+    "Jawhead": {
+      "id": 54,
+      "size": 4848036,
+      "sha256": "654b32a867107f44c5b89d846c06eb3b7bf801d30c13f254c3141d5222d2869e"
+    },
+    "Johnson": {
+      "id": 32,
+      "size": 7100454,
+      "sha256": "f549a6eb47b1d42ed67539c8c84b89c6c0013b2dd5331d9a363e5c85dc7d088e"
+    },
+    "Joy": {
+      "id": 118,
+      "size": 1830939,
+      "sha256": "e842537e8a513878e5c2c4091f1f2fbc6a582149f7a01f2c5199c65bad2f6a6d"
+    },
+    "Julian": {
+      "id": 116,
+      "size": 1848887,
+      "sha256": "120e19a16d19bfe869ec0a767958216040b08b6de5a84cbc4465e6e0e96fbf8f"
+    },
+    "Kadita": {
+      "id": 75,
+      "size": 2035234,
+      "sha256": "25232f78cc224ac02a68934bd7a0bec3e41ac9335251bba3165edc66899c9ec1"
+    },
+    "Kagura": {
+      "id": 25,
+      "size": 7518105,
+      "sha256": "56671f22238b725f479ea36a3eb3552bef0c7f3b66d0beade86687543eb9b4b4"
+    },
+    "Kaja": {
+      "id": 62,
+      "size": 2719844,
+      "sha256": "0ccf7ee7b3ac2c14ca98bda69acd9359db03d0a72e20c2fc7c39f8ede9ff1473"
+    },
+    "Kalea": {
+      "id": 128,
+      "size": 578951,
+      "sha256": "ad657348f23ec98dacd7c4874e832610a3fc004dcc501af5ec74b096c2ba4edb"
+    },
+    "Karina": {
+      "id": 8,
+      "size": 4159879,
+      "sha256": "e41cce9ee5170b6647819b7b154595f6ad32c61931de6792ee05fa7782693b8c"
+    },
+    "Karrie": {
+      "id": 40,
+      "size": 6410117,
+      "sha256": "e8b0939f668b67eb9aa77111312d938997dce91759c8a19814f764d408f82af1"
+    },
+    "Khaleed": {
+      "id": 98,
+      "size": 659147,
+      "sha256": "0a2cb08c2b734675b1dd6381865e8dac7325c5365d50d7548681bb2b2edefd28"
+    },
+    "Khufra": {
+      "id": 78,
+      "size": 1938241,
+      "sha256": "2aa63fcaf284a323fa99f55187752ba69eb2ebcecb3157004421e81441aeebb1"
+    },
+    "Kimmy": {
+      "id": 71,
+      "size": 2503706,
+      "sha256": "f5bf30026b75bbdddc684df9101b0c7513f0acc8429de462e2a41b6f2284af5b"
+    },
+    "Lancelot": {
+      "id": 47,
+      "size": 5582631,
+      "sha256": "6ca6f584a1c246facdec80d4b846ae70a3db205d73a99a7de9dadf93e0e57138"
+    },
+    "Lapu-Lapu": {
+      "id": 37,
+      "size": 3018247,
+      "sha256": "8949a0dfd17bddee3d8ca31f787391cab03506f79cd0b42bc00a79c7ee9cb810"
+    },
+    "Layla": {
+      "id": 18,
+      "size": 7124620,
+      "sha256": "7c19c08d989c6ae05b6d1771ea728f1a629e3924906e9fa74602574e83553041"
+    },
+    "Leomord": {
+      "id": 67,
+      "size": 4983066,
+      "sha256": "1ed7f411c7d3eb118e8fe36150554a3b634fec1f6358b69dfd8362dbb30e9cb0"
+    },
+    "Lesley": {
+      "id": 53,
+      "size": 9989829,
+      "sha256": "3eb5fd7a35f27975415c6dde6eeda09afe15bd1bc533721d7f38b28457417628"
+    },
+    "Ling": {
+      "id": 84,
+      "size": 3433782,
+      "sha256": "184a0f8fbba20437b7b15f0d6dd29df9e5aaa0b02a807447367c588c3969583a"
+    },
+    "Lolita": {
+      "id": 20,
+      "size": 3126074,
+      "sha256": "4ec1553cac8fe49a61ccfc4f7f3e2586f9991aafc06314481d457ea76f0bff2b"
+    },
+    "Lukas": {
+      "id": 127,
+      "size": 541665,
+      "sha256": "e234029d71d095f7be432b2f1be30a5c3540eddff107b525cfa4669f757e9c79"
+    },
+    "Lunox": {
+      "id": 68,
+      "size": 7296530,
+      "sha256": "ab844274c4500598568a94716fd766410df25c6bf07d91e4f81c7e7148e76e89"
+    },
+    "Luo-Yi": {
+      "id": 96,
+      "size": 1095222,
+      "sha256": "c2c38b4cc3cd51cf5275b2a7b70183ae79c94e5c08822564930bea5df5d9a628"
+    },
+    "Lylia": {
+      "id": 86,
+      "size": 3980773,
+      "sha256": "902b00b58884f52c60962d14420e5d131fe4d7c3e2b3a4839398d473c5fd9327"
+    },
+    "Marcel": {
+      "id": 132,
+      "size": 13718,
+      "sha256": "39174ecaa751dab4627016a0903691b4f4388e58b7d5715212e6569fa8f950dd"
+    },
+    "Martis": {
+      "id": 58,
+      "size": 3539568,
+      "sha256": "162f0927cdec0cadbcc56a8bede44193cf2050438f975ae79d797a59dc780a9a"
+    },
+    "Masha": {
+      "id": 88,
+      "size": 2534973,
+      "sha256": "6a819f947567f4b65d3aaa74636ab27b2da6838897bebed8c8c369e3e9d390a7"
+    },
+    "Mathilda": {
+      "id": 102,
+      "size": 1587257,
+      "sha256": "0f3bf0dfb7bbf21e442d1c357c93949b039850fbdc375381ce61aaa6a1b085b9"
+    },
+    "Melissa": {
+      "id": 114,
+      "size": 2693521,
+      "sha256": "64e6f5c544aed66471c1c7dbd1b9234e0192bc6a8d9fd4243e4dd7842fbb259c"
+    },
+    "Minotaur": {
+      "id": 19,
+      "size": 1770016,
+      "sha256": "d0aec4525fc55ab3f5d99ac152028600b2422f84cb5d26b0ea3953cd129d2a9f"
+    },
+    "Minsitthar": {
+      "id": 74,
+      "size": 3134696,
+      "sha256": "db1c6f804b83caeeba5498c7fb49d2f2e098d522286757505a5d5d58f256521b"
+    },
+    "Miya": {
+      "id": 1,
+      "size": 8159972,
+      "sha256": "1723b3d627dea60f8f1a879653e864d8b08450ef681b9f487e0d7d929be699df"
+    },
+    "Moskov": {
+      "id": 31,
+      "size": 10764629,
+      "sha256": "7dae48ff93d3b8fc25f933e2db6dfecf014beb21384aa2f50ec13aebe25580a1"
+    },
+    "Nana": {
+      "id": 5,
+      "size": 3860645,
+      "sha256": "e600f274b1efa0b2fcc961666a0d8c00f2fe1c76ac740ef20ec79f1e07f36f14"
+    },
+    "Natalia": {
+      "id": 24,
+      "size": 3052923,
+      "sha256": "0d646bd73fc7f9d03761ade6035c4cf1b3258841ca3ea933d4f01d78447093ab"
+    },
+    "Natan": {
+      "id": 107,
+      "size": 3557725,
+      "sha256": "c697833a9a1d63da293113216a0c7c8ba6fdbe3735affb8e013bf5a3f5117d84"
+    },
+    "Nolan": {
+      "id": 122,
+      "size": 1100788,
+      "sha256": "4d006135c83c2b322b8c2fc69da0a11af40bf72c0092595098908ac0290a4da3"
+    },
+    "Novaria": {
+      "id": 119,
+      "size": 1303959,
+      "sha256": "e460ce2fbe9bf9a51946f933b44ce0dee1909af8818b8bdf9410df85aef13bcc"
+    },
+    "Obsidia": {
+      "id": 130,
+      "size": 738942,
+      "sha256": "aed251b7b8d21f02804bd4df1fe51a9f9752efc964e4eeda99410a69e2298a4e"
+    },
+    "Odette": {
+      "id": 46,
+      "size": 4502101,
+      "sha256": "1b283e72e597c36ddd67b59ec8bb4cb02bee111f96e871aaa52b7d4f5259e41c"
+    },
+    "Paquito": {
+      "id": 103,
+      "size": 5833556,
+      "sha256": "c99bb7e85ff3f36eadb2ec6598e788cd3a127940b5a617be432bf6b2564830cc"
+    },
+    "Pharsa": {
+      "id": 52,
+      "size": 8869039,
+      "sha256": "64dbd1a9b8e44c80110080b025e98d91080a36a48d74c0d0a192e04c724a10f1"
+    },
+    "Phoveus": {
+      "id": 106,
+      "size": 254530,
+      "sha256": "39c09e8987ae0878931f7c26c8eb8da3a7f9254043d8357ad0114c3de2e8478d"
+    },
+    "Popol-and-Kupa": {
+      "id": 94,
+      "size": 791844,
+      "sha256": "10aedca5d0cc8c6b0f20b9daa28d6dac45ee69e799635fa6deb4bccd6d4598f0"
+    },
+    "Rafaela": {
+      "id": 14,
+      "size": 7154959,
+      "sha256": "717aa1e7adf6a7ff3f0f3442abf5d3cf3fc4419c5d1d8d595b04f41d99c3ef04"
+    },
+    "Roger": {
+      "id": 39,
+      "size": 5037481,
+      "sha256": "3cdcab394c6febaee5623adbfce5c3cb9df6d599df9c42001ef3f50acb0a79f8"
+    },
+    "Ruby": {
+      "id": 29,
+      "size": 2983370,
+      "sha256": "65c781bf65e9301041d6ab55274b8e446da4dd5a89e37825337d263a50921ca7"
+    },
+    "Saber": {
+      "id": 3,
+      "size": 3522737,
+      "sha256": "4e46af4b7493c44d152bcf75eb8fc4da0da2d919a42e14017b8653653861ca0d"
+    },
+    "Selena": {
+      "id": 63,
+      "size": 5111339,
+      "sha256": "8d3695f3296f083c6f2b0d76a9c030006eee08ae5a4304f6bcc1edb6a8231371"
+    },
+    "Silvanna": {
+      "id": 90,
+      "size": 6365606,
+      "sha256": "d9ecc2b51ea9cb84661d2a618d8369d72050ebe5da126ad254264780d2785978"
+    },
+    "Sora": {
+      "id": 131,
+      "size": 16094,
+      "sha256": "389b111758532bdb248bacb1cdf9c6a2007ccedc8b057764039cb9ea06075742"
+    },
+    "Sun": {
+      "id": 27,
+      "size": 3835805,
+      "sha256": "c01fdf678a4da3c97526780da32a42b5158746a9834e5589505b0f100951a08c"
+    },
+    "Suyou": {
+      "id": 126,
+      "size": 713508,
+      "sha256": "3c31b172bcfcac926c79a420c2e7003dc53a4b6c878dea9f5607e54454ad524c"
+    },
+    "Terizla": {
+      "id": 82,
+      "size": 1513632,
+      "sha256": "6a1faa2be95f47a785160df2607cc0778ff434e7cd8b39968329543dde636bef"
+    },
+    "Thamuz": {
+      "id": 72,
+      "size": 2586890,
+      "sha256": "54596f7dca96642aae5804d6368ead728ce0791b4af40d14418aead3285bd37a"
+    },
+    "Tigreal": {
+      "id": 6,
+      "size": 2662310,
+      "sha256": "df5c7d18f0938c7bbd7ee006ba0c2255b262c0e7505780d6faddd4618fa9d9fe"
+    },
+    "Uranus": {
+      "id": 59,
+      "size": 1080857,
+      "sha256": "bdc3b851bbe07713aa192ad8f5e04e91920c4bce218038c517933f99b69439c9"
+    },
+    "Vale": {
+      "id": 66,
+      "size": 2724804,
+      "sha256": "40c6218e168cd8a78101085b652ffff914fbd4f5df0e57260585b8a405990f17"
+    },
+    "Valentina": {
+      "id": 110,
+      "size": 1609184,
+      "sha256": "cd77d38ef443eb448747cc2e7f6a7c6d53d521b199982479e0f35f7377ee03e1"
+    },
+    "Valir": {
+      "id": 57,
+      "size": 6681921,
+      "sha256": "649004498007b6c1830df6f088ffa16ab8b18ca35bd9cd4cd7b39a93a6d1ca9a"
+    },
+    "Vexana": {
+      "id": 38,
+      "size": 3736329,
+      "sha256": "fb9d7d58cc4b1ba6fa4d2b8dff5b4f7dd5ef257463985e9da10f87b54382c20e"
+    },
+    "Wanwan": {
+      "id": 89,
+      "size": 3271070,
+      "sha256": "59224108399c259c33e938e0da112f67d4355fba11e0ff491f387f9eadbd827a"
+    },
+    "X.Borg": {
+      "id": 83,
+      "size": 386884,
+      "sha256": "b0126c61db4cee519518aeed97c9ff62841d2cb226d3dfbf41eec61ea3b1e5fc"
+    },
+    "Xavier": {
+      "id": 115,
+      "size": 1759333,
+      "sha256": "5a4d6a55df0ee418efb6091a12936ab259bbaddd4332d2f48e104140a46a9375"
+    },
+    "Yi-Sun-shin": {
+      "id": 30,
+      "size": 3236304,
+      "sha256": "abf69da05591ffda43e17e893285aa8c7fbfcbd5b6aeeda557026214467df341"
+    },
+    "Yin": {
+      "id": 113,
+      "size": 7949435,
+      "sha256": "db8444aa87fb514d79f7f8bd3f21ffda532a5ea072e74e1ef362032a275c7a8c"
+    },
+    "Yu-Zhong": {
+      "id": 95,
+      "size": 2047022,
+      "sha256": "1087b9d122eb17dc9cc31c25dbebcbfad7f01703604763f7ce5f600de41bae0f"
+    },
+    "Yve": {
+      "id": 101,
+      "size": 549291,
+      "sha256": "0511f414db5d86ed5585ded786e10d983eaeebc18e7d686a07ef887fda48fa74"
+    },
+    "Zetian": {
+      "id": 129,
+      "size": 1403693,
+      "sha256": "61981ae45ccdea50fd2cd7e9ab73935585ad5b6add9cbfe7ffff3a012b4cc0fa"
+    },
+    "Zhask": {
+      "id": 50,
+      "size": 3554196,
+      "sha256": "d34925513a62d6df4902d52fd058245449c5645adb6ed063da91d9083299f8e1"
+    },
+    "Zhuxin": {
+      "id": 125,
+      "size": 447037,
+      "sha256": "70f8e26b9758a53f13bd806a637bd4adf03c727e8bff0db146acec6c1ab004a8"
+    },
+    "Zilong": {
+      "id": 16,
+      "size": 4093060,
+      "sha256": "f498ab057275ae400577efa759f22e0d18d85c7b9961191b3b2ea2c1997b564c"
+    }
+  }
+}
