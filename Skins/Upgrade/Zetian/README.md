@@ -13,3 +13,4 @@ Validated upgrade-skin packages. All downloads are published in the
 | Sunset Luminance Empress of the Sands | [Zetian-Sunset-Luminance-Empress-of-the-Sands.zip](https://github.com/Sparkies01/DownloadScript/releases/download/upgrade-zetian/Zetian-Sunset-Luminance-Empress-of-the-Sands.zip) |
 | Timeless Jade Empress of the Sands | [Zetian-Timeless-Jade-Empress-of-the-Sands.zip](https://github.com/Sparkies01/DownloadScript/releases/download/upgrade-zetian/Zetian-Timeless-Jade-Empress-of-the-Sands.zip) |
 | Heavenly Splendor → Timeless Jade | [Zetian-Heavenly-Splendor-Timeless-Jade.zip](https://github.com/Sparkies01/DownloadScript/releases/download/upgrade-zetian/Zetian-Heavenly-Splendor-Timeless-Jade.zip) |
+| Sunset Luminance → Timeless Jade | [Zetian-Sunset-Luminance-Timeless-Jade.zip](https://github.com/Sparkies01/DownloadScript/releases/download/upgrade-zetian/Zetian-Sunset-Luminance-Timeless-Jade.zip) |
