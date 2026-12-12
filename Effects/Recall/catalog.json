@@ -1,0 +1,2602 @@
+{
+  "source": "Global 2.2.38.1258.1",
+  "source_document_sha256": "c14dc5fbf987699205f6d680feeb16a68884c4a9fa88a8f8094b3cfed6c3c938",
+  "nix_catalog_version": "2026.09.13.094048",
+  "nix_catalog_names": {
+    "40mall": [
+      {
+        "id": 301254,
+        "status": "full",
+        "file": "Full/301254 - Crab Bless Recall Effect.zip"
+      }
+    ],
+    "515 Shuttle": [
+      {
+        "id": 99832,
+        "status": "full",
+        "file": "Full/99832 - 515! Shuttle!.zip"
+      }
+    ],
+    "5th Anniversary": [
+      {
+        "id": 99800,
+        "status": "full",
+        "file": "Full/99800 - The 5th Anniversary Is Here!.zip"
+      }
+    ],
+    "AP Bren MPL": [
+      {
+        "id": 301158,
+        "status": "full",
+        "file": "Full/301158 - APBR Recall Effect.zip"
+      }
+    ],
+    "AURA MPL": [
+      {
+        "id": 301153,
+        "status": "full",
+        "file": "Full/301153 - TLID Recall Effect.zip"
+      }
+    ],
+    "Aspirants": [
+      {
+        "id": 99825,
+        "status": "full",
+        "file": "Full/99825 - Return of Hope.zip"
+      }
+    ],
+    "Aspirants 2024": [
+      {
+        "id": 301101,
+        "status": "full",
+        "file": "Full/301101 - Rhythmic Echo Recall Effect.zip"
+      }
+    ],
+    "Aspirants Return of Hope": [
+      {
+        "id": 301099,
+        "status": "full",
+        "file": "Full/301099 - SPARKLE Recall Effect.zip"
+      }
+    ],
+    "Aspirants Unite": [
+      {
+        "id": 301087,
+        "status": "full",
+        "file": "Full/301087 - Shadow Wisdom Recall Effect.zip"
+      }
+    ],
+    "Atomic Pop": [
+      {
+        "id": 301015,
+        "status": "full",
+        "file": "Full/301015 - Atomic Pop Recall Effect.zip"
+      }
+    ],
+    "Aurora Gaming": [
+      {
+        "id": 301156,
+        "status": "full",
+        "file": "Full/301156 - RORA Recall Effect.zip"
+      }
+    ],
+    "Blacklist International": [
+      {
+        "id": 99842,
+        "status": "full",
+        "file": "Full/99842 - M3 Champion Recall Effect.zip"
+      }
+    ],
+    "Blazing West": [
+      {
+        "id": 99768,
+        "status": "full",
+        "file": "Full/99768 - Blazing West Recall Effect.zip"
+      }
+    ],
+    "Bren Esports": [
+      {
+        "id": 99793,
+        "status": "full",
+        "file": "Full/99793 - M2 Champion Recall Effect.zip"
+      }
+    ],
+    "Christmas": [
+      {
+        "id": 99718,
+        "status": "full",
+        "file": "Full/99718 - Christmas.zip"
+      }
+    ],
+    "Classic": [
+      {
+        "id": 99702,
+        "status": "full",
+        "file": "Full/99702 - Classic.zip"
+      }
+    ],
+    "DEWA United": [
+      {
+        "id": 301148,
+        "status": "full",
+        "file": "Full/301148 - DEWA Recall Effect.zip"
+      }
+    ],
+    "Dragon Mark": [
+      {
+        "id": 99756,
+        "status": "full",
+        "file": "Full/99756 - Dragon Mark.zip"
+      }
+    ],
+    "ECHO": [
+      {
+        "id": 301061,
+        "status": "full",
+        "file": "Full/301061 - M4 Champion Recall Effect.zip"
+      }
+    ],
+    "EVOS Glory Classic": [
+      {
+        "id": 99754,
+        "status": "full",
+        "file": "Full/99754 - M1 Champion Recall Effect.zip"
+      }
+    ],
+    "EVOS MPL": [
+      {
+        "id": 301149,
+        "status": "full",
+        "file": "Full/301149 - EVOS Recall Effect.zip"
+      }
+    ],
+    "Falcons MPL": [
+      {
+        "id": 301265,
+        "status": "full",
+        "file": "Full/301265 - FLCN Recall Effect.zip"
+      }
+    ],
+    "Fire Crown": [
+      {
+        "id": 99736,
+        "status": "full",
+        "file": "Full/99736 - Fire Crown.zip"
+      }
+    ],
+    "Fnatic ONIC PH M6": [
+      {
+        "id": 301219,
+        "status": "full",
+        "file": "Full/301219 - ONIC PH Recall Effect.zip"
+      }
+    ],
+    "Geek Fam ID": [
+      {
+        "id": 301159,
+        "status": "full",
+        "file": "Full/301159 - GEEK Recall Effect.zip"
+      }
+    ],
+    "Halloween": [
+      {
+        "id": 99716,
+        "status": "full",
+        "file": "Full/99716 - Halloween.zip"
+      }
+    ],
+    "Homebound Lily": [
+      {
+        "id": 301080,
+        "status": "full",
+        "file": "Full/301080 - Ethereal Butterfly Recall Effect.zip"
+      }
+    ],
+    "Light & Dark": [
+      {
+        "id": 99714,
+        "status": "full",
+        "file": "Full/99714 - Light & Dark.zip"
+      }
+    ],
+    "Lightborn Soul": [
+      {
+        "id": 99743,
+        "status": "full",
+        "file": "Full/99743 - Lightborn’s Soul.zip"
+      }
+    ],
+    "M3 Glorious Return": [
+      {
+        "id": 99813,
+        "status": "full",
+        "file": "Full/99813 - M3 Glorious Return.zip"
+      }
+    ],
+    "M3 Savage Return": [
+      {
+        "id": 99814,
+        "status": "full",
+        "file": "Full/99814 - M3 Savage Return.zip"
+      }
+    ],
+    "M4 Champion": [
+      {
+        "id": 99867,
+        "status": "full",
+        "file": "Full/99867 - Stellar Brilliance Recall Effect.zip"
+      }
+    ],
+    "M4 Glory": [
+      {
+        "id": 99865,
+        "status": "full",
+        "file": "Full/99865 - M4 Glory Recall Effect.zip"
+      },
+      {
+        "id": 302100,
+        "status": "full",
+        "file": "Full/302100 - Test Server_ Recall.zip"
+      }
+    ],
+    "M5 Champion": [
+      {
+        "id": 301076,
+        "status": "full",
+        "file": "Full/301076 - M5 Glory Recall Effect.zip"
+      }
+    ],
+    "M5 Glory": [
+      {
+        "id": 301143,
+        "status": "full",
+        "file": "Full/301143 - APBren Recall Effect.zip"
+      }
+    ],
+    "M5 Prime": [
+      {
+        "id": 301074,
+        "status": "full",
+        "file": "Full/301074 - Cyber Dragon Recall Effect.zip"
+      }
+    ],
+    "M6 Glory": [
+      {
+        "id": 301175,
+        "status": "full",
+        "file": "Full/301175 - M6 Glory Recall Effect.zip"
+      }
+    ],
+    "M6 Prime": [
+      {
+        "id": 301166,
+        "status": "full",
+        "file": "Full/301166 - Cosmic Blaze Recall Effect.zip"
+      }
+    ],
+    "M7 Glory": [
+      {
+        "id": 301269,
+        "status": "full",
+        "file": "Full/301269 - M7 Glory Recall Effect.zip"
+      }
+    ],
+    "M7 Prime": [
+      {
+        "id": 301268,
+        "status": "full",
+        "file": "Full/301268 - Thunder Ascendant Recall Effect.zip"
+      }
+    ],
+    "MLBB x Star Wars": [
+      {
+        "id": 99784,
+        "status": "full",
+        "file": "Full/99784 - MLBB X Star Wars Recall Effect.zip"
+      }
+    ],
+    "NAVI MPL": [
+      {
+        "id": 301266,
+        "status": "full",
+        "file": "Full/301266 - NAVI Recall Effect.zip"
+      }
+    ],
+    "NDXG 2025": [
+      {
+        "id": 301232,
+        "status": "full",
+        "file": "Full/301232 - Queller of Chaos Recall Effect.zip"
+      }
+    ],
+    "ONIC MPL": [
+      {
+        "id": 301151,
+        "status": "full",
+        "file": "Full/301151 - ONIC Recall Effect.zip"
+      }
+    ],
+    "OPPO 2025": [
+      {
+        "id": 301276,
+        "status": "full",
+        "file": "Full/301276 - OPPO Hyper Legend Recall Effect.zip"
+      }
+    ],
+    "Omega Esports": [
+      {
+        "id": 301150,
+        "status": "full",
+        "file": "Full/301150 - OMG Recall Effect.zip"
+      }
+    ],
+    "PIXIV4": [
+      {
+        "id": 301204,
+        "status": "full",
+        "file": "Full/301204 - Aspirants Conquest Recall Effect.zip"
+      }
+    ],
+    "Party King": [
+      {
+        "id": 99751,
+        "status": "full",
+        "file": "Full/99751 - Party King.zip"
+      }
+    ],
+    "ProI": [
+      {
+        "id": 301215,
+        "status": "full",
+        "file": "Full/301215 - Metro Zero Recall Effect.zip"
+      }
+    ],
+    "ProQ02": [
+      {
+        "id": 301248,
+        "status": "full",
+        "file": "Full/301248 - Soul Vessels Phase II Recall Effect.zip"
+      }
+    ],
+    "QMS3": [
+      {
+        "id": 301284,
+        "status": "full",
+        "file": "Full/301284 - The Exorcists_ Sealed Sanctum Recall Effect.zip"
+      }
+    ],
+    "RSG PH": [
+      {
+        "id": 301152,
+        "status": "full",
+        "file": "Full/301152 - RSG Recall Effect.zip"
+      }
+    ],
+    "Ramadan 2026": [
+      {
+        "id": 301251,
+        "status": "full",
+        "file": "Full/301251 - Eternal Seasons_ Spring & Fall Recall Effect.zip"
+      }
+    ],
+    "Rebellion Esports": [
+      {
+        "id": 301157,
+        "status": "full",
+        "file": "Full/301157 - RBL Recall Effect.zip"
+      }
+    ],
+    "SAM": [
+      {
+        "id": 301246,
+        "status": "full",
+        "file": "Full/301246 - MLBB × SpongeBob SquarePants Recall Effect.zip"
+      }
+    ],
+    "SG 2025": [
+      {
+        "id": 301233,
+        "status": "full",
+        "file": "Full/301233 - Abyssal Thunder.zip"
+      }
+    ],
+    "SPD": [
+      {
+        "id": 301190,
+        "status": "full",
+        "file": "Full/301190 - MLBB × NARUTO Recall Effect.zip"
+      }
+    ],
+    "Seal of Anvil Crawlers": [
+      {
+        "id": 99740,
+        "status": "full",
+        "file": "Full/99740 - Seal of Anvil Crawlers.zip"
+      }
+    ],
+    "Snow and Ice": [
+      {
+        "id": 99746,
+        "status": "full",
+        "file": "Full/99746 - Seal of Eternal Flower.zip"
+      }
+    ],
+    "Snowman": [
+      {
+        "id": 99745,
+        "status": "full",
+        "file": "Full/99745 - Snowman.zip"
+      }
+    ],
+    "Spring Festival": [
+      {
+        "id": 99720,
+        "status": "full",
+        "file": "Full/99720 - Spring Festival.zip"
+      }
+    ],
+    "Street Fighter 6": [
+      {
+        "id": 301289,
+        "status": "full",
+        "file": "Full/301289 - Battle Hub Recall Effect.zip"
+      }
+    ],
+    "Summer Gala": [
+      {
+        "id": 99726,
+        "status": "full",
+        "file": "Full/99726 - Summer Gala.zip"
+      }
+    ],
+    "Super Return": [
+      {
+        "id": 99749,
+        "status": "full",
+        "file": "Full/99749 - Super Return.zip"
+      }
+    ],
+    "TNC Pro Team": [
+      {
+        "id": 301155,
+        "status": "full",
+        "file": "Full/301155 - TNC Recall Effect.zip"
+      }
+    ],
+    "Team Liquid PH": [
+      {
+        "id": 301154,
+        "status": "full",
+        "file": "Full/301154 - TLPH Recall Effect.zip"
+      }
+    ],
+    "Team Spirit MPL": [
+      {
+        "id": 301264,
+        "status": "full",
+        "file": "Full/301264 - TWIS Recall Effect.zip"
+      }
+    ],
+    "The Oriental Fighters": [
+      {
+        "id": 99737,
+        "status": "full",
+        "file": "Full/99737 - The Oriental Fighters.zip"
+      }
+    ],
+    "The Return of the Sword": [
+      {
+        "id": 99762,
+        "status": "full",
+        "file": "Full/99762 - The Return of The Sword.zip"
+      }
+    ],
+    "Transformers": [
+      {
+        "id": 99796,
+        "status": "full",
+        "file": "Full/99796 - We are here, we are waiting.zip"
+      }
+    ],
+    "WOF": [
+      {
+        "id": 301095,
+        "status": "full",
+        "file": "Full/301095 - Attack on Titan Recall Effect.zip"
+      }
+    ],
+    "Wonder Park": [
+      {
+        "id": 99830,
+        "status": "full",
+        "file": "Full/99830 - Recall_ Wonder Park.zip"
+      }
+    ],
+    "YKS": [
+      {
+        "id": 301162,
+        "status": "full",
+        "file": "Full/301162 - HUNTER×HUNTER Recall Effect.zip"
+      }
+    ],
+    "Zhaiyue 2025": [
+      {
+        "id": 301270,
+        "status": "full",
+        "file": "Full/301270 - Golden Month 2026 Recall Effect.zip"
+      }
+    ]
+  },
+  "schema_version": 1,
+  "recalls": [
+    {
+      "id": 99702,
+      "name": "Classic",
+      "ui": [
+        "Atlas_Performance12_add/16s"
+      ],
+      "effects": [
+        "jianglin_loop",
+        "jianglin_end"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99702 - Classic.zip",
+      "sha256": "d0a4eb7d2cf5fccbced732edcb8157327608c00993436f56098305dcb32a93e8"
+    },
+    {
+      "id": 99703,
+      "name": "Worldie",
+      "ui": [
+        "Atlas_Performance14_add/01s"
+      ],
+      "effects": [
+        "huicheng_load_zuqiu_add",
+        "huicheng_end_zuqiu_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99703 - Worldie.zip",
+      "sha256": "85ad781a4632ce79800b2f965cd89da5cbfba34547b5ec4bf5ff310e24d62fb7"
+    },
+    {
+      "id": 99704,
+      "name": "Emerald Road",
+      "ui": [
+        "Atlas_Performance14_add/02s"
+      ],
+      "effects": [
+        "huicheng_load_qishilu_add",
+        "huicheng_end_qishilu_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99704 - Emerald Road.zip",
+      "sha256": "d523ea5b090c0aff72a64b6c8cd2e20ac0a65db3124f4252a75490448d1b250a"
+    },
+    {
+      "id": 99709,
+      "name": "S.A.B.E.R. Skin Exclusive",
+      "ui": [
+        "Atlas_Performance14_add/07s"
+      ],
+      "effects": [
+        "huicheng_load_saber_add",
+        "huicheng_end_saber_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99709 - S.A.B.E.R. Skin Exclusive.zip",
+      "sha256": "40ff59dfa65b4c25df4057eaa9af80079c95381878d00dd8a1a6dbaa6ebe65eb"
+    },
+    {
+      "id": 99710,
+      "name": "StarLight",
+      "ui": [
+        "Atlas_Performance14_add/08s"
+      ],
+      "effects": [
+        "jianglin_star_1_add",
+        "jianglin_star_2_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99710 - StarLight.zip",
+      "sha256": "9a160bfbca3529d50829f8b428ad8ae1cf4c1c1fd7cb118b73181b5cfe9065da"
+    },
+    {
+      "id": 99714,
+      "name": "Light & Dark",
+      "ui": [
+        "Atlas_Performance14_add/12s"
+      ],
+      "effects": [
+        "huicheng_load_lightdark_add",
+        "huicheng_end_lightdark_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99714 - Light & Dark.zip",
+      "sha256": "90cc804fa01403cfbff1bb3ae1deb0c9f61709c1cc8b051f506588ab7bff6835"
+    },
+    {
+      "id": 99716,
+      "name": "Halloween",
+      "ui": [
+        "Atlas_Performance14_add/14s"
+      ],
+      "effects": [
+        "huicheng_load_halloween_add",
+        "huicheng_end_halloween_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99716 - Halloween.zip",
+      "sha256": "bcfeea99f2087daddbaeb9c4fddab828c7bd5c1d30d089da308139aa28707a80"
+    },
+    {
+      "id": 99718,
+      "name": "Christmas",
+      "ui": [
+        "Atlas_BattleAnim_add/TPerformance02",
+        "Atlas_Performance14_add/16s"
+      ],
+      "effects": [
+        "huicheng_load_christmas_add",
+        "huicheng_end_christmas_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99718 - Christmas.zip",
+      "sha256": "d69fb9cab2bef8ad6cbffb6790efe015c56f3aa7ccb81986734b2ed888ab2afb"
+    },
+    {
+      "id": 99720,
+      "name": "Spring Festival",
+      "ui": [
+        "Atlas_BattleAnim_add/TPerformance02",
+        "Atlas_Performance14_add/18s"
+      ],
+      "effects": [
+        "huicheng_load_chunjie_add",
+        "huicheng_end_chunjie_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99720 - Spring Festival.zip",
+      "sha256": "70135e237782d9112a48836e9b1524e23d2af5f34d94d0a3505de0ea28b4a03b"
+    },
+    {
+      "id": 99722,
+      "name": "MSC Tournament",
+      "ui": [
+        "Atlas_Performance14_add/20s"
+      ],
+      "effects": [
+        "huicheng_load_msc_add",
+        "huicheng_end_msc_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99722 - MSC Tournament.zip",
+      "sha256": "e4e8f93bb1362148e2af1b710ec441b916ec6d7082eb37518a0c053c3b3c95df"
+    },
+    {
+      "id": 99723,
+      "name": "V.E.N.O.M. Skin Exclusive",
+      "ui": [
+        "Atlas_Performance14_add/21s"
+      ],
+      "effects": [
+        "townportal_start_poison_add",
+        "townportal_end_poison_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99723 - V.E.N.O.M. Skin Exclusive.zip",
+      "sha256": "483639118db3fc562ecdd57c3832c51ca6af633eb80de7b357739c9fb615b15e"
+    },
+    {
+      "id": 99725,
+      "name": "MCL Tournament",
+      "ui": [
+        "Atlas_Performance14_add/23s"
+      ],
+      "effects": [
+        "townportal_start_mcl_add",
+        "townportal_end_mcl_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99725 - MCL Tournament.zip",
+      "sha256": "afbfa3f0e7209b929c1f83462c5558adca634e1eca659ce0a9a822b5c00d3ef8"
+    },
+    {
+      "id": 99726,
+      "name": "Summer Gala",
+      "ui": [
+        "Atlas_BattleAnim_add/TPerformance02",
+        "Atlas_Performance14_add/24s"
+      ],
+      "effects": [
+        "huicheng_load_summer_add",
+        "huicheng_end_summer_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99726 - Summer Gala.zip",
+      "sha256": "867b75bd235497b9c29a76b401d92292d6fbe3830f1290f505a0c7cbce9a5623"
+    },
+    {
+      "id": 99729,
+      "name": "Sky Guardian",
+      "ui": [
+        "Atlas_Performance14_add/27s"
+      ],
+      "effects": [
+        "huicheng_load_dar_add",
+        "huicheng_end_dar_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99729 - Sky Guardian.zip",
+      "sha256": "8352f4ba78d686c23724a8c164a622f0230b797190a4c9fd478404d87b33cc4f"
+    },
+    {
+      "id": 99731,
+      "name": "The King Of Fighters",
+      "ui": [
+        "Atlas_Performance14_add/29s"
+      ],
+      "effects": [
+        "townportal_start_snk_add",
+        "townportal_end_snk_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99731 - The King Of Fighters.zip",
+      "sha256": "4bbbd5de1974c01c0e76c9bba64f16e82641606dc63997b43d3d4953f901a297"
+    },
+    {
+      "id": 99732,
+      "name": "Carp Windsocks Fluttering",
+      "ui": [
+        "Atlas_Performance14_add/30s"
+      ],
+      "effects": [
+        "huicheng_load_jpliyu_add",
+        "huicheng_end_jpliyu_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99732 - Carp Windsocks Fluttering.zip",
+      "sha256": "ed4a7a1a8878207ed0085a442dda45c0602beabf26012c59192ead575ea9bd69"
+    },
+    {
+      "id": 99736,
+      "name": "Fire Crown",
+      "ui": [
+        "Atlas_BattleAnim_add/TPerformance03",
+        "Atlas_Performance14_add/34s"
+      ],
+      "effects": [
+        "huicheng_load_fire_add",
+        "huicheng_end_fire_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99736 - Fire Crown.zip",
+      "sha256": "41b3a2abd86416b11bc88fc467077edabe8a65d5517da8dc120e8ce7e2c7688a"
+    },
+    {
+      "id": 99737,
+      "name": "The Oriental Fighters",
+      "ui": [
+        "Atlas_Performance14_add/35s"
+      ],
+      "effects": [
+        "huicheng_load_fourgod_add",
+        "huicheng_end_fourgod_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99737 - The Oriental Fighters.zip",
+      "sha256": "64b68ebb5d9408a049e19a7da6fc218679bf63c7574cba0df8811ecb1d6a0175"
+    },
+    {
+      "id": 99739,
+      "name": "2019 M1 Glory",
+      "ui": [
+        "Atlas_Performance14_add/37s"
+      ],
+      "effects": [
+        "huicheng_load_m1_add",
+        "huicheng_end_m1_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99739 - 2019 M1 Glory.zip",
+      "sha256": "d269a320060746c87b2b0673b13bddb4e0e5492ab09876ad602a6be06c1a55b7"
+    },
+    {
+      "id": 99740,
+      "name": "Seal of Anvil Crawlers",
+      "ui": [
+        "Atlas_BattleAnim_add/TPerformance03",
+        "Atlas_Performance14_add/38s"
+      ],
+      "effects": [
+        "huicheng_load_shandian_add",
+        "huicheng_end_shandian_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99740 - Seal of Anvil Crawlers.zip",
+      "sha256": "959ef611bc3427b60efc41356d3e5b17577aac6ee57e8b81e2025ced54f722c7"
+    },
+    {
+      "id": 99741,
+      "name": "Star Cluster",
+      "ui": [
+        "Atlas_Performance14_add/39s"
+      ],
+      "effects": [
+        "huicheng_load_zodiac_add",
+        "huicheng_end_zodiac_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99741 - Star Cluster.zip",
+      "sha256": "59e00da34a5e8646e1a38958e20db98301e2a32f62d1a9a6830cc3dfbeb73623"
+    },
+    {
+      "id": 99743,
+      "name": "Lightborn’s Soul",
+      "ui": [
+        "Atlas_Performance14_add/41s"
+      ],
+      "effects": [
+        "huicheng_load_knight_add",
+        "huicheng_end_knight_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99743 - Lightborn’s Soul.zip",
+      "sha256": "52db4ae95bcdf0b5dc2bee37baa0ff362df3950210149c79bb71356005c97a43"
+    },
+    {
+      "id": 99745,
+      "name": "Snowman",
+      "ui": [
+        "Atlas_BattleAnim_add/TPerformance02",
+        "Atlas_Performance14_add/43s"
+      ],
+      "effects": [
+        "huicheng_load_snowman_add",
+        "huicheng_end_snowman_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99745 - Snowman.zip",
+      "sha256": "45341aa5fccc0924cd83fab4e75dca6c3fe6f713e58aee63549caf36fa94772c"
+    },
+    {
+      "id": 99746,
+      "name": "Seal of Eternal Flower",
+      "ui": [
+        "Atlas_BattleAnim_add/TPerformance03",
+        "Atlas_Performance14_add/44s"
+      ],
+      "effects": [
+        "huicheng_load_ice_add",
+        "huicheng_end_ice_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99746 - Seal of Eternal Flower.zip",
+      "sha256": "45d1ad50b1138ad76b240e7b16d0ab2b41f0ff80e1274d1f538c518f0704018f"
+    },
+    {
+      "id": 99749,
+      "name": "Super Return",
+      "ui": [
+        "Atlas_Performance14_add/47s"
+      ],
+      "effects": [
+        "huicheng_load_superhero_add",
+        "huicheng_end_superhero_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99749 - Super Return.zip",
+      "sha256": "c6aa9b09e2ad300395da978a1b7e4ce7943e18a77b0a1ec0111a9ab482f0bde8"
+    },
+    {
+      "id": 99751,
+      "name": "Party King",
+      "ui": [
+        "Atlas_Performance14_add/49s"
+      ],
+      "effects": [
+        "huicheng_load_515party_add",
+        "huicheng_end_515party_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99751 - Party King.zip",
+      "sha256": "31d91021a470a1a6165463320640c0ef279b123607d39bbbf8f4ed6730583832"
+    },
+    {
+      "id": 99754,
+      "name": "M1 Champion Recall Effect",
+      "ui": [
+        "Atlas_Performance14_add/52s"
+      ],
+      "effects": [
+        "huicheng_load_evos_add",
+        "huicheng_end_evos_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99754 - M1 Champion Recall Effect.zip",
+      "sha256": "786118c6e810eaf20f4ca19b174a2355efc6944c251d4c37a1f4b3ac9ca24ebc"
+    },
+    {
+      "id": 99756,
+      "name": "Dragon Mark",
+      "ui": [
+        "Atlas_Performance14_add/54s"
+      ],
+      "effects": [
+        "huicheng_load_dragon_add",
+        "huicheng_end_dragon_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99756 - Dragon Mark.zip",
+      "sha256": "c4c23ba420260c85db1504fc60169ab1a58224272f1b662fb5e0fbc2b14d729d"
+    },
+    {
+      "id": 99762,
+      "name": "The Return of The Sword",
+      "ui": [
+        "Atlas_Performance14_add/60s"
+      ],
+      "effects": [
+        "huicheng_load_lansiluote_add",
+        "huicheng_end_lansiluote_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99762 - The Return of The Sword.zip",
+      "sha256": "38d11e373291b13e45067edf3f851ed5a5f336917b204c1ceebdf92a9d777241"
+    },
+    {
+      "id": 99766,
+      "name": "Champion’s Return",
+      "ui": [
+        "Atlas_Performance14_add/64s"
+      ],
+      "effects": [
+        "huicheng_start_mcl_add",
+        "huicheng_end_mcl_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99766 - Champion’s Return.zip",
+      "sha256": "a5fffa40ee74183e394fa918a8edf5cb14ec150fd25426da5db6eab37d52053c"
+    },
+    {
+      "id": 99768,
+      "name": "Blazing West Recall Effect",
+      "ui": [
+        "Atlas_Performance14_add/66s"
+      ],
+      "effects": [
+        "huicheng_load_redwanted_add",
+        "huicheng_end_redwanted_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99768 - Blazing West Recall Effect.zip",
+      "sha256": "5991ee91641a2c037dd0312dc275b32878d6c6110bdebc4de60a764aed631e61"
+    },
+    {
+      "id": 99770,
+      "name": "Blazing Bounties",
+      "ui": [
+        "Atlas_Performance14_add/68s"
+      ],
+      "effects": [
+        "huicheng_load_xibu_add",
+        "huicheng_end_xibu_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99770 - Blazing Bounties.zip",
+      "sha256": "6abc2201b2261ab812a247e4a61d68dcdd555e47038670ed6c0c2e5118b0e9b8"
+    },
+    {
+      "id": 99772,
+      "name": "M2 Glory Recall Effect",
+      "ui": [
+        "Atlas_Performance14_add/70s"
+      ],
+      "effects": [
+        "huicheng_load_m2_add",
+        "huicheng_end_m2_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99772 - M2 Glory Recall Effect.zip",
+      "sha256": "7c7bd68fee1fd8d9734e0739edf058e71535c3e935982e55418cd43499592fb3"
+    },
+    {
+      "id": 99774,
+      "name": "Thunder Returns",
+      "ui": [
+        "Atlas_Performance14_add/72s"
+      ],
+      "effects": [
+        "huicheng_load_zhou_superhere_add",
+        "huicheng_end_zhou_superhere_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99774 - Thunder Returns.zip",
+      "sha256": "ad84eca1ee67349bcb39c634ef3c06ca7b38bb2a7aa7ef50e15089aa6ac6a2c1"
+    },
+    {
+      "id": 99776,
+      "name": "Dashing Cat",
+      "ui": [
+        "Atlas_BattleAnim_add/TPerformance03",
+        "Atlas_Performance12_add/01s"
+      ],
+      "effects": [
+        "huicheng_cat_load_add",
+        "huicheng_cat_end_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99776 - Dashing Cat.zip",
+      "sha256": "9ea3e65edacbf4383da319984769e0dc24e95bafe65c34924649302ed5e84c3c"
+    },
+    {
+      "id": 99779,
+      "name": "Return of the Storm",
+      "ui": [
+        "Atlas_Performance12_add/03s"
+      ],
+      "effects": [
+        "huicheng_load_weier_superhero_add",
+        "huicheng_end_weier_superhero_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99779 - Return of the Storm.zip",
+      "sha256": "f3358f3f21043f9076058d3a6a00aa51947baa44a7a872a5886a46d4dd8c5c0e"
+    },
+    {
+      "id": 99784,
+      "name": "MLBB X Star Wars Recall Effect",
+      "ui": [
+        "Atlas_Performance12_add/17s"
+      ],
+      "effects": [
+        "huicheng_load_starwar_temp_add",
+        "huicheng_end_starwar_temp_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99784 - MLBB X Star Wars Recall Effect.zip",
+      "sha256": "7c73c356516ea154a6d1b5c716f5dfcbd6b775efb71e1cb3feb02c73bf7ca880"
+    },
+    {
+      "id": 99787,
+      "name": "Return of the Future",
+      "ui": [
+        "Atlas_Performance12_add/11s"
+      ],
+      "effects": [
+        "huicheng_load_esmeralda_superhero_add",
+        "huicheng_end_esmeralda_superhero_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99787 - Return of the Future.zip",
+      "sha256": "137eaf984303b9334013f3de8dc4eb8c427b8296bb2497150e628b57651c6e04"
+    },
+    {
+      "id": 99789,
+      "name": "Party Star",
+      "ui": [
+        "Atlas_Performance12_add/13s"
+      ],
+      "effects": [
+        "huicheng_load_515_2021_add",
+        "huicheng_end_515_2021_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99789 - Party Star.zip",
+      "sha256": "5541f793be075b12984f667b8b59cea06755f8602b4c6bef181c87a28a300107"
+    },
+    {
+      "id": 99793,
+      "name": "M2 Champion Recall Effect",
+      "ui": [
+        "Atlas_Performance14_add/76s"
+      ],
+      "effects": [
+        "huicheng_load_bren_add",
+        "huicheng_end_bren_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99793 - M2 Champion Recall Effect.zip",
+      "sha256": "c6093d7908ddd77d56946c3e4832e8fba4acbf8740614a289c7f65bd386a8e15"
+    },
+    {
+      "id": 99795,
+      "name": "Lucky Golden Egg",
+      "ui": [
+        "Atlas_Performance14_add/78s"
+      ],
+      "effects": [
+        "huicheng_hen_load_add",
+        "huicheng_hen_end_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99795 - Lucky Golden Egg.zip",
+      "sha256": "4fffc57828f66a1f1cfb0fa170932e27a00786ecc4b2568369a783cfbdbece6e"
+    },
+    {
+      "id": 99796,
+      "name": "We are here, we are waiting.",
+      "ui": [
+        "Atlas_Performance14_add/79s"
+      ],
+      "effects": [
+        "huicheng_load_bianxingjingang_add",
+        "huicheng_end_bianxingjingang_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99796 - We are here, we are waiting.zip",
+      "sha256": "6f37a5a051e355847073a4fb1a1a1625ffb942ca0c7f9e707dcb9fe03bb7d775"
+    },
+    {
+      "id": 99800,
+      "name": "The 5th Anniversary Is Here!",
+      "ui": [
+        "Atlas_Performance14_add/83s"
+      ],
+      "effects": [
+        "huicheng_load_5thanniversary_add",
+        "huicheng_end_5thanniversary_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99800 - The 5th Anniversary Is Here!.zip",
+      "sha256": "cbe35194d58fd7a5357794f0cc02e465254018f181fdc8aebecec5e8defbdeea"
+    },
+    {
+      "id": 99807,
+      "name": "Darkest Return",
+      "ui": [
+        "Atlas_Performance14_add/86s"
+      ],
+      "effects": [
+        "huicheng_load_warrior_villain_add",
+        "huicheng_end_warrior_villain_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99807 - Darkest Return.zip",
+      "sha256": "6ac8f1187d096d689ada496ba3ddfbcfcb4637884d48ba2c6d0f324e549ddc74"
+    },
+    {
+      "id": 99813,
+      "name": "M3 Glorious Return",
+      "ui": [
+        "Atlas_Performance12_add/22s"
+      ],
+      "effects": [
+        "huicheng_load_m3_add",
+        "huicheng_end_m3_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99813 - M3 Glorious Return.zip",
+      "sha256": "540332e65df130b45fcde9c510bd383ea7f115e035db1d3177abf51f0cf4467c"
+    },
+    {
+      "id": 99814,
+      "name": "M3 Savage Return",
+      "ui": [
+        "Atlas_Performance12_add/23s"
+      ],
+      "effects": [
+        "huicheng_load_m3_werewolf_add",
+        "huicheng_end_m3_werewolf_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99814 - M3 Savage Return.zip",
+      "sha256": "c260b08fea60846d44a99ad502eb1cf7a998d5e7595bb6b3831be3a05d60ad5a"
+    },
+    {
+      "id": 99817,
+      "name": "Homebound Lily",
+      "ui": [
+        "Atlas_Performance12_add/26s"
+      ],
+      "effects": [
+        "huicheng_load_kagura_add",
+        "huicheng_end_kagura_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99817 - Homebound Lily.zip",
+      "sha256": "225f594ee21528895b77096cfa23e88c4d2cfec88e19a9b1439bb424a369e6ec"
+    },
+    {
+      "id": 99821,
+      "name": "Enticing Return",
+      "ui": [
+        "Atlas_Performance12_add/30s"
+      ],
+      "effects": [
+        "huicheng_load_selena_villain_add",
+        "huicheng_end_selena_villain_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99821 - Enticing Return.zip",
+      "sha256": "a585d3f91a86fa89c0bdaad1c2b4f1a4cb82376b4ea20eb8d0e1b1ef3b167d1a"
+    },
+    {
+      "id": 99825,
+      "name": "Return of Hope",
+      "ui": [
+        "Atlas_Performance12_add/36s"
+      ],
+      "effects": [
+        "huicheng_load_erciyuan_add",
+        "huicheng_end_erciyuan_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99825 - Return of Hope.zip",
+      "sha256": "38ec29556c0ce148c6624a9dfc803eeede152060334b5148483012f7f5d46e82"
+    },
+    {
+      "id": 99830,
+      "name": "Recall: Wonder Park",
+      "ui": [
+        "Atlas_Performance12_add/41s"
+      ],
+      "effects": [
+        "huicheng_load_hellokitty_01_add",
+        "huicheng_end_hellokitty_01_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99830 - Recall_ Wonder Park.zip",
+      "sha256": "194cc7c2bf362b5820eada11557ce569e30161136d54fb3a7fbedbb653f0f6fb"
+    },
+    {
+      "id": 99832,
+      "name": "515! Shuttle!",
+      "ui": [
+        "Atlas_Performance12_add/43s"
+      ],
+      "effects": [
+        "huicheng_load_2022_515_add",
+        "huicheng_end_2022_515_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99832 - 515! Shuttle!.zip",
+      "sha256": "67a746b4393b3c3fa4d1b3c28000bfc6df8cf68870dec0b8e1dc07b98158257e"
+    },
+    {
+      "id": 99835,
+      "name": "Foreboding Return",
+      "ui": [
+        "Atlas_Performance12_add/46s"
+      ],
+      "effects": [
+        "huicheng_load_warrior_moskov_add",
+        "huicheng_end_warrior_moskov_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99835 - Foreboding Return.zip",
+      "sha256": "2154a534ddd8be7ac97b8ee3716b7cb6c299e65178fd6dcf16a7560309b6d4f2"
+    },
+    {
+      "id": 99839,
+      "name": "Dragon Warrior Returns!",
+      "ui": [
+        "Atlas_Performance12_add/50s"
+      ],
+      "effects": [
+        "huicheng_load_xiongmao_add",
+        "huicheng_end_xiongmao_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99839 - Dragon Warrior Returns!.zip",
+      "sha256": "893428ccb607143a4389b3b0b1bf7f6f2037c75336eaa64a4dfd17c1bd07030c"
+    },
+    {
+      "id": 99842,
+      "name": "M3 Champion Recall Effect",
+      "ui": [
+        "Atlas_Performance12_add/53s"
+      ],
+      "effects": [
+        "huicheng_load_blacklist_add",
+        "huicheng_end_blacklist_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99842 - M3 Champion Recall Effect.zip",
+      "sha256": "9d0d8b096570463e614b638f7817e6356898d55b264bd44900134f9036f46e54"
+    },
+    {
+      "id": 99844,
+      "name": "Black Void",
+      "ui": [
+        "Atlas_BattleAnim_add/TPerformance03",
+        "Atlas_Performance12_add/62s"
+      ],
+      "effects": [
+        "huicheng_load_blackhole_add",
+        "huicheng_end_blackhole_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99844 - Black Void.zip",
+      "sha256": "6aeb7d6d2284830d11390435d6c04de0f052441e4afea469602cb92e0c3f7c00"
+    },
+    {
+      "id": 99847,
+      "name": "The Return of The Exorcists",
+      "ui": [
+        "Atlas_Performance12_add/60s"
+      ],
+      "effects": [
+        "huicheng_load_sushiqumo_add",
+        "huicheng_end_sushiqumo_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99847 - The Return of The Exorcists.zip",
+      "sha256": "5146d14a7d7b3ecda74f4866ce40f175ee88a183b144b0256e351cfd16876243"
+    },
+    {
+      "id": 99850,
+      "name": "MLBB X Saint Seiya Recall Effect",
+      "ui": [
+        "Atlas_Performance12_add/58s"
+      ],
+      "effects": [
+        "huicheng_load_sds_add",
+        "huicheng_end_sds_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99850 - MLBB X Saint Seiya Recall Effect.zip",
+      "sha256": "7892037aec502706727922b8045e14a17aee8940962cf8a9692e250d33d69965"
+    },
+    {
+      "id": 99859,
+      "name": "Return: Wings of Judgment",
+      "ui": [
+        "Atlas_Performance12_add/64s"
+      ],
+      "effects": [
+        "huicheng_load_ndxg_add",
+        "huicheng_end_ndxg_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99859 - Return_ Wings of Judgment.zip",
+      "sha256": "0314fb12f2d1502e049df481fc46c21d6cafe9ddc1a12cd2b950ddda58e03847"
+    },
+    {
+      "id": 99861,
+      "name": "Fortification Return",
+      "ui": [
+        "Atlas_Performance12_add/66s"
+      ],
+      "effects": [
+        "huicheng_load_new_erciyuan_add",
+        "huicheng_end_new_erciyuan_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99861 - Fortification Return.zip",
+      "sha256": "da83c4dc96b38775149cdf6ab1178867a6150e0332570139857b2fd953a9c87f"
+    },
+    {
+      "id": 99865,
+      "name": "M4 Glory Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/110s"
+      ],
+      "effects": [
+        "huicheng_load_m4_add",
+        "huicheng_end_m4_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99865 - M4 Glory Recall Effect.zip",
+      "sha256": "3cccff89645df049a4d0451661e8e0780d2e1c6b0cf6311ce5ccd050f75a0550"
+    },
+    {
+      "id": 99867,
+      "name": "Stellar Brilliance Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/112s"
+      ],
+      "effects": [
+        "huicheng_load_m4_budika_add",
+        "huicheng_end_m4_budika_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99867 - Stellar Brilliance Recall Effect.zip",
+      "sha256": "e37ffb7cd5a780ced9fd54db7150dcd125f2ef378007bb81df3d99a7ef06797e"
+    },
+    {
+      "id": 99872,
+      "name": "StarLight Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/106s"
+      ],
+      "effects": [
+        "huicheng_load_xingguang_2_add",
+        "huicheng_end_xingguang_2_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99872 - StarLight Recall Effect.zip",
+      "sha256": "2bcb85e1e02a083462a337ed01595d8bd4dc841abb23c7445ae3b69e0190f08b"
+    },
+    {
+      "id": 99875,
+      "name": "Shadow Knight Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/115s"
+      ],
+      "effects": [
+        "huicheng_load_leomord_add",
+        "huicheng_end_leomord_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/99875 - Shadow Knight Recall Effect.zip",
+      "sha256": "0a51b428fb94f7d955fddcdb4ed9accf7e71e4a4cdb8fdcd4af4b85cd827e03c"
+    },
+    {
+      "id": 301002,
+      "name": "Dimensional Dragon Recall Effect",
+      "ui": [
+        "Atlas_BattleAnim_add/TPerformance03",
+        "Atlas_Performance15_add/181s"
+      ],
+      "effects": [
+        "huicheng_load_baoxiang_add",
+        "huicheng_end_baoxiang_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301002 - Dimensional Dragon Recall Effect.zip",
+      "sha256": "9e4612a81f79b419aefd6c7e61759c0bc6bd16478ba588afae35ab808ea0cd24"
+    },
+    {
+      "id": 301012,
+      "name": "Jujutsu Kaisen Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/120s"
+      ],
+      "effects": [
+        "huicheng_load_zhoushu_add",
+        "huicheng_end_zhoushu_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301012 - Jujutsu Kaisen Recall Effect.zip",
+      "sha256": "dbd0b872aca49583e8a7a74c5207b03586f514bec3929b5af4a9be420a972ff6"
+    },
+    {
+      "id": 301015,
+      "name": "Atomic Pop Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/128s"
+      ],
+      "effects": [
+        "huicheng_load_allstar_add",
+        "huicheng_end_allstar_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301015 - Atomic Pop Recall Effect.zip",
+      "sha256": "44cd075bd16507a54fb4aa65cedf331b04f3875435ef6f8d1b269243398155c0"
+    },
+    {
+      "id": 301023,
+      "name": "The Exorcists Squad Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/132s"
+      ],
+      "effects": [
+        "huicheng_load_qumoshi_2_add",
+        "huicheng_end_qumoshi_2_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301023 - The Exorcists Squad Recall Effect.zip",
+      "sha256": "5045c837b7bf406aafddba175452ea06535cf4d4f45f3d852d2ba4aef14d2b9c"
+    },
+    {
+      "id": 301027,
+      "name": "Sky Guardian 2023 Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/136s"
+      ],
+      "effects": [
+        "huicheng_load_dar_next_add",
+        "huicheng_end_dar_next_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301027 - Sky Guardian 2023 Recall Effect.zip",
+      "sha256": "a9d229c9b6fc4cf3845eb37ed54e8a36ca49c8631b00c344f23de4d9181c0850"
+    },
+    {
+      "id": 301034,
+      "name": "Ducati Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/178s"
+      ],
+      "effects": [
+        "huicheng_load_gas_add",
+        "huicheng_end_gas_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301034 - Ducati Recall Effect.zip",
+      "sha256": "7acc0a043d5a6f5f07f09c1964b6d6643344d6da2b8cc72b9fefb5d2ac2ace05"
+    },
+    {
+      "id": 301038,
+      "name": "Beyond the Clouds Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/147s"
+      ],
+      "effects": [
+        "huicheng_load_pro_j_add",
+        "huicheng_end_pro_j_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301038 - Beyond the Clouds Recall Effect.zip",
+      "sha256": "5f871ae5b9dac0e5cb0d1932d6b2cd8cfa6842699458e4b0ed9d71de879c20fb"
+    },
+    {
+      "id": 301058,
+      "name": "Neobeasts Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/174s"
+      ],
+      "effects": [
+        "huicheng_load_pro_s_add",
+        "huicheng_end_pro_s_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301058 - Neobeasts Recall Effect.zip",
+      "sha256": "ba0a7b268cbb94c734bf454ff326532d57226dd962ce8bc4f997fa3fa5dd1a22"
+    },
+    {
+      "id": 301061,
+      "name": "M4 Champion Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/170s"
+      ],
+      "effects": [
+        "huicheng_load_echo_add",
+        "huicheng_end_echo_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301061 - M4 Champion Recall Effect.zip",
+      "sha256": "fe080fa1fc565d63d2ab9b87319e6eb8168bd5d52df3980771fec0f475038f6a"
+    },
+    {
+      "id": 301068,
+      "name": "Mistbenders Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/198s"
+      ],
+      "effects": [
+        "huicheng_load_pro_z_add",
+        "huicheng_end_pro_z_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301068 - Mistbenders Recall Effect.zip",
+      "sha256": "349001d0334cc6e63f24499752ad94d865377de76232e50e3c5c56903dc3d0a3"
+    },
+    {
+      "id": 301074,
+      "name": "Cyber Dragon Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/191s"
+      ],
+      "effects": [
+        "huicheng_load_m5_s_add",
+        "huicheng_end_m5_s_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301074 - Cyber Dragon Recall Effect.zip",
+      "sha256": "f63023123122d98b5f97c0311e5d8ff3d462635ab5a490ffa1712170147d53e4"
+    },
+    {
+      "id": 301076,
+      "name": "M5 Glory Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/194s"
+      ],
+      "effects": [
+        "huicheng_load_m5_a_add",
+        "huicheng_end_m5_a_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301076 - M5 Glory Recall Effect.zip",
+      "sha256": "e260ad11f28de212905656a48883c83756a47d5b47c06cb43c68e1f888e72e5f"
+    },
+    {
+      "id": 301079,
+      "name": "Avatar of Time Recall Effect",
+      "ui": [
+        "Atlas_Performance15_add/189s"
+      ],
+      "effects": [
+        "huicheng_load_ndxg2023_add",
+        "huicheng_end_ndxg2023_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301079 - Avatar of Time Recall Effect.zip",
+      "sha256": "eac8443324404a79c7c43b35e7f011859c0fcc4e3745c52e9aabfcb3239f1cf3"
+    },
+    {
+      "id": 301080,
+      "name": "Ethereal Butterfly Recall Effect",
+      "ui": [
+        "Atlas_BattleAnim_add/TPerformance03",
+        "Atlas_Performance15_add/195s"
+      ],
+      "effects": [
+        "huicheng_load_lingdie_add",
+        "huicheng_end_lingdie_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301080 - Ethereal Butterfly Recall Effect.zip",
+      "sha256": "6337ac053699723afa8ec22a633790aaa054c9865851d163012a4ca7a22b3aff"
+    },
+    {
+      "id": 301087,
+      "name": "Shadow Wisdom Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/204s"
+      ],
+      "effects": [
+        "huicheng_load_erciyuan_3_add",
+        "huicheng_end_erciyuan_3_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301087 - Shadow Wisdom Recall Effect.zip",
+      "sha256": "9e8a90c7f174a1bd41127938a9d0f9ca3bdd594a4b579b3dcabcc196e5db50a5"
+    },
+    {
+      "id": 301095,
+      "name": "Attack on Titan Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/215s"
+      ],
+      "effects": [
+        "huicheng_load_wof_add",
+        "huicheng_end_wof_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301095 - Attack on Titan Recall Effect.zip",
+      "sha256": "a5f7eaca72f523a593e3b2812c9059bdeb9ef8fe986a75e4fc91300192202525"
+    },
+    {
+      "id": 301099,
+      "name": "SPARKLE Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/219s"
+      ],
+      "effects": [
+        "huicheng_load_as_a_add",
+        "huicheng_end_as_a_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301099 - SPARKLE Recall Effect.zip",
+      "sha256": "c642237274e41185ead05b19e9968f331182b775dca902d996a17b6c7a873545"
+    },
+    {
+      "id": 301101,
+      "name": "Rhythmic Echo Recall Effect",
+      "ui": [
+        "Atlas_BattleAnim_add/TPerformance03",
+        "Atlas_Performance40_add/221s"
+      ],
+      "effects": [
+        "huicheng_load_as2024_s_add",
+        "huicheng_end_as2024_s_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301101 - Rhythmic Echo Recall Effect.zip",
+      "sha256": "0273eb4f390968e7a6b98918f3d04f83af4fec9eeb844c4a952664214c0589f3"
+    },
+    {
+      "id": 301108,
+      "name": "Orochi",
+      "ui": [
+        "Atlas_Performance40_add/226s"
+      ],
+      "effects": [
+        "huicheng_load_oro_add",
+        "huicheng_end_oro_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301108 - Orochi.zip",
+      "sha256": "534c81a74ca8ac33b4a630798a08468088755897507dee283a850a5932986329"
+    },
+    {
+      "id": 301118,
+      "name": "Soul Vessels Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/234s"
+      ],
+      "effects": [
+        "huicheng_load_proq_add",
+        "huicheng_end_proq_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301118 - Soul Vessels Recall Effect.zip",
+      "sha256": "29978e652c63d1d481eb55cc764e010cf5169ee33558916aceccdf7adf18be37"
+    },
+    {
+      "id": 301121,
+      "name": "MRO Recall Effect: Champion's Here",
+      "ui": [
+        "Atlas_Performance40_add/237s"
+      ],
+      "effects": [
+        "huicheng_load_mcllow_add",
+        "huicheng_end_mcllow_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301121 - MRO Recall Effect_ Champion's Here.zip",
+      "sha256": "3faed3e55ab1ee0980fb1c3bafa1fceafe3f6b098429b06782eb27a099cf4f04"
+    },
+    {
+      "id": 301124,
+      "name": "MRO Recall Effect: Champion's Return",
+      "ui": [
+        "Atlas_Performance40_add/240s"
+      ],
+      "effects": [
+        "huicheng_load_mclhigh_add",
+        "huicheng_end_mclhigh_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301124 - MRO Recall Effect_ Champion's Return.zip",
+      "sha256": "7cb5b56d533f559a9c44ffb1b4de1beb0b2a0ecd5e667e3ddd22c4e2ae3b4018"
+    },
+    {
+      "id": 301140,
+      "name": "Kishin Densetsu Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/245s"
+      ],
+      "effects": [
+        "huicheng_load_sbgj_add",
+        "huicheng_end_sbgj_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301140 - Kishin Densetsu Recall Effect.zip",
+      "sha256": "024ef314fbff2e256fbc62a28667dcac4775ecf704340ebf31e2cc12e3000a22"
+    },
+    {
+      "id": 301143,
+      "name": "APBren Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/250s"
+      ],
+      "effects": [
+        "huicheng_load_m5_add",
+        "huicheng_end_m5_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301143 - APBren Recall Effect.zip",
+      "sha256": "f2fd59f398ca9eab5c4f10cf69ae018a9d91be3d1c5da0b63083ec77a27e6c1c"
+    },
+    {
+      "id": 301148,
+      "name": "DEWA Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/264s"
+      ],
+      "effects": [
+        "huicheng_load_zd_dewa_add",
+        "huicheng_end_zd_dewa_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301148 - DEWA Recall Effect.zip",
+      "sha256": "08407fa6ab5d1e8ceb63d408e2b325bf4e9d9c6350868140e9e6f3f2276b500a"
+    },
+    {
+      "id": 301149,
+      "name": "EVOS Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/261s"
+      ],
+      "effects": [
+        "huicheng_load_zd_evos_add",
+        "huicheng_end_zd_evos_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301149 - EVOS Recall Effect.zip",
+      "sha256": "1cd9997ea5efed3f2221a7a96d26d2baca3aba77ef118efdcf9c6991af4a5048"
+    },
+    {
+      "id": 301150,
+      "name": "OMG Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/265s"
+      ],
+      "effects": [
+        "huicheng_load_zd_omg_add",
+        "huicheng_end_zd_omg_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301150 - OMG Recall Effect.zip",
+      "sha256": "659df0415115e33adac2c28dc9725ab7a787e2cea2b5c171ec88ec1157e006cf"
+    },
+    {
+      "id": 301151,
+      "name": "ONIC Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/266s"
+      ],
+      "effects": [
+        "huicheng_load_zd_onic_add",
+        "huicheng_end_zd_onic_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301151 - ONIC Recall Effect.zip",
+      "sha256": "421435cf2011a5219bab558eeee8c9bc87da807e14e06ab0492875d9e35dec3d"
+    },
+    {
+      "id": 301152,
+      "name": "RSG Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/267s"
+      ],
+      "effects": [
+        "huicheng_load_zd_rsg_add",
+        "huicheng_end_zd_rsg_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301152 - RSG Recall Effect.zip",
+      "sha256": "3ca042fcbb26a3b5e0134f5b1eb8eaa213624174289f83b0bdcdccf336eb5fca"
+    },
+    {
+      "id": 301153,
+      "name": "TLID Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/268s"
+      ],
+      "effects": [
+        "huicheng_load_zd_aura_add",
+        "huicheng_end_zd_aura_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301153 - TLID Recall Effect.zip",
+      "sha256": "cd25e2e6bb2b153afec58106db08fbf0f72239c5aab90ee6232603e8db98f9c2"
+    },
+    {
+      "id": 301154,
+      "name": "TLPH Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/269s"
+      ],
+      "effects": [
+        "huicheng_load_zd_tlph_add",
+        "huicheng_end_zd_tlph_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301154 - TLPH Recall Effect.zip",
+      "sha256": "fbd127239fc37d0301f1060d3e5ff50e8a2a719cd9eb70b47e0e54aa68366a4e"
+    },
+    {
+      "id": 301155,
+      "name": "TNC Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/270s"
+      ],
+      "effects": [
+        "huicheng_load_zd_tnc_add",
+        "huicheng_end_zd_tnc_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301155 - TNC Recall Effect.zip",
+      "sha256": "d6577d8e8aaf1b7c64c3e3372a398d56087e4b8ceb67de53a71f3090497094c0"
+    },
+    {
+      "id": 301156,
+      "name": "RORA Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/260s"
+      ],
+      "effects": [
+        "huicheng_load_zd_aurora_add",
+        "huicheng_end_zd_aurora_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301156 - RORA Recall Effect.zip",
+      "sha256": "ad5c62c7e1759025771ad16a0cf893d0bd76dbce63bcfe58e09be4c9c4f6d278"
+    },
+    {
+      "id": 301157,
+      "name": "RBL Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/271s"
+      ],
+      "effects": [
+        "huicheng_load_zd_rbl_add",
+        "huicheng_end_zd_rbl_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301157 - RBL Recall Effect.zip",
+      "sha256": "714e8890cc13ef0d7a0ee5ba09448a7021b5e0aed96555ebbfc483308bf7bb66"
+    },
+    {
+      "id": 301158,
+      "name": "APBR Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/272s"
+      ],
+      "effects": [
+        "huicheng_load_zd_apbr_add",
+        "huicheng_end_zd_apbr_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301158 - APBR Recall Effect.zip",
+      "sha256": "db2e69db5ac5ff2b2c9e3673df34953163fa59466e01e2b5fea5ad29f437d653"
+    },
+    {
+      "id": 301159,
+      "name": "GEEK Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/273s"
+      ],
+      "effects": [
+        "huicheng_load_zd_geek_add",
+        "huicheng_end_zd_geek_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301159 - GEEK Recall Effect.zip",
+      "sha256": "344ca2dee5f5ebde2c73184a21430136d0854ebde591096baf85c90ffddfcd2c"
+    },
+    {
+      "id": 301162,
+      "name": "HUNTER×HUNTER Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/256s"
+      ],
+      "effects": [
+        "huicheng_load_yks_add",
+        "huicheng_end_yks_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301162 - HUNTER×HUNTER Recall Effect.zip",
+      "sha256": "bb7b1b0c30a41a6ae062c0ce9c9dc05a40aee7328a98f1e6be4d9a3cd057bbbc"
+    },
+    {
+      "id": 301166,
+      "name": "Cosmic Blaze Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/276s"
+      ],
+      "effects": [
+        "huicheng_load_m6txz_add",
+        "huicheng_end_m6txz_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301166 - Cosmic Blaze Recall Effect.zip",
+      "sha256": "d121e0b70bcf470519c52e19615c6358d01632967d2423771c2abf9b6c8d3e40"
+    },
+    {
+      "id": 301172,
+      "name": "Concerto of Light Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/259s"
+      ],
+      "effects": [
+        "huicheng_load_ndxg2024_add",
+        "huicheng_end_ndxg2024_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301172 - Concerto of Light Recall Effect.zip",
+      "sha256": "9647500c35f5c3d654b6f16dc9a5439b65d8124c430bf53393bfd5bc47cbdffb"
+    },
+    {
+      "id": 301173,
+      "name": "Reserved String",
+      "ui": [
+        "Atlas_Performance40_add/245s"
+      ],
+      "effects": [
+        "huicheng_load_sbgj_add",
+        "huicheng_end_sbgj_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301173 - Reserved String.zip",
+      "sha256": "7874b0a7a7c2c654c09cc95353169b4597e3de9ecaa02846a9e85b901d66b411"
+    },
+    {
+      "id": 301175,
+      "name": "M6 Glory Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/278s"
+      ],
+      "effects": [
+        "huicheng_load_m6_add",
+        "huicheng_end_m6_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301175 - M6 Glory Recall Effect.zip",
+      "sha256": "f094dfb0ec0aba9eac56856aa49453c8bc0b5488bff6fc71a4984ac5037545b9"
+    },
+    {
+      "id": 301182,
+      "name": "OPPO Smooth Legend Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/281s"
+      ],
+      "effects": [
+        "huicheng_load_oppo_add",
+        "huicheng_end_oppo_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301182 - OPPO Smooth Legend Recall Effect.zip",
+      "sha256": "08ac22a7479fbcbefa1a28c92057a2c9fc51db8d09f9e8ea559f9e136c0a6e7a"
+    },
+    {
+      "id": 301185,
+      "name": "GOLDEN MONTH Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/284s"
+      ],
+      "effects": [
+        "huicheng_load_zhaiyue2024_add",
+        "huicheng_end_zhaiyue2024_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301185 - GOLDEN MONTH Recall Effect.zip",
+      "sha256": "77e5d15940d63dc9c2c32a37ab2d9fdd391b0de3c31695736b74eaf49e05059b"
+    },
+    {
+      "id": 301190,
+      "name": "MLBB × NARUTO Recall Effect",
+      "ui": [
+        "Atlas_Performance40_add/295s"
+      ],
+      "effects": [
+        "huicheng_load_spd_add",
+        "huicheng_end_spd_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301190 - MLBB × NARUTO Recall Effect.zip",
+      "sha256": "5cd8038d25c44547812878f5b9feff93fe2d6a9bb5be12fc9f5156d0b2d636b5"
+    },
+    {
+      "id": 301193,
+      "name": "Converging Blades Recall Effect",
+      "ui": [
+        "Atlas_BattleAnim_add/TPerformance03",
+        "Atlas_Performance40_add/298s"
+      ],
+      "effects": [
+        "huicheng_load_zhaiyue2024high_add",
+        "huicheng_end_zhaiyue2024high_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301193 - Converging Blades Recall Effect.zip",
+      "sha256": "0321a225e574cc3cc01a664e56f9f03168b993cf36f557139df6c22adc85c49b"
+    },
+    {
+      "id": 301196,
+      "name": "Neobeasts Phase II Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/3s"
+      ],
+      "effects": [
+        "huicheng_load_pros02_add",
+        "huicheng_end_pros02_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301196 - Neobeasts Phase II Recall Effect.zip",
+      "sha256": "630ce45991b59b09e4c7bea8d359e8e7bb4b4a879108cf20ad972d5cce5e35db"
+    },
+    {
+      "id": 301204,
+      "name": "Aspirants Conquest Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/24s"
+      ],
+      "effects": [
+        "huicheng_load_pixiv4_add",
+        "huicheng_end_pixiv4_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301204 - Aspirants Conquest Recall Effect.zip",
+      "sha256": "8a0c7db261f83fd3a2a0b040ae9537c7429b2c9b448a1aacd764aaa0d0c82e22"
+    },
+    {
+      "id": 301215,
+      "name": "Metro Zero Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/16s"
+      ],
+      "effects": [
+        "huicheng_load_proi_add",
+        "huicheng_end_proi_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301215 - Metro Zero Recall Effect.zip",
+      "sha256": "9ebb0bfbe73d81f4f78920cfcead71b1442fb91c835648af175e9905f5401cc3"
+    },
+    {
+      "id": 301219,
+      "name": "ONIC PH Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/30s"
+      ],
+      "effects": [
+        "huicheng_load_m6fnop_add",
+        "huicheng_end_m6fnop_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301219 - ONIC PH Recall Effect.zip",
+      "sha256": "38f0abf67baad03bbc711730978138962e0dd992e8d969e0473159bb2c8ac584"
+    },
+    {
+      "id": 301232,
+      "name": "Queller of Chaos Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/38s"
+      ],
+      "effects": [
+        "huicheng_load_2025ndxg_add",
+        "huicheng_end_2025ndxg_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301232 - Queller of Chaos Recall Effect.zip",
+      "sha256": "a369e509b10aef6bcafb89985f1db3f6ba1b1e196ef0b038fdcb5b0c46061eb4"
+    },
+    {
+      "id": 301233,
+      "name": "Abyssal Thunder",
+      "ui": [
+        "Atlas_BattleAnim_add/TPerformance03",
+        "Atlas_Performance50_add/39s"
+      ],
+      "effects": [
+        "huicheng_load_sg2025_add",
+        "huicheng_end_sg2025_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301233 - Abyssal Thunder.zip",
+      "sha256": "357987480ea90e1794f093256273b9d9fa7ac26089352871612066e3fd494e9e"
+    },
+    {
+      "id": 301246,
+      "name": "MLBB × SpongeBob SquarePants Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/42s"
+      ],
+      "effects": [
+        "huicheng_load_sam_add",
+        "huicheng_end_sam_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301246 - MLBB × SpongeBob SquarePants Recall Effect.zip",
+      "sha256": "4e537d959f569d137db78df7eee105aea96ff5b53dc595c6b3d3a1b5dccc5e52"
+    },
+    {
+      "id": 301248,
+      "name": "Soul Vessels Phase II Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/60s"
+      ],
+      "effects": [
+        "huicheng_load_proq02_add",
+        "huicheng_end_proq02_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301248 - Soul Vessels Phase II Recall Effect.zip",
+      "sha256": "51ae92f434b0529a5817b3306be1d95e514745e78a66c8bea931abde06458d8b"
+    },
+    {
+      "id": 301251,
+      "name": "Eternal Seasons: Spring & Fall Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/75s"
+      ],
+      "effects": [
+        "huicheng_load_ramadan2026_add",
+        "huicheng_end_ramadan2026_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301251 - Eternal Seasons_ Spring & Fall Recall Effect.zip",
+      "sha256": "b1c76a3c65377483f5eb5795b6f0980ee6e73b5032aa3793d013343f41d246cc"
+    },
+    {
+      "id": 301254,
+      "name": "Crab Bless Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/64s"
+      ],
+      "effects": [
+        "huicheng_load_40mall_add",
+        "huicheng_end_40mall_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301254 - Crab Bless Recall Effect.zip",
+      "sha256": "c04e1776d032a139144b929f1f83a4d5ba8e09526a17105fd20dbaef7bece960"
+    },
+    {
+      "id": 301264,
+      "name": "TWIS Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/68s"
+      ],
+      "effects": [
+        "huicheng_load_zd_twis_add",
+        "huicheng_end_zd_twis_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301264 - TWIS Recall Effect.zip",
+      "sha256": "fe41a399014a2d8aa95a8ae8b49589e98725caab06ffc4b49131408e50272e4f"
+    },
+    {
+      "id": 301265,
+      "name": "FLCN Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/66s"
+      ],
+      "effects": [
+        "huicheng_load_zd_flcn_add",
+        "huicheng_end_zd_flcn_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301265 - FLCN Recall Effect.zip",
+      "sha256": "5385b18c17df061ba15e4d732375760cbef83e951413cfa97949214df72ab558"
+    },
+    {
+      "id": 301266,
+      "name": "NAVI Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/67s"
+      ],
+      "effects": [
+        "huicheng_load_zd_navi_add",
+        "huicheng_end_zd_navi_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301266 - NAVI Recall Effect.zip",
+      "sha256": "8e3a68aa333313ed159df18c73f6299871c4395fa9cc4f45245cb5a185663eda"
+    },
+    {
+      "id": 301268,
+      "name": "Thunder Ascendant Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/55s"
+      ],
+      "effects": [
+        "huicheng_load_m7high_add",
+        "huicheng_end_m7high_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301268 - Thunder Ascendant Recall Effect.zip",
+      "sha256": "e39977d1af9b64eb15b61fb3d239dfd338e0a96661d1963b0e411666609ede57"
+    },
+    {
+      "id": 301269,
+      "name": "M7 Glory Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/58s"
+      ],
+      "effects": [
+        "huicheng_load_m7_add",
+        "huicheng_end_m7_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301269 - M7 Glory Recall Effect.zip",
+      "sha256": "81eb6a7f9b170eb36e2c075c020fe6ec590f5a4e10a19b1f405f6338582582d2"
+    },
+    {
+      "id": 301270,
+      "name": "Golden Month 2026 Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/73s"
+      ],
+      "effects": [
+        "huicheng_load_zhaiyue2025_add",
+        "huicheng_end_zhaiyue2025_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301270 - Golden Month 2026 Recall Effect.zip",
+      "sha256": "226bdeffb5969de760e1cccf6820c41c6a0df712b8b68cb1182c01e3751e270d"
+    },
+    {
+      "id": 301276,
+      "name": "OPPO Hyper Legend Recall Effect",
+      "ui": [
+        "Atlas_Performance50_add/70s"
+      ],
+      "effects": [
+        "huicheng_load_2025oppo_add",
+        "huicheng_end_2025oppo_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301276 - OPPO Hyper Legend Recall Effect.zip",
+      "sha256": "f66b83f2e9babee73ba40d25843229347b4503459e4ad0d6aafb45d4818afcd0"
+    },
+    {
+      "id": 301284,
+      "name": "The Exorcists: Sealed Sanctum Recall Effect",
+      "ui": [
+        "Atlas_Performance58_add/3s"
+      ],
+      "effects": [
+        "huicheng_load_qms3_add",
+        "huicheng_end_qms3_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301284 - The Exorcists_ Sealed Sanctum Recall Effect.zip",
+      "sha256": "50d0ab6eff51117b6dac4a82eb1e533f3eefeabbd5809a0034a5b6f7970776f4"
+    },
+    {
+      "id": 301289,
+      "name": "Battle Hub Recall Effect",
+      "ui": [
+        "Atlas_Performance58_add/12s"
+      ],
+      "effects": [
+        "huicheng_load_sf_add",
+        "huicheng_end_sf_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301289 - Battle Hub Recall Effect.zip",
+      "sha256": "2171a6de8774df40b5d1eadc8f5c3f499042eab6414f3a153fc010acfb8aa90e"
+    },
+    {
+      "id": 301301,
+      "name": "10th Anniversary Recall Effect",
+      "ui": [
+        "Atlas_Performance58_add/20s"
+      ],
+      "effects": [
+        "huicheng_load_znq2026_add",
+        "huicheng_end_znq2026_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301301 - 10th Anniversary Recall Effect.zip",
+      "sha256": "5cd5b503a4e6ca39ff465f3c124c0a3e34659f81adb3f99b5e2570160e10a608"
+    },
+    {
+      "id": 301306,
+      "name": "Steampunk Residence Recall Effect",
+      "ui": [
+        "Atlas_Performance62_add/6s"
+      ],
+      "effects": [
+        "huicheng_load_xingguang16_add",
+        "huicheng_end_xingguang16_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301306 - Steampunk Residence Recall Effect.zip",
+      "sha256": "099a46c3fe1388593c0d6b8a1c72b52c7e67369d9e54f67b9e83a172e002e1ee"
+    },
+    {
+      "id": 301310,
+      "name": "Beyond Legacy! Asian Glory Recall Effect",
+      "ui": [
+        "Atlas_Performance62_add/2s"
+      ],
+      "effects": [
+        "huicheng_load_yayunhui_add",
+        "huicheng_end_yayunhui_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301310 - Beyond Legacy! Asian Glory Recall Effect.zip",
+      "sha256": "d35628e84b32ccbd38b82861f3cd006898fcdf9bc558cb0188ac5b21cc532fae"
+    },
+    {
+      "id": 301311,
+      "name": "Aspirants Unite Recall Effect",
+      "ui": [
+        "Atlas_Performance62_add/12s"
+      ],
+      "effects": [
+        "huicheng_load_erciyuan5_add",
+        "huicheng_end_erciyuan5_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301311 - Aspirants Unite Recall Effect.zip",
+      "sha256": "d017a1fd2ab6df63835392cb5db6b1103da31e4faf87cb33fb6e0a4ea170692e"
+    },
+    {
+      "id": 301315,
+      "name": "Aurora Gaming PH Recall Effect",
+      "ui": [
+        "Atlas_Performance62_add/4s"
+      ],
+      "effects": [
+        "huicheng_load_m7gj_add",
+        "huicheng_end_m7gj_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301315 - Aurora Gaming PH Recall Effect.zip",
+      "sha256": "eec863a140e69a447301e05b4e5490ae8b2ede2e1112f711d58c18be06ddae48"
+    },
+    {
+      "id": 301325,
+      "name": "Blaze of Dawn Recall Effect",
+      "ui": [
+        "Atlas_Performance62_add/18s"
+      ],
+      "effects": [
+        "huicheng_load_m8txz_add",
+        "huicheng_end_m8txz_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301325 - Blaze of Dawn Recall Effect.zip",
+      "sha256": "baf9c6bef521f94432d9949cb7d0927e3b76f924ddaeb99c6e89f7803d39be55"
+    },
+    {
+      "id": 301327,
+      "name": "MLBB × Avatar: The Last Airbender Recall Effect",
+      "ui": [
+        "Atlas_Performance64_add/18s"
+      ],
+      "effects": [
+        "huicheng_load_ala_add",
+        "huicheng_end_ala_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301327 - MLBB × Avatar_ The Last Airbender Recall Effect.zip",
+      "sha256": "8b6ede19881f968a6cb7075db71e80985f5755affbb4a1112e080e2b5bb2083a"
+    },
+    {
+      "id": 301329,
+      "name": "M8 Glory Recall Effect",
+      "ui": [
+        "Atlas_Performance62_add/17s"
+      ],
+      "effects": [
+        "huicheng_load_m8_add",
+        "huicheng_end_m8_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301329 - M8 Glory Recall Effect.zip",
+      "sha256": "a97f552d198b441be6273700c73755b56805a63c9a06986d81456c9d0009c181"
+    },
+    {
+      "id": 301334,
+      "name": "Realme Own Your Game Recall Effect",
+      "ui": [
+        "Atlas_Performance62_add/20s"
+      ],
+      "effects": [
+        "huicheng_load_27zhaiyue_add",
+        "huicheng_end_27zhaiyue_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/301334 - Realme Own Your Game Recall Effect.zip",
+      "sha256": "44998ce648b38092800942fdc15fb7aa32874f815c41e52e64b732a4dd228f78"
+    },
+    {
+      "id": 302100,
+      "name": "Test Server: Recall",
+      "ui": [
+        "Atlas_Performance15_add/110s"
+      ],
+      "effects": [
+        "huicheng_load_m4_add",
+        "huicheng_end_m4_add"
+      ],
+      "status": "full",
+      "issues": [],
+      "file": "Full/302100 - Test Server_ Recall.zip",
+      "sha256": "a09baa81b052057c9b6b2cff073edc0926f1d9ebd4bfec07a7625938685a0aef"
+    }
+  ]
+}
