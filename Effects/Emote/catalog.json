@@ -202,6 +202,20 @@
       "sha256": "ae1022375efa162d1d52a15d35f3eb76ad92dee823cddb6a3a9316dab1133bb2"
     },
     {
+      "id": 40218,
+      "name": "Am I Scary?",
+      "atlas": "UI/android/Atlas_BattleAniEmoji_add.unity3d",
+      "texture_name": "emoji018",
+      "animation": "AniEmoji_SNK_bashen_add",
+      "separate_mask": false,
+      "sound_clips": 1,
+      "shared_resource": false,
+      "file": "Full/40218 - Am I Scary_ Backup.zip",
+      "status": "full",
+      "issues": [],
+      "sha256": "f4e6569c77b0d51a1fd276a46a27a3ad41c78f7dab72c57e53ac5ad282237220"
+    },
+    {
       "id": 40222,
       "name": "So much for you",
       "atlas": "UI/android/Atlas_BattleAniEmoji_add.unity3d",
